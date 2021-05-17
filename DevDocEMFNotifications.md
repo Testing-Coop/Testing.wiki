@@ -9,7 +9,7 @@ must implement the Adapter interface.
 
 ## EMF + GEF
 
-  - As mentioned previously in DevDocEditPartCreation, edit parts are
+  - As mentioned previously in [Dev Doc Edit Part Creation](DevDocEditPartCreation), edit parts are
     associated to model elements.
   - The seg.jUCMNav.editparts.ModelElementEditPart is the base class for
     most graphical edit parts. The same concepts apply to the tree edit
