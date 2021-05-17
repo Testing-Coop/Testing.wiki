@@ -2,7 +2,7 @@
 
 ## Overview
 
-As indicated in DevDocUCMEditor, the graphical viewer is assigned:
+As indicated in [Dev Doc UCMEditor](DevDocUCMEditor), the graphical viewer is assigned:
 
   - An EditPartFactory
       - seg.jUCMNav.editparts.GraphicalEditPartFactory
