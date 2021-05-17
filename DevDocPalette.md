@@ -13,7 +13,7 @@
 ## Integration
 
   - The palette must be registered in the EditDomain, as mentioned in
-    DevDocUCMEditor.
+    [Dev Doc UCMEditor](DevDocUCMEditor).
   - GraphicalEditorWithFlyoutPalette features this code:
 
 <!-- end list -->
@@ -87,6 +87,6 @@
   - The class being created is used for informational purposes at the
     destination edit policy (via a CreateRequest).
   - For more information about the factory, see
-    DevDocModelCreationFactory.
+    [Dev Doc Model Creation Factory](DevDocModelCreationFactory).
 
 \-- Main.JasonKealey - 05 Jul 2005
