@@ -1,0 +1,40 @@
+= Current Requirements =
+
+&lt;form name=&quot;new&quot; action=&quot;%SCRIPTURLPATH%/edit%SCRIPTSUFFIX%/<span class="twiki-macro INTURLENCODE">%WEB%</span>/&quot;&gt;
+
+* Add a new requirement: &lt;input type=&quot;text&quot; name=&quot;topic&quot; value=&quot;Req&quot; size=&quot;30&quot; /&gt; &lt;input type=&quot;hidden&quot; name=&quot;formtemplate&quot; value=&quot;FormForReq&quot; /&gt; &lt;input type=&quot;hidden&quot; name=&quot;topicparent&quot; value=&quot;%TOPIC%&quot; /&gt; &lt;input type=&quot;hidden&quot; name=&quot;onlywikiname&quot; value=&quot;on&quot; /&gt; &lt;input type=&quot;hidden&quot; name=&quot;onlynewtopic&quot; value=&quot;on&quot; /&gt; &lt;input type=&quot;hidden&quot; name=&quot;FormForReq.Author&quot; value=&quot;Main.DanielAmyot&quot; /&gt; &lt;input type=&quot;submit&quot; value=&quot;Create&quot; /&gt; &lt;br&gt;(Requirement name format is ReqNameOfRequirement)
+
+&lt;/form&gt;
+
+<span class="twiki-macro SEARCH" search="Req*" topic="Req*" type="regex" scope="topic" order="topic" nosearch="on" nosummary="on" header="| *Name* | *Description* | *Type* | *Importance* | *Priority* | *Status* | *Dependencies* | *Date* |" format="| $formfield(Req Name) | $formfield(Description) | $formfield(Type) | $formfield(Importance) | $formfield(Priority) | $formfield(Status) | $formfield(Dependencies) | $date |"></span>
+
+----
+
+= jUCMNav 2.0 Requirements =
+
+* [[JUCMNavRequirementsVer2|List of jUCMNav 2.0 Requirements]]
+
+----
+
+= Reports =
+
+* [[AuthorsOfReqReport|Requirements by authors]].
+* [[VerificationOfReqReport|Verification strategies and related test cases]].
+* [[MustDoReport|Mandatory high/low with all information]]
+* Here is a [[SummaryOfReqDiscussions|summary of the discussions]] (risks, rationales, feasibility) related to our requirements.
+
+----
+
+= Guidelines =
+
+Twiki.TWikiForms will be used to manage requirements. See QuickTwikiFormsFacts for explanations on such forms.
+
+* Each new requirement goes into a new topic page starting with '''''Req'''''
+** This also means '''''no''''' other topic page in this Wiki should have this prefix.
+* In the form, the name of the requirement should be the same as the topic page's.
+* The fields are briefly explained in FormForReq. Explanations also show as tool tips in the forms.
+* Make sure your names are well choses and your requirements well written.
+** Requirements should be testable, concise, unambiguous, feasible, etc. (note that this very sentence is ''not'' a requirement but more like a goal or even a wish...).
+* Do not hesitate to use the topic pages to discuss risks, feasibility, rationales, etc. for your requirements. Sign and date your comments.
+
+-- Main.DanielAmyot - 16 Jan 2005
