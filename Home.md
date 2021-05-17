@@ -25,11 +25,6 @@ src="/ucm/pub/ProjetSEG/WebHome/downloadButton.png" height="63"
     compatible with Eclipse 3.x, please use [jUCMNav
     v5.4.0](JUCMNavRelease540)
 
-\</td\> \<td\> \</td\>\<td align="center"\> %ATTACHURL%/LogoFinal.gif
-\<br /\> \<script type='text/javascript'
-src='<https://www.openhub.net/p/jucmnav/widgets/project_partner_badge?format=js>'\>\</script\>
-\</td\> \</tr\> \</tbody\>\</table\>
-
 ## jUCMNav - Eclipse plugin for the User Requirements Notation
 
 jUCMNav is a **free**, Eclipse-based graphical editor and an analysis
