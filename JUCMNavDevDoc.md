@@ -1,0 +1,135 @@
+# Developer Documentation
+
+This page contains documentation to help new developers catch onto how
+jUCMNav works. Pretty much everything that is here is a must read, in my
+opinion. The documentation is ordered in such a way that a neophyte
+should read the documentation sequentially. We have added a small UCM to
+show alternative reading tracks.
+
+\<a rel="license"
+href="<http://creativecommons.org/licenses/by/2.0/ca/>"\>\<img
+alt="Creative Commons License"
+src="<http://creativecommons.org/images/public/somerights20.png>"
+border="0" /\>\</a\>\<br /\>This work is licensed under a \<a
+rel="license"
+href="<http://creativecommons.org/licenses/by/2.0/ca/>"\>Creative
+Commons Attribution 2.0 Canada License\</a\>.
+
+\<table cellspacing="5" cellpadding="5" border="0"\>\<tbody\>\<tr\>\<td
+width="525" valign="top"\>
+
+## FAQS (predictive more than responsive)
+
+### Environment / New Developers
+
+#### For Starters
+
+  - DevDocGeneralOverview: General Overview
+  - DevDocCheckoutCode: How to checkout the code and setup the project
+  - DevDocCodingStandards: Coding Standards
+  - DevDocPluginXML: How does Eclipse know what our plugin can do?
+
+#### Testing-related stuff; read once before starting
+
+  - DevDocCommands: Command Structure
+  - CommandLinePDEJUnit: How to run JUnit plug-in tests from the command
+    line
+  - DevDocPublishNewVersion: Overview of how to publish a new version of
+    jUCMNav.
+
+### EMF and Low level
+
+  - DevDocHowToUpdateMetamodel: How to update the URN and/or CORE
+    metamodels
+  - DevDocGenerateEMFModel: How to generate a modified EMF model
+  - DevDocModelUtilities: What utilities are in place to help with model
+    manipulations?
+  - DevDocModelCreationFactory: How do we get instances of new model
+    elements?
+  - DevDocEMFNotifications: How do EMF notifications work?
+  - DevDocMetamodelDocumentationUpdate: How to generate metamodel
+    documentation with Rose that all browsers can read?
+  - URNMetaModel: jUCMNav's metamodel
+
+### GEF
+
+#### Starting Point
+
+  - DevDocMultiPageEditor: How does the multipage editor work?
+  - DevDocUCMEditor: How does one editor work?
+  - DevDocEditPartCreation: How are the edit parts created?
+  - DevDocEditPolicies: What are edit policies and how do they work?
+  - DevDocFigures: How do figures work?
+  - DevDocPalette: How does the palette work?
+  - [Multi-level contextual menus in
+    Eclipse/GEF](http://blog.lavablast.com/2009/06/default.aspx)
+
+#### Extra [fluff](http://www.thebearmill.com); pretty mandatory stuff for the most part.
+
+  - DevDocIcons: How can I get access to icons?
+  - DevDocCommandGeneration: How are commands generated?
+  - DevDocDeletion: How does deletion work?
+  - DevDocProperties: How do the properties work?
+  - DevDocFileManagement: How are files saved?
+  - DevDocCommandStack: How does the command stack work?
+  - DevDocOutline: How does the outline work?
+  - DevDocContextMenu: How does the contextual menu work?
+  - DevDocConnectionRouter: How does the connection router work?
+  - DevDocWizards: How do wizards work?
+  - DevDocConnectionOnBottom: How did you put some things (like
+    components or paths) behind path nodes?
+  - DevDocStubDialog: How does the stub dialog work?
+  - DevDocI18n: How does the internationalization work?
+      - [Internationalization And Localization in Java and
+        Eclipse](InternationalizationAndLocalization)
+  - DevDocActions: How do actions work?
+
+### JUCMNav Specific
+
+#### General
+
+  - DevDocQueryInfrastructure: How does the query infrastructure work?
+  - DevDocOnlineHelp; How to update the online help and embed it in
+    jUCMNav?
+
+#### Algorithms / special cases
+
+  - DevDocSpecialCaseConnects: Special casing for Connects
+  - DevDocSpecialCaseTimeoutPaths: Timeout Paths
+  - DevDocAlgoDeletion: Deletion algorithms
+  - AutoLayout algorithm
+
+\</td\> \<td valign="top"\> %ATTACHURL%/JUCMNavDevDoc-Map2-Map.jpg
+\</td\> \</tr\> \</tbody\>\</table\>
+
+## Extension Guides
+
+  - DevDocPlugin: Creating a plugin for jUCMNav
+    <span class="twiki-macro N"></span>
+  - DevDocImportExportExtensionPoints: Import/Export extension points
+    <span class="twiki-macro N"></span>
+  - DevDocGuideAddElement: What do I need to do to add a new UCM element
+    to the tool?
+  - DevDocRulesAndMetrics: What do I need to do to add new default rules
+    and/or metrics to the tool?
+
+## Quick Facts
+
+*Quick facts that we learned during the development process that might
+interest some people*
+
+  - [Quick Eclipse Facts](Quick%20Eclipse%20Facts)
+  - [Quick Eclipse + GEF + EMF dev facts](QuickEclipseDevFacts)
+  - QuickBuildingWithAntFacts
+  - QuickEclipseResourcesFacts
+  - [Quick TWikiForms Facts](QuickTwikiFormsFacts)
+
+## Additional reading material
+
+  - GefForDummies: (French) A guide explaining our understanding of GEF
+    at the start of the project.
+  - TwikiPlugins: Potential TWiki plug-ins of interest
+  - [jUCMNav on Linux on Virtual PC.](JucmnavLinux)
+
+\<script type="text/javascript"
+src="<http://www.ohloh.net/projects/11712/widgets/project_languages>"\>\</script\>
