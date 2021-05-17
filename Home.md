@@ -85,7 +85,7 @@ valign="top"\>\<td\> %ATTACHURL%/ToolAnim.gif \</td\>\<td\>
 
 ## Subprojects
 
-  - GoalProcessConsistency Project <span class="twiki-macro N"></span>
+  - [GoalProcessConsistency](GoalProcessConsistency) Project <span class="twiki-macro N"></span>
   - [UcmScenariosToTdl](UcmScenariosToTdl) Project
   - [Aspect-oriented User Requirements Notation](AoURN) Project
   - [AoUrnToRam Transformation](AoUrnToRamWebsite) Project
