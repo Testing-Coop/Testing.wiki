@@ -1,0 +1,58 @@
+== Current Requirements
+
+<form name="new"
+action="%SCRIPTURLPATH%/edit%SCRIPTSUFFIX%/[.twiki-macro .INTURLENCODE]#%WEB%#/">
+
+* Add a new requirement: <input type="text" name="topic" value="Req"
+size="30" /> <input type="hidden" name="formtemplate" value="FormForReq"
+/> <input type="hidden" name="topicparent" value="%TOPIC%" /> <input
+type="hidden" name="onlywikiname" value="on" /> <input type="hidden"
+name="onlynewtopic" value="on" /> <input type="hidden"
+name="FormForReq.Author" value="Main.DanielAmyot" /> <input
+type="submit" value="Create" /> <br>(Requirement name format is
+ReqNameOfRequirement)
+
+</form>
+
+[.twiki-macro .SEARCH]##
+
+----
+
+== jUCMNav 2.0 Requirements
+
+* link:JUCMNavRequirementsVer2[List of jUCMNav 2.0 Requirements]
+
+----
+
+== Reports
+
+* link:AuthorsOfReqReport[Requirements by authors].
+* link:VerificationOfReqReport[Verification strategies and related test
+cases].
+* link:MustDoReport[Mandatory high/low with all information]
+* Here is a link:SummaryOfReqDiscussions[summary of the discussions]
+(risks, rationales, feasibility) related to our requirements.
+
+----
+
+== Guidelines
+
+Twiki.TWikiForms will be used to manage requirements. See
+QuickTwikiFormsFacts for explanations on such forms.
+
+* Each new requirement goes into a new topic page starting with *_Req_*
+** This also means *_no_* other topic page in this Wiki should have this
+prefix.
+* In the form, the name of the requirement should be the same as the
+topic page's.
+* The fields are briefly explained in FormForReq. Explanations also show
+as tool tips in the forms.
+* Make sure your names are well choses and your requirements well
+written.
+** Requirements should be testable, concise, unambiguous, feasible, etc.
+(note that this very sentence is _not_ a requirement but more like a
+goal or even a wish...).
+* Do not hesitate to use the topic pages to discuss risks, feasibility,
+rationales, etc. for your requirements. Sign and date your comments.
+
+-- Main.DanielAmyot - 16 Jan 2005
