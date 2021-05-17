@@ -39,28 +39,28 @@ width="525" valign="top"\>
 
 ### EMF and Low level
 
-  - DevDocHowToUpdateMetamodel: How to update the URN and/or CORE
+  - [Dev Doc How To Update Metamodel](DevDocHowToUpdateMetamodel): How to update the URN and/or CORE
     metamodels
-  - DevDocGenerateEMFModel: How to generate a modified EMF model
-  - DevDocModelUtilities: What utilities are in place to help with model
+  - [Dev Doc Generate EMFModel](DevDocGenerateEMFModel): How to generate a modified EMF model
+  - [Dev Doc Model Utilities](DevDocModelUtilities): What utilities are in place to help with model
     manipulations?
-  - DevDocModelCreationFactory: How do we get instances of new model
+  - [Dev Doc Model Creation Factory](DevDocModelCreationFactory): How do we get instances of new model
     elements?
-  - DevDocEMFNotifications: How do EMF notifications work?
-  - DevDocMetamodelDocumentationUpdate: How to generate metamodel
+  - [Dev Doc EMFNotifications](DevDocEMFNotifications): How do EMF notifications work?
+  - [Dev Doc Meta model Documentation Update](DevDocMetamodelDocumentationUpdate): How to generate metamodel
     documentation with Rose that all browsers can read?
-  - URNMetaModel: jUCMNav's metamodel
+  - [URN MetaModel](URNMetaModel): jUCMNav's metamodel
 
 ### GEF
 
 #### Starting Point
 
-  - DevDocMultiPageEditor: How does the multipage editor work?
-  - DevDocUCMEditor: How does one editor work?
-  - DevDocEditPartCreation: How are the edit parts created?
-  - DevDocEditPolicies: What are edit policies and how do they work?
-  - DevDocFigures: How do figures work?
-  - DevDocPalette: How does the palette work?
+  - [Dev Doc Multi Page Editor](DevDocMultiPageEditor): How does the multipage editor work?
+  - [Dev Doc UCMEditor](DevDocUCMEditor): How does one editor work?
+  - [Dev Doc Edit Part Creation](DevDocEditPartCreation): How are the edit parts created?
+  - [DevDocEditPolicies](DevDocEditPolicies): What are edit policies and how do they work?
+  - [Dev Doc Figures](DevDocFigures): How do figures work?
+  - [Dev Doc Palette](DevDocPalette): How does the palette work?
   - [Multi-level contextual menus in
     Eclipse/GEF](http://blog.lavablast.com/2009/06/default.aspx)
 
