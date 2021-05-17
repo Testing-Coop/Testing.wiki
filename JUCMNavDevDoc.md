@@ -24,10 +24,10 @@ width="525" valign="top"\>
 
 #### For Starters
 
-  - DevDocGeneralOverview: General Overview
-  - DevDocCheckoutCode: How to checkout the code and setup the project
-  - DevDocCodingStandards: Coding Standards
-  - DevDocPluginXML: How does Eclipse know what our plugin can do?
+  - [Dev Doc General Overview](DevDocGeneralOverview): General Overview
+  - [DevDocCheckoutCode](DevDocCheckoutCode): How to checkout the code and setup the project
+  - [Dev Doc Coding Standards](DevDocCodingStandards): Coding Standards
+  - [Dev Doc Plugin XML](DevDocPluginXML): How does Eclipse know what our plugin can do?
 
 #### Testing-related stuff; read once before starting
 
