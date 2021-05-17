@@ -66,23 +66,23 @@ width="525" valign="top"\>
 
 #### Extra [fluff](http://www.thebearmill.com); pretty mandatory stuff for the most part.
 
-  - DevDocIcons: How can I get access to icons?
-  - DevDocCommandGeneration: How are commands generated?
-  - DevDocDeletion: How does deletion work?
-  - DevDocProperties: How do the properties work?
-  - DevDocFileManagement: How are files saved?
-  - DevDocCommandStack: How does the command stack work?
-  - DevDocOutline: How does the outline work?
-  - DevDocContextMenu: How does the contextual menu work?
-  - DevDocConnectionRouter: How does the connection router work?
-  - DevDocWizards: How do wizards work?
-  - DevDocConnectionOnBottom: How did you put some things (like
+  - [Dev Doc Icons](DevDocIcons): How can I get access to icons?
+  - [Dev Doc Command Generation](DevDocCommandGeneration): How are commands generated?
+  - [Dev Doc Deletion](DevDocDeletion): How does deletion work?
+  - [Dev Doc Properties](DevDocProperties): How do the properties work?
+  - [Dev Doc File Management](DevDocFileManagement): How are files saved?
+  - [Dev Doc Command Stack](DevDocCommandStack): How does the command stack work?
+  - [Dev Doc Outline](DevDocOutline): How does the outline work?
+  - [Dev Doc Context Menu](DevDocContextMenu): How does the contextual menu work?
+  - [Dev Doc Connection Router](DevDocConnectionRouter): How does the connection router work?
+  - [Dev Doc Wizards](DevDocWizards): How do wizards work?
+  - [Dev Doc Connection On Bottom](DevDocConnectionOnBottom): How did you put some things (like
     components or paths) behind path nodes?
-  - DevDocStubDialog: How does the stub dialog work?
-  - DevDocI18n: How does the internationalization work?
+  - [Dev Doc Stub Dialog](DevDocStubDialog): How does the stub dialog work?
+  - [Dev Doc I18n](DevDocI18n): How does the internationalization work?
       - [Internationalization And Localization in Java and
         Eclipse](InternationalizationAndLocalization)
-  - DevDocActions: How do actions work?
+  - [Dev Doc Actions](DevDocActions): How do actions work?
 
 ### JUCMNav Specific
 
