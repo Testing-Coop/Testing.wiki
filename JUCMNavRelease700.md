@@ -1,11 +1,5 @@
 # jUCMNav v7.0.0
 
-\<img alt=""
-src="<http://jucmnav.softwareengineering.ca/twiki/pub/ProjetSEG/WebHome/LogoFinal.gif>"
-style="float: right" /\>
-
-<span class="twiki-macro TOC"></span>
-
 -----
 
 ## Important Note
