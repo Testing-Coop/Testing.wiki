@@ -55,6 +55,6 @@
 
 ## ModelCreationFactory
 
-\* See DevDocModelCreationFactory
+\* See [Dev Doc Model Creation Factory](DevDocModelCreationFactory)
 
 \-- Main.JasonKealey - 11 Jul 2005
