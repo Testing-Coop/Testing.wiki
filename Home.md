@@ -7,9 +7,8 @@ width="62" alt="downloadButton.png"
 src="/ucm/pub/ProjetSEG/WebHome/downloadButton.png" height="63"
 /\>\</a\>\</td\> \<td\>
 
-## [jUCMNav v7.0.0 Release Notes\<br /\> (Latest stable, September 9, 2016)](JUCMNavRelease700)
+## [jUCMNav v7.0.0 Release Notes (Latest stable, September 9, 2016)](JUCMNavRelease700)
 
-\</td\>\</tr\>\</tbody\>\</table\>
 
   - <span class="twiki-macro N"></span> Better support for the creation
     of feature models
