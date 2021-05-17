@@ -1,7 +1,4 @@
-\<table cellspacing="0" cellpadding="0" border="0"\> \<tbody\>\<tr\>
-\<td\>
-
-# jUCMNav: \_Juice up your modelling\_
+# jUCMNav: Juice up your modelling!
 
 \<table cellspacing="3" cellpadding="0" border="0"\> \<tbody\>\<tr\>
 \<td\>\<a
