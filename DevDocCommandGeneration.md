@@ -5,7 +5,7 @@
   - Commands are the foundation of modifications in GEF.
   - They encapsulate changes to be done, and how these changes can be
     undone.
-  - See DevDocCommands for a good idea of how to structure your
+  - See [Dev Doc Commands](DevDocCommands) for a good idea of how to structure your
     commands, to ensure proper testing.
   - Our commands are located in seg.jUCMNav.model.commands
 
