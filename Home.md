@@ -124,9 +124,7 @@ valign="top"\>\<td\> %ATTACHURL%/ToolAnim.gif \</td\>\<td\>
   - GEF Description:
     [page 1](http://eclipsewiki.editme.com/GefDescription) -
     [page 2](http://eclipsewiki.editme.com/GefDescription2)
-  - \<a
-    href="<http://www.redbooks.ibm.com/redbooks/pdfs/sg246302.pdf>"\>GEF
-    + EMF red book\</a\>
+  - [GEF + EMF red book](http://www.redbooks.ibm.com/redbooks/pdfs/sg246302.pdf)
   - [JUnit + Eclipse
     Plugins](http://today.java.net/today/2004/02/02/ch12Eclipse.pdf)
   - [SWT
