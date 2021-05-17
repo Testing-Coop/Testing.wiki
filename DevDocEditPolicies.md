@@ -113,7 +113,7 @@ registered our pathnodes and node connections as editparts that could
 have children. Therefore, when one drags a path node over another one,
 the framework fires an event informing the map edit part that it has
 lost a child, and another to inform the recipient that it has gained
-one. If you refer to DevDocEditPartCreation, I believe this is to allow
+one. If you refer to [Dev Doc Edit Part Creation](DevDocEditPartCreation), I believe this is to allow
 children to be moved from one parent to the other. However, we don't
 want this to happen at all. We're simply taking this notification and
 returning commands that transform the model but have nothing to do with
