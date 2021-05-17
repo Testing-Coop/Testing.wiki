@@ -1,82 +1,72 @@
-# SEG4910 + SEG4911: Software Engineering Capstone Project
+# General Overview
 
-## Milestones
+jUCMNav is built using the Eclipse structure, the Eclipse Modeling
+Framework (EMF) and the Graphical Editing Framework (GEF).
 
-  - MilestoneZero (Formated 2005-01-13)
-  - MilestoneOne (Jan 28th)
-      - MilestoneOneMockup
-      - MilestoneOneStatusReport
-  - MilestoneTwo (Feb 18th)
-      - UCMNavRequirements
-      - UIMockupDetailsViews
-      - MilestoneTwoStatusReport
-  - MilestoneThree (Mar 18th) - Presentation on March 31st
-      - MilestoneThreeStatusReport
-      - JUnitTestPlan
-      - InteractionScenarios
-      - MilestoneThreeAudit
-  - MilestoneFour (May 13th)
-      - MilestoneFourStatusReport
-  - MilestoneFive (Jun 17th)
-      - MilestoneFiveStatusReport
-  - MilestoneSix (Jul 15th)
+## EMF
 
-\<table\> \<tr\> \<td valign=top\>
+  - The EMF packages [generated from the URN
+    metamodel](DevDocGenerateEMFModel) are urn, urncore, ucm, grl.
+  - EMF generates an interface for all our packages, classes, interfaces
+    and places it in the appropriate packages.
+  - EMF generates implementations for all of these interfaces and saves
+    them in the **impl** subdirectory of the folder where the interface
+    is stored. For example, urn.URNspec is an interface, implemented by
+    urn.impl.URNspecImpl.
+  - jUCMNav code is located in the seg.jUCMNav package.
+  - The seg.jUCMNav.model package contains low level commands and
+    algorithms that traverse and manipulate the model which is an
+    instance of the urncore.URNspec.
+      - seg.jUCMNav.model.commands are [covered separately
+        here](DevDocCommandGeneration).
+      - seg.jUCMNav.model.util contains utilities that are used
+        throughout the code base. A sub-package contains the model
+        explorer, used mainly for path traversal.
+  - The seg.jUCMNav.emf package is for the regeneration of the
+    automatically generated code. No code is contained here.
 
-## Meetings
+## Eclipse
 
-  - 2004-12-14 [Meeting d'introduction](ProjetSEG.MeetingDec14)
-  - 2004-12-22 [Buts et exigences informelles](ProjetSEG.MeetingDec22)
-  - 2005-01-10 [Preparation](PrepMeetingJan10),
-    [Meeting](ProjetSEG.MeetingJan10)
-  - 2005-01-11 [Meeting](ProjetSEG.MeetingJan11)
-  - 2005-01-13 [Informal discussion](MeetingJan13), defined
-    [Micro-Objectives](MicroObjectives) and [Milestone One
-    Mockup](Milestone%20One%20Mockup)
-  - 2005-01-17 [Preparation](PrepMeetingJan17),
-    [Meeting](ProjetSEG.MeetingJan17), [Meeting with Stéphane
-    Somé](ProjetSEG.MeetingJan17Some)
-  - 2005-01-24 [Preparation](PrepMeetingJan24)
-  - 2005-01-31 [Preparation (Lengthy)](PrepMeetingJan31) [Meeting
-    Notes](MeetingJan31)
-  - 2005-02-07 [Preparation](PrepMeetingFeb07)
-  - 2005-02-14 [Preparation](PrepMeetingFeb14) :love:
-  - 2005-02-28 [Preparation](PrepMeetingFeb28)
-  - 2005-03-07 [Preparation](MilestoneThreeDiscussion%20)
-  - 2005-03-14 [Preparation](PrepMeetingMar14)
-  - 2005-03-21 [Preparation](PrepMeetingMar21)
-  - 2005-03-28 Holiday; replaced with ad-hoc meeting.
-  - 2005-04-04 Daniel in Russia.
-  - 2005-04-11 [Preparation](PrepMeetingApr11)
-  - 2005-04-13 [Présentation École Secondaire
-    L'Héritage](PresentationEcoleSecondaireHeritage)
-  - 2005-04-18 [Preparation](PrepMeetingApr18)
-  - 2005-04-29 [Preparation](PrepmeetingApr29)
-  - 2005-05-04 [Preparation](PrepmeetingMai04)
-  - 2005-05-11 [Preparation](PreMeetingMay11)
-  - 2005-05-18 [Preparation](PreMeetingMay18)
-  - 2005-05-25 [Preparation](PrepMeetingMay25)
-  - 2005-06-01 [Preparation](PrepMeetingJune1)
-  - 2005-06-08 [Preparation](PrepMeetingJune8)
-  - 2005-06-15 [Preparation](PrepMeetingJune15)
-  - 2005-06-22 Daniel Grimstad
-  - 2005-06-29 [Preparation](PrepMeetingJune29)
-  - 2005-07-05 [Preparation](PrepMeetingJuly05)
-  - 2005-07-12 [Final Meeting](PrepMeetingJuly12)
+  - Simply put, jUCMNav is a collection of views and an editor, working
+    on an instance of the metamodel. It is registered with the Eclipse
+    framework using the plugin.xml file.
+  - Classes directly pertaining to the editor are located in the
+    seg.jUCMNav.editors package.
+  - Classes directly pertaining to the views are located in the
+    seg.jUCMNav.views package. These are mostly GEF specific.
+  - Our JUnit tests are located in the seg.jUCMNav.tests package.
+  - The seg.jUCMNav.actions and seg.jUCMNav.editors.actionContributors
+    packages contain actions and action contributions that are used to:
+      - Build toolbars
+      - Build menus
+      - Build contextual menus
 
-\</td\> \<td valign=top\>
+## GEF & Draw2D
 
-## Calendar
-
-  - [Project Calendar](ProjectCalendar)
-  - [Project Schedule](ProjectSchedule)
-
-## Courses
-
-  - 2005-02-03 PeytonCourse4910Feb03, PeytonCourse4911Feb03
-  - 2005-03-03 PeytonCourse4910Mar03, PeytonCourse4911Mar03
-  - 2005-03-08 PeytonCourse4911Mar08
-
-\</td\> \</tr\> \</table\>
-
-\-- Main.JasonKealey - 20 Jul 2005
+  - The remaining packages are mostly GEF specific.
+  - GEF uses a model-controller-view architecture.
+  - As stated previously, an instance of URNspec is the model part.
+  - Simply put, seg.jUCMNav.figures represents the (low level) view part
+      - These are Draw2D figures that are rendered on a pane. They
+        should not do much more that draw themselves.
+  - Simply put, seg.jUCMNav.editparts represents the controller part
+      - As editparts are asked for their figure, it can be
+        self-contained. However, we keep all the figures in the
+        seg.jUCMNav.figures.
+      - Editparts can be selected, manipulated, etc.
+      - Each edit part is linked to one and only one model element. (We
+        have exceptions). It is a listener of this element (an adapter
+        in EMF terms).
+      - One model element can have multiple editparts associated to it.
+        This way, multiple views can listen to the same object.
+      - Each editpart can list its model children to allow for the
+        creation of other editparts.
+      - GEF recommends that an editpart's behaviour be contained in an
+        edit policy (seg.jUCMNav.editpolicies) which is attached to it
+        at runtime. This is very useful when multiple editparts have the
+        same behaviour: PathNodeEditPart (in the editor) and
+        PathNodeTreeEditPart (in the outline view) can therefore share
+        the same behaviour while extending different classes.
+  - Path splines are generated and managed by the [connection
+    router](DevDocConnectionRouter) that is registered. See
+    seg.jUCMNav.figures.router
