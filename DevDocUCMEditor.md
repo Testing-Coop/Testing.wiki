@@ -2,7 +2,7 @@
 
 ## Overview
 
-As described in DevDocMultiPageEditor, a URNspec is opened, and for each
+As described in [Dev Doc Multi Page Editor](DevDocMultiPageEditor), a URNspec is opened, and for each
 Map a new tab is created. This tab contains a new instance of the
 UcmEditor.
 
