@@ -1,72 +1,141 @@
-# General Overview
+\<table cellspacing="0" cellpadding="0" border="0"\> \<tbody\>\<tr\>
+\<td\>
 
-jUCMNav is built using the Eclipse structure, the Eclipse Modeling
-Framework (EMF) and the Graphical Editing Framework (GEF).
+# jUCMNav: \_Juice up your modelling\_
 
-## EMF
+\<table cellspacing="3" cellpadding="0" border="0"\> \<tbody\>\<tr\>
+\<td\>\<a
+href="<http://jucmnav.softwareengineering.ca/ucm/bin/view/ProjetSEG/DownloadingAndInstallation>"\>\<img
+width="62" alt="downloadButton.png"
+src="/ucm/pub/ProjetSEG/WebHome/downloadButton.png" height="63"
+/\>\</a\>\</td\> \<td\>
 
-  - The EMF packages [generated from the URN
-    metamodel](DevDocGenerateEMFModel) are urn, urncore, ucm, grl.
-  - EMF generates an interface for all our packages, classes, interfaces
-    and places it in the appropriate packages.
-  - EMF generates implementations for all of these interfaces and saves
-    them in the **impl** subdirectory of the folder where the interface
-    is stored. For example, urn.URNspec is an interface, implemented by
-    urn.impl.URNspecImpl.
-  - jUCMNav code is located in the seg.jUCMNav package.
-  - The seg.jUCMNav.model package contains low level commands and
-    algorithms that traverse and manipulate the model which is an
-    instance of the urncore.URNspec.
-      - seg.jUCMNav.model.commands are [covered separately
-        here](DevDocCommandGeneration).
-      - seg.jUCMNav.model.util contains utilities that are used
-        throughout the code base. A sub-package contains the model
-        explorer, used mainly for path traversal.
-  - The seg.jUCMNav.emf package is for the regeneration of the
-    automatically generated code. No code is contained here.
+## [jUCMNav v7.0.0 Release Notes\<br /\> (Latest stable, September 9, 2016)](JUCMNavRelease700)
 
-## Eclipse
+\</td\>\</tr\>\</tbody\>\</table\>
 
-  - Simply put, jUCMNav is a collection of views and an editor, working
-    on an instance of the metamodel. It is registered with the Eclipse
-    framework using the plugin.xml file.
-  - Classes directly pertaining to the editor are located in the
-    seg.jUCMNav.editors package.
-  - Classes directly pertaining to the views are located in the
-    seg.jUCMNav.views package. These are mostly GEF specific.
-  - Our JUnit tests are located in the seg.jUCMNav.tests package.
-  - The seg.jUCMNav.actions and seg.jUCMNav.editors.actionContributors
-    packages contain actions and action contributions that are used to:
-      - Build toolbars
-      - Build menus
-      - Build contextual menus
+  - <span class="twiki-macro N"></span> Better support for the creation
+    of feature models
+  - <span class="twiki-macro N"></span> Aggregate contributions in goal
+    models
+  - <span class="twiki-macro N"></span> Initial support for CoURN
+    (Concern-Oriented User Requirements Notation)
+  - <span class="twiki-macro N"></span> Reusable elements in
+    feature/goal models of CoURN models
+  - <span class="twiki-macro N"></span> Evaluation of goal and feature
+    models with reused elements in a CoURN model
+  - <span class="twiki-macro N"></span> Updated URN Metamodel
+  - **NOTE**: Releases 7.0.0 requires\* Eclipse 4.x. For a version
+    compatible with Eclipse 3.x, please use [jUCMNav
+    v5.4.0](JUCMNavRelease540)
 
-## GEF & Draw2D
+\</td\> \<td\> \</td\>\<td align="center"\> %ATTACHURL%/LogoFinal.gif
+\<br /\> \<script type='text/javascript'
+src='<https://www.openhub.net/p/jucmnav/widgets/project_partner_badge?format=js>'\>\</script\>
+\</td\> \</tr\> \</tbody\>\</table\>
 
-  - The remaining packages are mostly GEF specific.
-  - GEF uses a model-controller-view architecture.
-  - As stated previously, an instance of URNspec is the model part.
-  - Simply put, seg.jUCMNav.figures represents the (low level) view part
-      - These are Draw2D figures that are rendered on a pane. They
-        should not do much more that draw themselves.
-  - Simply put, seg.jUCMNav.editparts represents the controller part
-      - As editparts are asked for their figure, it can be
-        self-contained. However, we keep all the figures in the
-        seg.jUCMNav.figures.
-      - Editparts can be selected, manipulated, etc.
-      - Each edit part is linked to one and only one model element. (We
-        have exceptions). It is a listener of this element (an adapter
-        in EMF terms).
-      - One model element can have multiple editparts associated to it.
-        This way, multiple views can listen to the same object.
-      - Each editpart can list its model children to allow for the
-        creation of other editparts.
-      - GEF recommends that an editpart's behaviour be contained in an
-        edit policy (seg.jUCMNav.editpolicies) which is attached to it
-        at runtime. This is very useful when multiple editparts have the
-        same behaviour: PathNodeEditPart (in the editor) and
-        PathNodeTreeEditPart (in the outline view) can therefore share
-        the same behaviour while extending different classes.
-  - Path splines are generated and managed by the [connection
-    router](DevDocConnectionRouter) that is registered. See
-    seg.jUCMNav.figures.router
+## jUCMNav - Eclipse plugin for the User Requirements Notation
+
+jUCMNav is a **free**, Eclipse-based graphical editor and an analysis
+and transformation tool for the User Requirements Notation (URN). URN is
+intended for the elicitation, analysis, specification, and validation of
+requirements. URN combines two complementary views: one for goals
+provided by the Goal-oriented Requirement Language (GRL) and one for
+scenarios provided by the Use Case Map (UCM) notation. In addition,
+jUCMNav support Feature Models, as well as the visualization of
+scenarios with Message Sequence Charts \[ [More...](HelpOnLine) \] \<br
+/\> \<table cellspacing="1" cellpadding="0" border="0"\> \<tbody\>\<tr
+valign="top"\>\<td\> %ATTACHURL%/ToolAnim.gif \</td\>\<td\>
+
+  - [Download v7.0.0](JUCMNavRelease700)
+    <span class="twiki-macro N"></span>
+  - [Requirements and Installation](DownloadingAndInstallation), with
+    [Demo](InstallationDemo)
+  - [jUCMNav Online Help](HelpOnLine)
+  - [jUCMNav Tutorials](JUCMNavTutorials)
+  - Feeling adventurous? Install our [Latest
+    Build](http://jucmnav.softwareengineering.ca/ccbuilds/artifacts/seg.jUCMNav/latest/)
+      - Save the .jar file to replace your
+        eclipse/plugins/seg.jUCMNav\_\*.jar plug-in
+  - [All Past
+    Builds](http://jucmnav.softwareengineering.ca/ccbuilds/artifacts/seg.jUCMNav/)
+
+\</td\>\</tr\>\</tbody\>\</table\>
+
+\<table cellspacing="1" cellpadding="0" border="0"\> \<tbody\>
+\<tr\>\<td valign="top"\>
+
+## Developer Information
+
+  - [jUCMNav Developer Documentation](JUCMNavDevDoc)
+  - [jUCMNav Metamodel](URNMetaModel)
+  - [Key differences between the Z.151 (URN) standard and
+    jUCMNav](KeyDifferences)
+  - [jUCMNav Requirements](UCMNavRequirements)
+  - [jUCMNav 2.0 Requirements (GRL)](JUCMNavRequirementsVer2)
+  - [jUCMNav Semantics Requirements](JUCMNavSemanticsRequirements)
+  - [jUCMNav Requirements
+    Prioritization](JUCMNavRequirementsPrioritization)
+  - [List of subjects to cover when introducing someone to the Eclipse
+    development](DevelopingWithEclipse)
+  - [Test Plans for jUCMNav](JUCMNavTesting)
+  - [Fancy diagrams for documentation](JUCMNavFancyDiagrams)
+
+\</td\>\<td valign="top"\>
+
+## Subprojects
+
+  - GoalProcessConsistency Project <span class="twiki-macro N"></span>
+  - [UcmScenariosToTdl](UcmScenariosToTdl) Project
+  - [Aspect-oriented User Requirements Notation](AoURN) Project
+  - [AoUrnToRam Transformation](AoUrnToRamWebsite) Project
+  - [Feature Modeling](FeatureModeling) Project
+    <span class="twiki-macro N"></span>
+  - LegalModelImport Project
+  - [Standard URN (Z.151) Import/Export](Z151ImportExport) Project
+  - [Semantic Verification and Metrics](SemanticVerification) Project
+  - AutoLayout Project
+  - DoorsExport Project
+  - UCEdImport Project
+  - CsmExport Project
+  - UcmScenarios Project
+
+\</td\>\</tr\> \<tr\>\<td valign="top"\>
+
+## Developer/User Links
+
+  - Update Site:
+    <http://jucmnav.softwareengineering.ca/jucmnav/updatesite/>
+  - [jUCMNav BugZilla](http://jucmnav.softwareengineering.ca/bugzilla/)
+  - [jUCMNav statistics](http://www.eecs.uottawa.ca/~damyot/stats/) on
+    [StatSVN](http://www.statsvn.org):
+  - [jUCMNav statistics on
+    Ohloh](http://www.ohloh.net/projects/11712?p=jUCMNav)
+  - [User Requirements Notation](http://www.usecasemaps.org)
+  - [URN Virtual Library](http://www.usecasemaps.org/pub)
+  - Shameless plug: [JUCM Inc.: software development for
+    jUCMNav](http://jucm.ca/)
+  - [Original Software Engineering Capstone Project](SEG4910) (2005)
+
+\</td\>\<td valign="top"\>
+
+## External Reading Material
+
+  - GEF Description:
+    [page 1](http://eclipsewiki.editme.com/GefDescription) -
+    [page 2](http://eclipsewiki.editme.com/GefDescription2)
+  - \<a
+    href="<http://www.redbooks.ibm.com/redbooks/pdfs/sg246302.pdf>"\>GEF
+    + EMF red book\</a\>
+  - [JUnit + Eclipse
+    Plugins](http://today.java.net/today/2004/02/02/ch12Eclipse.pdf)
+  - [SWT
+    Widgets](http://www.developer.com/java/other/article.php/10936_3330861_1)
+  - [Eclipse User Interface
+    Guidelines](http://www.eclipse.org/articles/Article-UI-Guidelines/Contents.html)
+
+\</td\>\</tr\>\</tbody\> \</table\>
+
+## Site Tools of the <span class="twiki-macro WEB"></span> Web
+
+<span class="twiki-macro INCLUDE">%TWIKIWEB%.WebSiteTools</span>
