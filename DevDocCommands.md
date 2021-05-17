@@ -1,7 +1,7 @@
 # Command Structure, Learn By Example
 
   - Here's how to implement the latest Eclipse's API for commands
-    DevDocNewCommandStructure
+    [Dev Doc New Command Structure](DevDocNewCommandStructure)
 
 <!-- end list -->
 
