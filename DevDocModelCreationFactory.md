@@ -2,7 +2,7 @@
 
 ## Overview
 
-  - As mentioned in DevDocPalette, the palette requires a model creation
+  - As mentioned in [Dev Doc Palette](DevDocPalette), the palette requires a model creation
     factory to support the creation tools. The factory's constructor
     requires the class to be created.
   - EMF provides factories to generate instances of elements.
