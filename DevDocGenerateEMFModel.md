@@ -1,7 +1,7 @@
 # EMF for dummies
 
 The following instructions are outdated and only apply to URN metamodel
-version 0.26 and earlier. Please see DevDocHowToUpdateMetamodel for
+version 0.26 and earlier. Please see [Dev Doc How To Update Metamodel](DevDocHowToUpdateMetamodel) for
 later versions.
 
 ## Easy way:
