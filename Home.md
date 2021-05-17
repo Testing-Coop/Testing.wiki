@@ -91,7 +91,7 @@ valign="top"\>\<td\> %ATTACHURL%/ToolAnim.gif \</td\>\<td\>
   - [AoUrnToRam Transformation](AoUrnToRamWebsite) Project
   - [Feature Modeling](FeatureModeling) Project
     <span class="twiki-macro N"></span>
-  - LegalModelImport Project
+  - [Legal Model Import](LegalModelImport) Project
   - [Standard URN (Z.151) Import/Export](Z151ImportExport) Project
   - [Semantic Verification and Metrics](SemanticVerification) Project
   - [Auto Layout](AutoLayout) Project
