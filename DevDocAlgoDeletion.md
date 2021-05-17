@@ -1,9 +1,12 @@
 # Deletion Algorithms
 
-## Overview \* Our delete uses custom algorithms to achieve its goals. ---++ DeletePathCommand
+## Overview 
+\* Our delete uses custom algorithms to achieve its goals. 
 
-\* Command to delete a path, starting with a StartPoint or EndPoint. \*
-General algorithm: \* Given a StartPoint, traverse path in the proper
+## DeletePathCommand
+
+\* Command to delete a path, starting with a StartPoint or EndPoint. 
+\*General algorithm: \* Given a StartPoint, traverse path in the proper
 direction until you find a path node with something else than 1 in / 1
 out. \* This new PathNode is either an EndPoint or a PathNode with
 multiple connections. \* If its not an EndPoint, disconnect your branch
