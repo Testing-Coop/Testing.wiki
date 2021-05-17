@@ -94,11 +94,11 @@ valign="top"\>\<td\> %ATTACHURL%/ToolAnim.gif \</td\>\<td\>
   - LegalModelImport Project
   - [Standard URN (Z.151) Import/Export](Z151ImportExport) Project
   - [Semantic Verification and Metrics](SemanticVerification) Project
-  - AutoLayout Project
-  - DoorsExport Project
-  - UCEdImport Project
-  - CsmExport Project
-  - UcmScenarios Project
+  - [Auto Layout](AutoLayout) Project
+  - [DoorsExport](DoorsExport) Project
+  - [UCEd Import](UCEdImport) Project
+  - [Csm Export](CsmExport) Project
+  - [Ucm Scenarios](UcmScenarios) Project
 
 \</td\>\</tr\> \<tr\>\<td valign="top"\>
 
