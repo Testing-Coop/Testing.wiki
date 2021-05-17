@@ -31,10 +31,10 @@ width="525" valign="top"\>
 
 #### Testing-related stuff; read once before starting
 
-  - DevDocCommands: Command Structure
-  - CommandLinePDEJUnit: How to run JUnit plug-in tests from the command
+  - [Dev Doc Commands](DevDocCommands): Command Structure
+  - [Command Line PDEJUnit](CommandLinePDEJUnit): How to run JUnit plug-in tests from the command
     line
-  - DevDocPublishNewVersion: Overview of how to publish a new version of
+  - [Dev Doc Publish New Version](DevDocPublishNewVersion): Overview of how to publish a new version of
     jUCMNav.
 
 ### EMF and Low level
