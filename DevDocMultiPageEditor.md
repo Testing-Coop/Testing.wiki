@@ -2,7 +2,7 @@
 
 ## Overview
 
-As described in DevDocPluginXML, Eclipse has associated .jucm files to a
+As described in [Dev Doc Plugin XML](DevDocPluginXML), Eclipse has associated .jucm files to a
 class implementing IEditorPart. This class is
 seg.jUCMNav.editors.UCMNavMultiPageEditor; it is our plugin's central
 class. Its main responsibilities are:
