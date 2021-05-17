@@ -34,9 +34,7 @@ requirements. URN combines two complementary views: one for goals
 provided by the Goal-oriented Requirement Language (GRL) and one for
 scenarios provided by the Use Case Map (UCM) notation. In addition,
 jUCMNav support Feature Models, as well as the visualization of
-scenarios with Message Sequence Charts \[ [More...](HelpOnLine) \] \<br
-/\> \<table cellspacing="1" cellpadding="0" border="0"\> \<tbody\>\<tr
-valign="top"\>\<td\> %ATTACHURL%/ToolAnim.gif \</td\>\<td\>
+scenarios with Message Sequence Charts \[ [More...](HelpOnLine) 
 
   - [Download v7.0.0](JUCMNavRelease700)
     <span class="twiki-macro N"></span>
