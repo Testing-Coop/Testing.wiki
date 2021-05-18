@@ -15,8 +15,6 @@ rel="license"
 href="<http://creativecommons.org/licenses/by/2.0/ca/>"\>Creative
 Commons Attribution 2.0 Canada License\</a\>.
 
-\<table cellspacing="5" cellpadding="5" border="0"\>\<tbody\>\<tr\>\<td
-width="525" valign="top"\>
 
 ## FAQS (predictive more than responsive)
 
