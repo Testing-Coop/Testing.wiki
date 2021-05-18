@@ -25,9 +25,9 @@
 
 ## Problems we've encountered \* The internationalization wizard (Eclipse 3.0 at least) isn't very intuitive at first. You have to play with it a bit to understand how it works.
 
-  - \*Warning: Please verify what it has done before committing. It
-    sometimes replaces entries in the messages file with empty
-    strings\!\!\*
+  - **\*Warning: Please verify what it has done before committing. It**
+    **sometimes replaces entries in the messages file with empty**
+    **strings\!\!\!***
   - The wizard doesn't load the existing string, accepting will flush
     the existing entry.
 
