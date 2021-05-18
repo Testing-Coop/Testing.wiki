@@ -24,7 +24,7 @@ of ways. See:
 
   - [Z.151 URN standard
     metamodel](Z.151URNStandardMetamodel)
-  - KeyDifferences between the standard metamodel and jUCMNav's.
+  - [Key Differences](KeyDifferences) between the standard metamodel and jUCMNav's.
 
 ## Download the Latest jUCMNav Metamodel, Version (0.29)
 
