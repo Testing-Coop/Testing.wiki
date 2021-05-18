@@ -29,18 +29,6 @@ overviews](JUCMNavRelease400#Video_Overviews).
 
 ### Selection of GRL Importance/Evaluation Values
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="656" HEIGHT="496"
-CODEBASE="<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>"\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/DemoGRLmenusImprovements.swf"\>
-\<PARAM NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM
-NAME=wmode VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/DemoGRLmenusImprovements.swf" WIDTH=639 HEIGHT=634
-quality=high loop=true wmode=transparent
-TYPE="application/x-shockwave-flash"
-PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>"\>
-\</EMBED\> \</OBJECT\>
-
 ### Management and Usage of Semantic Rules and of Metrics
 
 **Preference pages**
