@@ -88,29 +88,26 @@ width="525" valign="top"\>
 
 #### General
 
-  - DevDocQueryInfrastructure: How does the query infrastructure work?
-  - DevDocOnlineHelp; How to update the online help and embed it in
+  - [Dev Doc Query Infrastructure](DevDocQueryInfrastructure): How does the query infrastructure work?
+  - [Dev Doc Online Help](DevDocOnlineHelp); How to update the online help and embed it in
     jUCMNav?
 
 #### Algorithms / special cases
 
-  - DevDocSpecialCaseConnects: Special casing for Connects
-  - DevDocSpecialCaseTimeoutPaths: Timeout Paths
-  - DevDocAlgoDeletion: Deletion algorithms
-  - AutoLayout algorithm
-
-\</td\> \<td valign="top"\> %ATTACHURL%/JUCMNavDevDoc-Map2-Map.jpg
-\</td\> \</tr\> \</tbody\>\</table\>
+  - [Dev Doc Special Case Connects](DevDocSpecialCaseConnects): Special casing for Connects
+  - [Dev Doc Special Case Timeout Paths](DevDocSpecialCaseTimeoutPaths): Timeout Paths
+  - [Dev Doc Algo Deletion](DevDocAlgoDeletion): Deletion algorithms
+  - [Auto Layout](AutoLayout) algorithm
 
 ## Extension Guides
 
-  - DevDocPlugin: Creating a plugin for jUCMNav
+  - [Dev Doc Plugin](DevDocPlugin): Creating a plugin for jUCMNav
     <span class="twiki-macro N"></span>
-  - DevDocImportExportExtensionPoints: Import/Export extension points
+  - [Dev Doc Import ExportExtension Points](DevDocImportExportExtensionPoints): Import/Export extension points
     <span class="twiki-macro N"></span>
-  - DevDocGuideAddElement: What do I need to do to add a new UCM element
+  - [Dev Doc Guide Add Element](DevDocGuideAddElement): What do I need to do to add a new UCM element
     to the tool?
-  - DevDocRulesAndMetrics: What do I need to do to add new default rules
+  - [Dev Doc Rules And Metrics](DevDocRulesAndMetrics): What do I need to do to add new default rules
     and/or metrics to the tool?
 
 ## Quick Facts
@@ -120,16 +117,14 @@ interest some people*
 
   - [Quick Eclipse Facts](Quick%20Eclipse%20Facts)
   - [Quick Eclipse + GEF + EMF dev facts](QuickEclipseDevFacts)
-  - QuickBuildingWithAntFacts
-  - QuickEclipseResourcesFacts
+  - [Quick Building With Ant Facts](QuickBuildingWithAntFacts)
+  - [Quick Eclipse Resources Facts](QuickEclipseResourcesFacts)
   - [Quick TWikiForms Facts](QuickTwikiFormsFacts)
 
 ## Additional reading material
 
-  - GefForDummies: (French) A guide explaining our understanding of GEF
+  - [Gef For Dummies](GefForDummies): (French) A guide explaining our understanding of GEF
     at the start of the project.
-  - TwikiPlugins: Potential TWiki plug-ins of interest
+  - [TwikiPlugins](TwikiPlugins): Potential TWiki plug-ins of interest
   - [jUCMNav on Linux on Virtual PC.](JucmnavLinux)
 
-\<script type="text/javascript"
-src="<http://www.ohloh.net/projects/11712/widgets/project_languages>"\>\</script\>
