@@ -2,9 +2,9 @@
 
 ## Overview
 
-  - As mentioned in DevDocUCMEditor, a graphical editor has an
+  - As mentioned in [Dev Doc UCMEditor](DevDocUCMEditor), a graphical editor has an
     EditDomain. This EditDomain contains the CommandStack.
-  - DevDocCommands are executed in CommandStacks and can be
+  - [Dev Doc Commands](DevDocCommands) are executed in CommandStacks and can be
     undone/redone.
   - We've decided to go with one command stack per map instead of one
     for the whole URNspec.
