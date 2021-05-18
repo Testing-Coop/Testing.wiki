@@ -38,14 +38,14 @@ points. \* Basically, the information you provide in your plugin.xml
 will define which of the interface's methods is invoked. \* All others
 can remain unimplemented.
 
-| **Field** | **Description** | | id | a unique ID for your extension |
-| name | a string representing your extension in jUCMNav | | class | the
-class which implements the aforementioned interface | | extension | the
-filename extension used for import/export | | useStream | should we
-invoke the method using a FileInputStream/FileOutputStream (true) or do
-you want us to provide only the filename (false) | | mode | (only for
-IUseCaseMapExport) image: provide a IFigure, model instance: provide a
-UCMmap |
+| Field | Description |
+| --- | --- |
+| id | a unique ID for your extension |
+| name | a string representing your extension in jUCMNav | 
+| class | the class which implements the aforementioned interface |
+| extension | the filename extension used for import/export | 
+| useStream | should we invoke the method using a FileInputStream/FileOutputStream (true) or do you want us to provide only the filename (false) |
+| mode | (only for IUseCaseMapExport) image: provide a IFigure, model instance: provide a UCMmap | 
 
   - When your plugin.xml is filled, simply implement the appropriate
     method and test.
