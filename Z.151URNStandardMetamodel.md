@@ -2,7 +2,7 @@
 
 This page contains the URN/Z.151 metamodel (version 2, October 2012) in
 a form compatible with the [Z.111 standard
-meta-metamodel](http://www.itu.int/rec/T-REC-Z.111-200811-I/en) and
+meta-metamodel](Z.111StandardmetaMetamodel) and
 independent from jUCMNav's implementation. The jUCMNav metamodel differs
 from the URN (Z.151) standard in a number of ways. See:
 
