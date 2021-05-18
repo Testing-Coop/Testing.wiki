@@ -23,7 +23,7 @@ The jUCMNav metamodel differs from the URN (Z.151) standard in a number
 of ways. See:
 
   - [Z.151 URN standard
-    metamodel](http://jucmnav.softwareengineering.ca/ucm/bin/view/UCM/Z151Metamodel2012)
+    metamodel](Z.151URNStandardMetamodel)
   - KeyDifferences between the standard metamodel and jUCMNav's.
 
 ## Download the Latest jUCMNav Metamodel, Version (0.29)
