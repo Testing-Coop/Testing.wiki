@@ -24,7 +24,7 @@ of ways. See:
 
   - [Z.151 URN standard
     metamodel](Z.151URNStandardMetamodel)
-  - KeyDifferences between the standard metamodel and jUCMNav's.
+  - [Key Differences](KeyDifferences) between the standard metamodel and jUCMNav's.
 
 ## Download the Latest jUCMNav Metamodel, Version (0.29)
 
@@ -32,8 +32,7 @@ of ways. See:
   - [Documentation](http://www.site.uottawa.ca/~damyot/urn/URNMetamodelHTML/index.html)
     in HTML (for all browsers)
   - [Documentation](http://www.site.uottawa.ca/~damyot/urn/URNMetamodelHTML/oldindex.html)
-    in HTML (original applet-based Rose index, see \<a href
-    ="\#WARNING"\>WARNING\</a\>)
+    in HTML (original applet-based Rose index, see [WARNING](WARNING)
   - All documentation as a [ZIP
     file](http://www.site.uottawa.ca/~damyot/urn/URNMetamodelHTML.zip)
   - *Note*: Several colours for classes are used in this model:
