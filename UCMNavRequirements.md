@@ -87,6 +87,29 @@
 | [Req Model Compare](ReqModelCompare)| jUCMNav is INTENDED to enable the comparison between two use case map models (including two versions of the same model) and emphasize the differences. | Goal | Future | Low | Approved |  | 17 Feb 2005 - 13:13 |
 | [Req Model Hyperlink](ReqModelHyperlink)| jUCMNav SHOULD allow the user to anotate any model element with a hyperlink (Unified Resource Locator) and to visit this URL. | Functional | Optional | Medium | Approved |  | 16 Feb 2005 - 17:30 |
 | [Req Model Merge](ReqModelMerge)| jUCMNav is INTENDED to support the merging of two UCM models. | Functional | Optional | Low | Approved | [Req Model Compare](ReqModelCompare) | 17 Feb 2005 - 13:16 |
+| [Req Model Search](ReqModelSearch)| jUCMNav SHOULD support user-defined searches for elements in a UCM model. | Functional | Optional | Low | Approved |  | 06 Feb 2005 - 22:18 |
+| [Req Mode Move All](ReqModeMoveAll)| jUCMNav SHOULD offer a default mode where modifying sizes and positions of all elements is allowed. | Functional | Optional | Low | Completed|  | 14 Jul 2005 - 13:29 |
+| [Req Mode Move Nothing](ReqModeMoveNothing)| jUCMNav SHOULD offer a mode where modifying sizes and positions of all elements is prevented. | Functional | Optional | Low | Approved |  | 06 Feb 2005 - 22:15 |
+| [Req Mode Move Paths](Req Mode Move Paths)| jUCMNav SHOULD offer a mode where modifying sizes and positions of components only is prevented. | Functional | Optional | Low | Approved |  | 06 Feb 2005 - 22:16 |
+| [Req Multi Windows](ReqMultiWindows)| jUCMNav SHALL support the editing of multiple UCM diagrams simultaneously. | Functional | Mandatory | Low | Completed |  | 14 Jul 2005 - 13:29 |
+| [Req Open](ReqOpen)| jUCMNav SHALL support opening a document from its XMI serialization. | Functional | Mandatory | Medium | Completed |  | 19 May 2005 - 15:26 |
+| [Req Open Old DTD](ReqOpenOldDTD)| jUCMNav SHOULD support the opening or import of .ucm files compliant to the UCM DTD 0.23. | Functional | Optional | Medium | Approved |  | 14 Feb 2005 - 22:17 |
+| [Req Open Previous](ReqOpenPrevious)| jUCMNav SHOULD allow the user to open recently accessed files (e.g. any of the last four) via the menu. | GUI | Optional | Low | Approved | [Req Open](ReqOpen) | 14 Feb 2005 - 22:17 |
+| [Req Print Diagram](ReqPrintDiagram)| jUCMNav SHALL support the printing of a diagram or a selection of diagrams. | Functional | Optional | Medium | Approved |  | 14 Feb 2005 - 22:17 |
+| [Req Print Preview](ReqPrintPreview)| jUCMNAv SHOULD support the preview of the document on screen for user confirmation. | Functional | Optional | Low | Approved | [Req Print Diagram](ReqPrintDiagram) | 16 Feb 2005 - 17:27 |
+| [Req Print Properties](ReqPrintProperties)| jUCMNav SHOULD support user-defined page properties for printing documents. | Functional | Optional | Low | Approved | [Req Print Diagram](ReqPrintDiagram) | 16 Feb 2005 - 17:20  |
+| [Req Print Report](ReqPrintReport)| jUCMNav SHALL support the generation of printable reports that include the UCM diagrams and at least these options: UCM selection, date/time, and description of responsibilities, components, stubs, conditions, scenario definitions, and performance annotations. | Functional | Mandatory | Low | Approved | [Req Print Diagram](ReqPrintDiagram) | 16 Feb 2005 - 22:10  |
+| [Req Save As](ReqSaveAs)| jUCMNav SHALL support saving the document (in XMI) to a file selected by the user. | Functional | Mandatory | Urgent | Approved |  | 01 Jun 2005 - 21:37  |
+| [Req Save Auto](ReqSaveAuto)| jUCMNav SHALL provide an auto-save (to a different file with the same name but with a different extension) option with user-defined intervals. | Functional | Mandatory | Low | Approved | [Req Save](ReqSave) | 16 Feb 2005 - 22:13  |
+| [Req Save Auto Revert](ReqSaveAutoRevert)| jUCMNav SHALL support the opening of the last auto-saved version of the document. | Functional | Mandatory | Low | Approved | [Req Open](ReqOpen), [Req Save Auto](ReqSaveAuto) | 16 Feb 2005 - 22:14  |
+| [Req Save Backup](ReqSaveBackup)| jUCMNav SHALL make a backup of the existing file before saving the latest version of the document. | Functional | Mandatory | Low | Approved |  | 25 May 2005 - 19:57  |
+| [Req Save Schema](ReqSaveSchema)| jUCMNav SHALL support saving the document to a known filename valid according to the URN DTD. | Functional | Mandatory | Low | Approved |  | 25 16 Feb 2005 - 17:43  |
+| [Req Select All](ReqSelectAll)| jUCMNav SHALL support the selection of all elements in the current UCM. | Functional | Mandatory | Medium | Completed |  | 01 Jun 2005 - 21:37 |
+| [Req Select Feedback](ReqSelectFeedback)| jUCMNav SHALL provide visual feedback about selected model elements. | GUI | Mandatory | Urgent | Completed | [Req Select Single](ReqSelectSingle), [Req Select Group](ReqSelectGroup) | 01 Jun 2005 - 21:37 |
+| [Req Select Group](ReqSelectGroup)| jUCMNav SHALL support the selection of groups of elements, at least via multiple shift-clicks and via selection box dragging. | Functional | Mandatory | Medium | Completed | [Req Select Single](ReqSelectSingle) | 01 Jun 2005 - 21:37 |
+| [Req Select Group Align](ReqSelectGroupAlign)| jUCMNav SHOULD allow the user to align the elements in a group of selected items: top, center vertically, bottom, left, center horizontally, or right. | Functional | Optional | Medium | Approved | [Req Select Group](ReqSelectGroup) | 06 Feb 2005 - 22:21 |
+| [Req Select Group Delete](ReqSelectGroupDelete)| jUCMNav SHOULD allow the user to align the elements in a group of selected items: top, center vertically, bottom, left, center horizontally, or right. | Functional | Optional | Medium | Approved | [Req Select Group](ReqSelectGroup) | 06 Feb 2005 - 22:21 |
+
 
 
 # jUCMNav 2.0 Requirements
