@@ -49,10 +49,6 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
   - [All Past
     Builds](http://jucmnav.softwareengineering.ca/ccbuilds/artifacts/seg.jUCMNav/)
 
-\</td\>\</tr\>\</tbody\>\</table\>
-
-\<table cellspacing="1" cellpadding="0" border="0"\> \<tbody\>
-\<tr\>\<td valign="top"\>
 
 ## Developer Information
 
@@ -69,8 +65,6 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
     development](DevelopingWithEclipse)
   - [Test Plans for jUCMNav](JUCMNavTesting)
   - [Fancy diagrams for documentation](JUCMNavFancyDiagrams)
-
-\</td\>\<td valign="top"\>
 
 ## Subprojects
 
@@ -89,7 +83,6 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
   - [Csm Export](CsmExport) Project
   - [Ucm Scenarios](UcmScenarios) Project
 
-\</td\>\</tr\> \<tr\>\<td valign="top"\>
 
 ## Developer/User Links
 
@@ -106,7 +99,6 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
     jUCMNav](http://jucm.ca/)
   - [Original Software Engineering Capstone Project](SEG4910) (2005)
 
-\</td\>\<td valign="top"\>
 
 ## External Reading Material
 
@@ -121,7 +113,6 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
   - [Eclipse User Interface
     Guidelines](http://www.eclipse.org/articles/Article-UI-Guidelines/Contents.html)
 
-\</td\>\</tr\>\</tbody\> \</table\>
 
 ## Site Tools of the <span class="twiki-macro WEB"></span> Web
 
