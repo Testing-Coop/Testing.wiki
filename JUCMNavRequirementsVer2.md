@@ -8,5 +8,6 @@
 | [GRLReq Actor Bind](GRLReqActorBind)| jUCMNav SHALL support the (containment) binding of intentional elements to an actor. | Functional | Mandatory | Urgent | Implemented | [GRL Req Actor](GRLReqActor), [GRLReq Intentional Element](GRLReqIntentionalElement) | 13 Sep 2006 - 21:55 |
 | [GRLReq Actor Color](GRLReqActorColor)| jUCMNav SHOULD support line and fill color for actors  | GUI | Optional | Low | Implemented | [GRL Req Actor](GRLReqActor) | 13 Sep 2006 - 21:55 |
 | [GRLReq Actor Ref](GRLReqActorRef)| jUCMNav SHALL support multiple references to the same actor definition | Functional | Mandatory | Urgent | Implemented |[GRL Req Actor](GRLReqActor) | 13 Sep 2006 - 21:56 |
+| [GRLReq Actor Unbind](GRLReqActorUnbind)| jUCMNav SHALL support the unbinding of an intentional element contained in (bound to) an actor. | Functional | Mandatory | Urgent | Implemented | [GRL Req Actor](GRLReqActor), [GRLReq Intentional Element](GRLReqIntentionalElement) | 13 Sep 2006 - 21:56 |
 
 \-- Main.JeanFrancoisRoy - 26 Oct 2005
