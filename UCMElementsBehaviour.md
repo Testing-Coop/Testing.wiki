@@ -24,22 +24,23 @@ Note: this document is under construction.
   - Component
       - Resize
       - Bind to other component
-      - See TestBindUnbind
+      - See [Test Bind Unbind](TestBindUnbind)
       - Unbind from other component
       - Unbind enclosing elements
       - We manipulate references to the same component.
           - Dropdown in properties
 
-\* Responsibility
+ - Responsibility
 
-  - We manipulate references to the same Responsibility.
+   - We manipulate references to the same Responsibility.
       - Dropdown in properties
-  - 1 in, 1 out. \* Path
-  - Collection of NodeConnections
-  - Graph traversal functions must be supplied; not in model
-  - See InteractionScenarios
-  - Path direction should be displayable.
-  - Must discuss deletion UI with forks/joins/etc.
+   - 1 in, 1 out. 
+ - Path
+   - Collection of NodeConnections
+   - Graph traversal functions must be supplied; not in model
+   - See [Interaction Scenarios](InteractionScenarios)
+   - Path direction should be displayable.
+   - Must discuss deletion UI with forks/joins/etc.
 
 <!-- end list -->
 
@@ -146,20 +147,38 @@ Note: this document is under construction.
 
 ## Different behaviour
 
-\* Binding/unbinding \* Components (all types) \* Path elements in
-components \* Resizing \* Components (all types) \* References and
-actual element \* Components (all types) \* Responsibilities \*
-Conditions \* start \* end \* wait \* timer \* or fork \* Possible
-connection to an end point. (UML: creates connect node) \* waiting point
-\* timer \* start point \* Mandatory-low: Possible connection to a blank
-point. (UML: creates connect node) \* waiting point \* timer \* start
-point \* Possible merger \* start with end (creates empty node) \*
-Timeout paths \* timer \* Path elements that end splines versus those
-that don't. \* I don't think connections should end splines as they are
-simply "connected". \* a spline passing through a timer should not stop
-the spline; even if a timeout path exists (which is its own spline) \*
-stubs/forks/joins end splines, rest should not. \* Deletion \* **General
-concepts discussed. Must be formalized.**
+ - Binding/unbinding 
+   - Components (all types) 
+   - Path elements in components 
+ - Resizing 
+   - Components (all types) 
+ - References andactual element 
+   - Components (all types) 
+   - Responsibilities
+ - Conditions 
+   - start 
+   - end 
+   - wait 
+   - timer 
+   - or fork 
+ - Possible connection to an end point. (UML: creates connect node) 
+   - waiting point
+   - timer 
+   - start point 
+ - Mandatory-low: Possible connection to a blank point. (UML: creates connect node) 
+   - waiting point 
+   - timer 
+   - start point 
+ - Possible merger 
+   - start with end (creates empty node) 
+ - Timeout paths 
+   - timer 
+ - Path elements that end splines versus those that don't. 
+   - I don't think connections should end splines as they are simply "connected". 
+   - a spline passing through a timer should not stop the spline; even if a timeout path exists (which is its own spline)
+   - stubs/forks/joins end splines, rest should not. 
+ - Deletion 
+   - **General concepts discussed. Must be formalized.**
 
 ## Behaviour that should be abstracted into "roles" known by the ?facade?
 
