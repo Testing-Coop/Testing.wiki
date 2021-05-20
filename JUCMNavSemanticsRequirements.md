@@ -13,6 +13,13 @@ requirements for the [UCM2CSM conversion](CoreScenarioModel).
 | [SEMReq Abstract Components](SEMReqAbstractComponents)| jUCMNav shall support abstract components that are merged dynamically with components of the parent map. | Functional | Mandatory | Urgent | Proposed |  | 22 Mar 2007 - 10:45  |
 | [SEMReq Abstract Components](SEMReqAbstractComponents)| jUCMNav shall support abstract components that are merged dynamically with components of the parent map. | Functional | Mandatory | Urgent | Proposed |  | 22 Mar 2007 - 10:45  |
 | [SEMReq Abstract Components](SEMReqAbstractComponents)| jUCMNav shall support abstract components that are merged dynamically with components of the parent map. | Functional | Mandatory | Urgent | Proposed |  | 22 Mar 2007 - 10:45  |
+| [SEMReq Abstract Components](SEMReqAbstractComponents)| jUCMNav shall support abstract components that are merged dynamically with components of the parent map. | Functional | Mandatory | Urgent | Proposed |  | 22 Mar 2007 - 10:45  |
+| [SEMReq Abstract Components](SEMReqAbstractComponents)| jUCMNav shall support abstract components that are merged dynamically with components of the parent map. | Functional | Mandatory | Urgent | Proposed |  | 22 Mar 2007 - 10:45  |
+| [SEMReq Abstract Components](SEMReqAbstractComponents)| jUCMNav shall support abstract components that are merged dynamically with components of the parent map. | Functional | Mandatory | Urgent | Proposed |  | 22 Mar 2007 - 10:45  |
+| [SEMReq Abstract Components](SEMReqAbstractComponents)| jUCMNav shall support abstract components that are merged dynamically with components of the parent map. | Functional | Mandatory | Urgent | Proposed |  | 22 Mar 2007 - 10:45  |
+| [SEMReq Abstract Components](SEMReqAbstractComponents)| jUCMNav shall support abstract components that are merged dynamically with components of the parent map. | Functional | Mandatory | Urgent | Proposed |  | 22 Mar 2007 - 10:45  |
+| [SEMReq Abstract Components](SEMReqAbstractComponents)| jUCMNav shall support abstract components that are merged dynamically with components of the parent map. | Functional | Mandatory | Urgent | Proposed |  | 22 Mar 2007 - 10:45  |
+| [SEMReq Abstract Components](SEMReqAbstractComponents)| jUCMNav shall support abstract components that are merged dynamically with components of the parent map. | Functional | Mandatory | Urgent | Proposed |  | 22 Mar 2007 - 10:45  |
 
 
 The following requirements impacts the definition or traversal of:
