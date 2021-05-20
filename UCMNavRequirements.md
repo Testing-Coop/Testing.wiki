@@ -109,6 +109,20 @@
 | [Req Select Group](ReqSelectGroup)| jUCMNav SHALL support the selection of groups of elements, at least via multiple shift-clicks and via selection box dragging. | Functional | Mandatory | Medium | Completed | [Req Select Single](ReqSelectSingle) | 01 Jun 2005 - 21:37 |
 | [Req Select Group Align](ReqSelectGroupAlign)| jUCMNav SHOULD allow the user to align the elements in a group of selected items: top, center vertically, bottom, left, center horizontally, or right. | Functional | Optional | Medium | Approved | [Req Select Group](ReqSelectGroup) | 06 Feb 2005 - 22:21 |
 | [Req Select Group Delete](ReqSelectGroupDelete)| jUCMNav SHOULD allow the user to align the elements in a group of selected items: top, center vertically, bottom, left, center horizontally, or right. | Functional | Optional | Medium | Approved | [Req Select Group](ReqSelectGroup) | 06 Feb 2005 - 22:21 |
+| [Req Select Group Distr](ReqSelectGroupDistr)| jUCMNav SHOULD allow the user to distribute the elements in a group of selected items: vertically or horizontally. | Functional | Optional | Medium | Approved | [Req Select Group](ReqSelectGroup) | 10 Feb 2005 - 14:03 |
+| [Req Select Group Move](ReqSelectGroupMove)| jUCMNav SHALL allow the user to move a group of selected items. | Functional | Mandatory | Medium | Approved | [Req Select Group](ReqSelectGroup) | 01 Jun 2005 - 21:37 |
+| [Req Select Single](ReqSelectSingle)| jUCMNav SHALL support the single-click selection of a desired UCM component or path element. | Functional | Mandatory | Urgent | Completed |  | 01 Jun 2005 - 21:37 |
+| [Req Select Unselect All](ReqSelectUnselectAll| jUCMNav SHALL allow the user to unselect all selected elements. | Functional | Mandatory | Urgent | Completed |  | 01 Jun 2005 - 21:37 |
+| [Req Select Unselect One](ReqSelectUnselectOne)| jUCMNav SHALL allow the user to unselect one element in a group selected elements. | Functional | Mandatory | Medium | Approved | [Req Select Group](ReqSelectGroup) | 01 Jun 2005 - 21:37 |
+| [Req Static Semantic Check](ReqStaticSemanticCheck)| The system shall check, upon user’s request, all enabled static semantics checking rules on the URN model that is being opened in jUCMNav. | Functional | Mandatory | Medium | Implemented |  | 23 Jan 2008 - 13:00 |
+| [Req Static Semantic Disable](ReqStaticSemanticDisable)| The system shall allow users to disable static semantics checking rules. | Functional | Mandatory | Medium | Implemented |  | 27 Jan 2008 - 21:55 |
+| [Req Static Semantic Enable](ReqStaticSemanticEnable)| The system shall allow users to enable static semantics checking rules. | Functional | Mandatory | Urgent | Implemented |  | 27 Jan 2008 - 21:54 |
+| [Req Static Semantic Modify](ReqStaticSemanticModify)| The system should allow defined rules to be changed without the need to recompile jUCMNav | Functional | Mandatory | Medium | Implemented |  | 27 Jan 2008 - 21:51 |
+| [Req Static Semantic New](ReqStaticSemanticNew)| The system shall allow new rules to be added without the need to recompile jUCMNav | Functional | Mandatory | Medium | Implemented |  | 27 Jan 2008 - 21:56 |
+| [Req Static Semantic Report](ReqStaticSemanticReport)|The system shall report rules violations to the user. | Functional | Mandatory | Medium | Implemented |  | 27 Jan 2008 - 21:55 |
+| [Req Static Semantic Share Export](ReqStaticSemanticShareExport)| The system shall allow a user to save rules into a file. | Functional | Mandatory | Medium | Implemented |  | 27 Jan 2008 - 21:57 |
+| [Req Static Semantic Share Import](ReqStaticSemanticShareImport)| The system shall allow a user to load rules saved in a file into the system. | Functional | Mandatory | Medium | Implemented |  | 27 Jan 2008 - 21:52 |
+| [Req View Full Screen](ReqViewFullScreen)| jUCMNav SHOULD allow the user to navigate a UCM model in full screen mode (can be within a window with menu). | GUI| Optional | Low | Completed |  | 14 Jul 2005 - 13:29 |
 
 
 
