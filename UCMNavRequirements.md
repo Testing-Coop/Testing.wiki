@@ -58,12 +58,12 @@
 | [Req Elem Stub Other Actions](ReqElemStubOtherActions)| jUCMNAV stubs SHOULD allow the following actions: duplicate plug-in, import plug-in. | Functional | Optional | Medium | Approved | [Req Elem Static Stub](ReqElemStaticStub) | 16 Feb 2005 - 17:40  |
 | [Req Elem Timer](ReqElemTimer)| jUCMNav SHALL support the creation, naming, editing, and moving of UCM timers. | Functional | Mandatory | Medium | Completed |  | 14 Jul 2005 - 13:29  |
 | [Req Elem Timestamp](ReqElemTimestamp)| jUCMNav SHOULD support the creation, naming, editing, and moving of UCM timestamps. | Functional | Optional | Low | Approved |  | 10 Feb 2005 - 14:26 |
-| [Req Elem Wait](Req Elem Wait)| jjUCMNav SHALL support the creation, naming, editing, and moving of UCM wait items. | Functional | Mandatory | Medium | Completed |  | 14 Jul 2005 - 13:29 |
+| [Req Elem Wait](ReqElemWait)| jjUCMNav SHALL support the creation, naming, editing, and moving of UCM wait items. | Functional | Mandatory | Medium | Completed |  | 14 Jul 2005 - 13:29 |
 | [Req Export Bitmap](ReqExportBitmap)| jUCMNav SHALL support the export of a selection of maps (current, current and submaps, all maps) to individual bitmap files. | Functional | Mandatory | Medium | Completed |  | 14 Jul 2005 - 13:32 |
 | [Req Export EPS](ReqExportEPS)| jUCMNav SHALL support the export of a selection of maps (current, current and submaps, all maps) to individual Encapsulated Post Script? files.  | Functional | Mandatory | Low | Approved | [Req Print Diagram](ReqPrintDiagram) | 14 Feb 2005 - 21:48 |
 | [Req Export Map](ReqExportMap)| jUCMNav SHOULD support the export of a selection of maps (current, current and submaps, all maps) to a file.  | Functional | Optional | Low | Approved | [Req Save](ReqSave) | 06 Feb 2005 - 21:38  |
 | [Req Export SVG](ReqExportSVG)| jUCMNav SHOULD support the export of a selection of maps (current, current and submaps, all maps) to individual Scalable Vector Graphics files. | Functional | Optional | Low | Approved |  | 10 Feb 2005 - 19:22  |
-| [Req File Association](Req File Association)| jUCMNav SHOULD be the application selected by the OS for its files (e.g., .jucm) | Platform | Optional | Low | Rejected | [Req Open](ReqOpen) | 10 Feb 2005 - 19:22 |
+| [Req File Association](ReqFileAssociation)| jUCMNav SHOULD be the application selected by the OS for its files (e.g., .jucm) | Platform | Optional | Low | Rejected | [Req Open](ReqOpen) | 10 Feb 2005 - 19:22 |
 | [Req Goal Attributes](ReqGoalAttributes)| jUCMNav is INTENDED to provide access to as many attributes from the metamodel as possible. | Goal | Future | Medium | Completed |  | 14 Jul 2005 - 13:29 |
 | [Req Goal Auto Layout](ReqGoalAutoLayout)| jUCMNav is INTENDED to support the automatic layout of UCM diagrams. | Goal | Future | Low | Started |  | 19 May 2005 - 15:25 |
 | [Req Goal Browsing](ReqGoalBrowsing)| jUCMNav is INTENDED to support navigation of UCM model in a Web-browser-like way. | Goal | Future | Urgent | Approved |  | 16 Feb 2005 - 22:08 |
@@ -76,9 +76,9 @@
 | [Req Goal Scripting](ReqGoalScripting)| jUCMNav INTENDS to support a scripting language enabling all the functionalities available via the GUI | Goal | Future | Low | Approved |  | 16 Feb 2005 - 22:12 |
 | [Req Goal Shortcuts](ReqGoalShortcuts)| jUCMNav is INTENDED to provide keyboard access to its functionalities and menus. | Goal | Future | Low | Approved | [Req Goal Gui Standards](ReqGoalGuiStandards) | 17 Feb 2005 - 13:23 |
 | [Req Goal Traversal](ReqGoalTraversal)| jUCMNav INTENDS to support model traversal based on scenario definitions. | Goal | Future | Low | Approved |  | 06 Feb 2005 - 21:47 |
-| [Req Goal Well Formed UCM](Req Goal Well Formed UCM)| jUCMNav is INTENDED to ensure that only well-formed UCMs will be constructed. | Goal | Future | Low | Completed|  | 14 Jul 2005 - 13:32 |
+| [Req Goal Well Formed UCM](ReqGoalWellFormedUCM)| jUCMNav is INTENDED to ensure that only well-formed UCMs will be constructed. | Goal | Future | Low | Completed|  | 14 Jul 2005 - 13:32 |
 | [Req Help About](ReqHelpAbout)| jUCMNav SHALL have an About menu item that displays the tool version, contributors, acknowledgements, and copyright notices. | Functional | Mandatory | Medium | Completed |  | 14 Jul 2005 - 13:29 |
-| [Req Help Contextual](Req Help Contextual)| jUCMNav SHOULD provide contextual help for its GUI components.  | GUI | Optional | Low | Approved |  | 16 Feb 2005 - 22:03 |
+| [Req Help Contextual](ReqHelpContextual)| jUCMNav SHOULD provide contextual help for its GUI components.  | GUI | Optional | Low | Approved |  | 16 Feb 2005 - 22:03 |
 | [Req Help On Line](ReqHelpOnLine)| jUCMNav SHALL include a searchable on-line help on its functionalities.  | Functional | Mandatory | Medium | Completed |  | 14 Jul 2005 - 13:32 |
 | [Req Help Tool Tips](ReqHelpToolTips)| jUCMNav SHOULD provide tool tips for all the GUI buttons and panels.  | GUI| Optional | Medium | Approved | [Req Goal Gui Standards](ReqGoalGuiStandards) | 06 Feb 2005 - 22:14 |
 | [Req Help Tool Tips](ReqHelpToolTips)| jUCMNav SHOULD provide tool tips for all the GUI buttons and panels.  | GUI | Optional | Medium | Approved | [Req Goal Gui Standards](ReqGoalGuiStandards) | 06 Feb 2005 - 22:14 |
