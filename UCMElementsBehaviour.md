@@ -1,4 +1,5 @@
-# What do we have to do? *Mandatory - Urgent and Mandatory - Medium (and some lower priority stuff taken into consideration)*
+# What do we have to do? 
+*Mandatory - Urgent and Mandatory - Medium (and some lower priority stuff taken into consideration)*
 
 Note: this document is under construction.
 
