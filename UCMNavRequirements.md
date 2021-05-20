@@ -90,7 +90,7 @@
 | [Req Model Search](ReqModelSearch)| jUCMNav SHOULD support user-defined searches for elements in a UCM model. | Functional | Optional | Low | Approved |  | 06 Feb 2005 - 22:18 |
 | [Req Mode Move All](ReqModeMoveAll)| jUCMNav SHOULD offer a default mode where modifying sizes and positions of all elements is allowed. | Functional | Optional | Low | Completed|  | 14 Jul 2005 - 13:29 |
 | [Req Mode Move Nothing](ReqModeMoveNothing)| jUCMNav SHOULD offer a mode where modifying sizes and positions of all elements is prevented. | Functional | Optional | Low | Approved |  | 06 Feb 2005 - 22:15 |
-| [Req Mode Move Paths](Req Mode Move Paths)| jUCMNav SHOULD offer a mode where modifying sizes and positions of components only is prevented. | Functional | Optional | Low | Approved |  | 06 Feb 2005 - 22:16 |
+| [Req Mode Move Paths](ReqModeMovePaths)| jUCMNav SHOULD offer a mode where modifying sizes and positions of components only is prevented. | Functional | Optional | Low | Approved |  | 06 Feb 2005 - 22:16 |
 | [Req Multi Windows](ReqMultiWindows)| jUCMNav SHALL support the editing of multiple UCM diagrams simultaneously. | Functional | Mandatory | Low | Completed |  | 14 Jul 2005 - 13:29 |
 | [Req Open](ReqOpen)| jUCMNav SHALL support opening a document from its XMI serialization. | Functional | Mandatory | Medium | Completed |  | 19 May 2005 - 15:26 |
 | [Req Open Old DTD](ReqOpenOldDTD)| jUCMNav SHOULD support the opening or import of .ucm files compliant to the UCM DTD 0.23. | Functional | Optional | Medium | Approved |  | 14 Feb 2005 - 22:17 |
@@ -112,7 +112,7 @@
 | [Req Select Group Distr](ReqSelectGroupDistr)| jUCMNav SHOULD allow the user to distribute the elements in a group of selected items: vertically or horizontally. | Functional | Optional | Medium | Approved | [Req Select Group](ReqSelectGroup) | 10 Feb 2005 - 14:03 |
 | [Req Select Group Move](ReqSelectGroupMove)| jUCMNav SHALL allow the user to move a group of selected items. | Functional | Mandatory | Medium | Approved | [Req Select Group](ReqSelectGroup) | 01 Jun 2005 - 21:37 |
 | [Req Select Single](ReqSelectSingle)| jUCMNav SHALL support the single-click selection of a desired UCM component or path element. | Functional | Mandatory | Urgent | Completed |  | 01 Jun 2005 - 21:37 |
-| [Req Select Unselect All](ReqSelectUnselectAll| jUCMNav SHALL allow the user to unselect all selected elements. | Functional | Mandatory | Urgent | Completed |  | 01 Jun 2005 - 21:37 |
+| [Req Select Unselect All](ReqSelectUnselectAll) | jUCMNav SHALL allow the user to unselect all selected elements. | Functional | Mandatory | Urgent | Completed |  | 01 Jun 2005 - 21:37 |
 | [Req Select Unselect One](ReqSelectUnselectOne)| jUCMNav SHALL allow the user to unselect one element in a group selected elements. | Functional | Mandatory | Medium | Approved | [Req Select Group](ReqSelectGroup) | 01 Jun 2005 - 21:37 |
 | [Req Static Semantic Check](ReqStaticSemanticCheck)| The system shall check, upon user’s request, all enabled static semantics checking rules on the URN model that is being opened in jUCMNav. | Functional | Mandatory | Medium | Implemented |  | 23 Jan 2008 - 13:00 |
 | [Req Static Semantic Disable](ReqStaticSemanticDisable)| The system shall allow users to disable static semantics checking rules. | Functional | Mandatory | Medium | Implemented |  | 27 Jan 2008 - 21:55 |
