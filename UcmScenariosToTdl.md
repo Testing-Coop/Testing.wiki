@@ -19,15 +19,15 @@ This feature is supported by jUCMNav version 5.5.0 and above.
 
 ## Documentation
 
-  - ExportTdlUserGuide and video tutorials (export plug-in)
-  - ExportTdlDeveloperGuide (export plug-in)
+  - [Export Tdl User Guide](ExportTdlUserGuide) and video tutorials (export plug-in)
+  - [Export Tdl Developer Guide](ExportTdlDeveloperGuide) (export plug-in)
   - The documented source code can be found in the
     *seg.jUCMNav.importexport.tdl* package
 
 ## Resources
 
-  - URNMetaModel for jUCMNav
-  - UcmScenarios for jUCMNav
+  - [URN Meta Model](URNMetaModel) for jUCMNav
+  - [Ucm Scenarios](UcmScenarios) for jUCMNav
 
 ## Contributors
 
