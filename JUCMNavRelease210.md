@@ -36,7 +36,7 @@
 ### Prerequisites
 
   - For more in-depth information and a guide about installation of
-    prerequisites, see DevDocDeployment.
+    prerequisites, see [Dev Doc Deployment](DevDocDeployment).
   - Eclipse
       - jUCMNav 2.1 requires Eclipse 3.2
       - We recommend you download the Eclipse SDK.
