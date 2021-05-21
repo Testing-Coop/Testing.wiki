@@ -1,19 +1,18 @@
----+ Scenario Test Plan
-
----++ Parser Tests
+# Scenario Test Plan
+## Parser Tests
    * The syntax tests are performed by the jUCMNavParserTests and were defined & implemented during the course of the winter 2006. 
 
----++ Scenario UI Tests
+## Scenario UI Tests
    * UI tests are left as future work.
 
----++ Scenario Traversal Tests
+## Scenario Traversal Tests
    * Definitions: 
       * SPEP (start point, end point) 
       * SPREP (start point, respref, end point)
       * SPOFEP (start point, or fork, end point)
       * you get the idea. 
 
----+++ Tests for any traversal engine
+### Tests for any traversal engine
    1. Given SPEP, launch SP, reach EP. Pre/post conditions true. 
    1. Given SPEP with a few empty points in middle, launch SP, reach EP. Pre/post conditions true. 
    1. Given SPREP, launch SP, reach EP. R sets boolean condition to false, verified in post condition.
@@ -42,11 +41,11 @@
    1. Given SPSTEP where ST bound to two different maps with SPEP, given varying boolean condition, verify the appropriate two EP are reached. 
    
 
----+++ Scenario Inclusion tests. 
+### Scenario Inclusion tests. 
    1. Pick any test and define all pre/post conditions, initializations, start point / end point in the included scenario. Run the parent scenario and verify same output as child. 
    1. Could write tests to verify works recursively, move up/down behaviour, initialization overridding, start/end point merging, pre/post condition merging, but we don't like our included/inherited tests so we won't do these tests for now (as we may be changing the implementation soon). 
 
----+++ Tests for our specific implementation
+### Tests for our specific implementation
    1. Given (SPST|SPST)EP, where two stubs are bound to same plugin with (SP|SP)AJEP, verify that both EP reached. 
    1. Given (SPEPC|SP)WPEP where WP is blocked, verify second EP is not reached if SPEP is fired before SP.
    1. Given (SPEPC|SP)TEP where T is blocked, verify second EP is not reached if SPEP is fired before SP.
@@ -61,7 +60,7 @@
    1. Given SPTEP with both true conditions, verify continuation path EP is reached. 
    1. Given SPWPEP, fired twice, then SPC to this WP, verify EP is only reached once. 
 
----+++ Notes
+### Notes
    * Could test patient / impatient
    * Could test deterministic / non-deterministic
    * Could test component bindings
