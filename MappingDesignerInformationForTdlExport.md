@@ -50,7 +50,7 @@ must have a *name* and a *body* who decribes it's name and decription,
 respectively. Those two attributes are implemented in TDL as
 *AnnotationType* named "STEP" and "PROCEDURE". Each *ActionReference*
 must then be generated with one *Annotation* of each of these two
-*AnnotationType* ( see example in MappingExamplesForTdlExport)
+*AnnotationType* ( see example in [Mapping Examples For Tdl Export](MappingExamplesForTdlExport))
 
 ### \_Event ( Event Type : Timer*Set)*
 
