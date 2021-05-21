@@ -37,12 +37,9 @@ evolve.
 
 #### Export URN diagrams to DOORS Demos
 
-\* [Exporting a URN Model from
-jUCMNav](Exporting%20a%20URN%20Model%20from%20jUCMNav) \* [Running a DXL
-Script in DOORS](Running%20a%20DXL%20Script%20in%20DOORS) (Importing a
-URN Model in DOORS) \* [Updating a DXL script in
-DOORS](Updating%20a%20DXL%20script%20in%20DOORS) (Re-Importing a URN
-Model in DOORS)
+ - [Exporting a URN Model from jUCMNav](Exporting%20a%20URN%20Model%20from%20jUCMNav) 
+ - [Running a DXL Script in DOORS](Running%20a%20DXL%20Script%20in%20DOORS) (Importing a URN Model in DOORS) 
+ -  [Updating a DXL script in DOORS](Updating%20a%20DXL%20script%20in%20DOORS) (Re-Importing a URN Model in DOORS)
 
 #### Compliance Links in DOORS Demos
 
