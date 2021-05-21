@@ -39,8 +39,9 @@
   - Project report and presentation attached.
   - Abstract submitted to [CCECE06](http://www.ieee.ca/ccece06)
 
-## Research group presentation \* Presented to the research group on 02/02/2006
+## Research group presentation 
 
+  - Presented to the research group on 02/02/2006
   - See attached PowerPoint presentation and Wink demo.
 
 \-- Main.JasonKealey - 03 Feb 2006
