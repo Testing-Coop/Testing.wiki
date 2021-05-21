@@ -4,6 +4,6 @@
     tests)](JUnitTestPlan)
   - [Test plan for deletion in UCMs](DevDocDeletionTests)
   - [Test plan for Import/Export Wizard](DevDocImportExportTests)
-  - ScenarioTestPlan
+  - [Scenario Test Plan](ScenarioTestPlan)
 
 \-- Main.JasonKealey - 27 Mar 2006
