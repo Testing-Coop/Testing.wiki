@@ -21,7 +21,7 @@ methods we used to test explicit mapping cases.
 
 ### [Mapping Requirements For Tdl Export](MappingRequirementsForTdlExport)
 
-### [Mapping Designer Information For Tdl Export]MappingDesignerInformationForTdlExport
+### [Mapping Designer Information For Tdl Export](MappingDesignerInformationForTdlExport)
 
 ### [Mapping Examples For Tdl Export](MappingExamplesForTdlExport)
 
