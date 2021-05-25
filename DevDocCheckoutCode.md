@@ -19,7 +19,7 @@
     [http://download.eclipse.org/webtools/repository/luna/](http://download.eclipse.org/webtools/repository/luna/)
 
 >  **IMPORTANT**: Alternatively, you can unzip the attached [bundle
-> zip file][[img/WPTbundle.zip]] to your eclipse/plugins
+> zip file][[att/WPTbundle.zip]] to your eclipse/plugins
 > folder. It does not contain what is required to run Web services for
 > dynamically feeding data to KPI values, but it allows to compile and
 > run the tool.
@@ -83,8 +83,7 @@ longer sufficient. Follow the following steps.
   - Make sure you have the -ea Java Virtual Machine attribute set.
   - jUCMnav: Runtime workbench settings
 
-\<img src="%ATTACHURLPATH%/debug.png" alt="debug.png" width='862'
-height='578' /\>
+[[img/debug.png]]
 
   - To test jUCMNav, create a new JUnit Plug-in Test for the test class
     seg.jUCMNav.tests.TestAllTestSuite and don't forget the -ea JVM
