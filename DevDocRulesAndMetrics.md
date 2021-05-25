@@ -10,9 +10,7 @@ Computation](Semantic%20Verification) sub-project of jUCMNav.
 The 3 seg.jucmnav sub-packages affected by updates to the default static
 semantic rules and/or metrics are:
 
-\<img width="422" alt=""
-src="<http://jucmnav.softwareengineering.ca/ucm/pub/ProjetSEG/DevDocRulesAndMetrics/PackageStructure.png>"
-height="479" /\>
+[[img/PackageStructure.png]]
 
 ## Updating or Adding a New Default Rule (or Metric) in a Group
 
