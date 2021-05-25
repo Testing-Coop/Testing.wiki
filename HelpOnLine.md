@@ -1499,7 +1499,7 @@ functionality is available on jUCMNav version 3.1 and above.
     then click the "OK" button. (Note that utilities are optional for
     rules). 1 Repeat the previous step for Utility two 1 Click the "OK"
     button to close the Preferences dialog
-  - See also StaticSemanticDemo1
+  - See also [Static Semantic Demo 1](StaticSemanticDemo1)
 
 ### Grouping a rule
 
@@ -1515,7 +1515,7 @@ functionality is available on jUCMNav version 3.1 and above.
     group name 1 Select the rule in the bottom list to be included in
     the group 1 Click the "Add to group" button 1 Click "OK" button to
     close the group editing dialog
-  - See also StaticSemanticDemo2
+  - See also [Static Semantic Demo 2](StaticSemanticDemo2)
 
 ### Enabling/disabling rules
 
@@ -1528,21 +1528,21 @@ functionality is available on jUCMNav version 3.1 and above.
     enable/disable by rule's name and description 1 Check/uncheck the
     desired rule by clicking the selection box on the left of the rule 1
     Click "OK" button to close the Preferences dialog 1 See also
-    StaticSemanticDemo3
+    [Static Semantic Demo 3](StaticSemanticDemo3)
   - Enabling/disabling a collection of rules in a group 1 Open the
     Preferences dialog of Eclipse and then choose the Static Semantics
     Checking Preferences page under the node of jUCMNav Preferences . 1
     Look for the group in which the desired rules are 1 Check/uncheck
     the desired group and then you can see all rules under this group
     being enabled/disabled 1 Click "OK" button to close the Preferences
-    dialog 1 See also StaticSemanticDemo4
+    dialog 1 See also [Static Semantic Demo 4](StaticSemanticDemo4)
 
 ### Running a check/verification
 
   - Open a .jucm file
   - jUCMNav menu -\> Verify Static Semantics
   - The checking result is showed in the Problems view
-  - See also StaticSemanticDemo5
+  - See also [Static Semantic Demo 5](StaticSemanticDemo5)
 
 ### Exporting/importing a rule
 
@@ -1550,13 +1550,13 @@ functionality is available on jUCMNav version 3.1 and above.
     choose the Static Semantics Checking Preferences page under the node
     of jUCMNav Preferences. 1 Select a rule 1 Click "Export" button 1
     Specify the path and name of the file where the rule will be saved.
-    1 Click "Save" button 1 See also StaticSemanticDemo6
+    1 Click "Save" button 1 See also [Static Semantic Demo 6](StaticSemanticDemo6)
   - Importing a rule 1 Open the Preferences dialog of Eclipse and then
     choose the Static Semantics Checking Preferences page under the node
     of jUCMNav Preferences. 1 Click "Import" button 1 Select the rule
     file to be imported 1 Click "Open" button 1 If the name conflicts,
     the rule is renamed. 1 The imported rule is put in the group
-    "Imported". 1 See also StaticSemanticDemo7
+    "Imported". 1 See also [Static Semantic Demo 7](StaticSemanticDemo7)
 
 ## Part VIII Key Performance Indicators
 
