@@ -14,5 +14,5 @@ should not apply.
 
 \-- Main.DanielAmyot - 29 Jul 2016
 
-  - [AlignmentRules.xml](%ATTACHURL%/AlignmentRules.xml): Goal-process
+  - [AlignmentRules.xml](att/AlignmentRules.xml): Goal-process
     alignment/consistency rules, importable in jUCMNav.
