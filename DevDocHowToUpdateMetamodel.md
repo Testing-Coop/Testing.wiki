@@ -1,8 +1,9 @@
 # How To Update the URN and/or CORE Metamodel
 
 Starting with version 0.27 of the URN metamodel, URN now depends on the
-core.ecore metamodel, which is defined in the core.jar library file.\<br
-/\>\<br /\>Unfortunately, the Rational Rose mdl file cannot deal with
+core.ecore metamodel, which is defined in the core.jar library file.
+
+Unfortunately, the Rational Rose mdl file cannot deal with
 references to this core.jar file. We therefore faked a local core
 package in Rational Rose, which only contains the minimal set of classes
 required in URN from CORE. The ecore files generated from the mdl file
