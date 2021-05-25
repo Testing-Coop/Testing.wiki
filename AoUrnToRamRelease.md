@@ -1,6 +1,6 @@
 ## Download the latest releases for AoUrnToRam and TouchRam
 
-  - [AoUrnToRam Release 1.0.1](%ATTACHURL%/aoUrnToRam_release_1.0.1.zip)
+  - [AoUrnToRam Release 1.0.1](att/aoUrnToRam_release_1.0.1.zip)
   - [TouchRam
     Release 2012Sep10](http://site.uottawa.ca/~gunterm/TouchRAM_releases/TouchRAM_release_2012Sep10.zip)
 
