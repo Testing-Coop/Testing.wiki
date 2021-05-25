@@ -1,8 +1,8 @@
 # jUCMNav: Juice up your modelling!
 ## [[img/downloadButton.png](DownloadingAndInstallation)][jUCMNav v7.0.0 Release Notes (Latest stable, September 9, 2016)](JUCMNavRelease700)
 
-<img align = "left" src="img/LogoFinal.gif">
-<img align = "left" src="img/widget.gif">
+<img align = "right" src="img/LogoFinal.gif">
+<img align = "right" src="img/widget.gif">
   - <span class="twiki-macro N"></span> Better support for the creation
     of feature models
   - <span class="twiki-macro N"></span> Aggregate contributions in goal
