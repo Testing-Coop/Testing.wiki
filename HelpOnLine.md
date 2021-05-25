@@ -814,8 +814,7 @@ JUCMNavTutorials).
       - OCL constraints are not reported.
       - Information related to KPIs is not displayed.
 
-\<a href="JUCMNavTutorials\#jUCMNav\_s\_Report\_Generation\_Tool"\>Click
-here\</a\> to view a series of tutorial videos on jUCMNav's report
+[Click here](jUCMNav_s_Report_Generation_Tool) to view a series of tutorial videos on jUCMNav's report
 generation tool as well as a few report samples.
 
 ### GRL Catalogues
