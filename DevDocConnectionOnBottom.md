@@ -23,7 +23,7 @@
 
 ## Layers in GEF
 
-%ATTACHURL%/layers.jpg
+[[img/layers.jpg]]
 
 The preceding figure show the hiearchy of the layers in GEF. This is
 really important to understand. Here is a quote from the RedBook:
