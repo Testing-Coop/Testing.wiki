@@ -20,4 +20,15 @@
 | [GRLReq Catalog Grl Info](GRLReqCatalogGrlInfo)| jUCMNav SHALL support cataloguing grl intentional elements decomposition and contribution(correlation).  | Functional | Mandatory | Medium | Implemented | [GRLReq Intentional Element](GRLReqIntentionalElement) | 13 Sep 2006 - 22:03 |
 | [GRLReq Catalog Import](GRLReqCatalogImport)| jUCMNav SHALL support importing catalog information into a URN model.  | Functional | Mandatory | Medium | Implemented | [GRLReq Intentional Element](GRLReqIntentionalElement) | 13 Sep 2006 - 22:03 |
 | [GRLReq Catalog Ucm Info](GRLReqCatalogUcmInfo)| jUCMNav SHALL support cataloguing associations between GRL elements and UCM elements. | Functional | OPtional | Low | Rejected | [GRLReq Intentional Element](GRLReqIntentionalElement), [GRLReq Catalog Grl Info](GRLReqCatalogGrlInfo) | 13 Sep 2006 - 22:03 |
+
+
+| [GRLReq Link Decomposition](GRLReqLinkDecomposition)| jUCMNav SHALL support decomposition of intentional elements | Functional | Manadatory | Urgent | Implemented | [GRLReq Link](GRLReqLink) | 13 Sep 2006 - 22:21 |
+| [GRLReq Link Decomposition Type](GRLReqLinkDecompositionType)| jUCMNav SHALL support AND decomposition and OR decomposition of intentional elements | Functional | Manadatory | Meduim | Implemented | [GRLReq Link Decomposition](GRLReqLinkDecomposition), [GRLReq Intentional Element](GRLReqIntentionalElement) | 13 Sep 2006 - 22:21 |
+| [GRLReq Link Decomposition Type Mod](GRLReqLinkDecompositionTypeMod)| jUCMNav SHOULD allow the user to modify easily the decomposition type (AND or OR) of an intentional element | GUI | OPtional | Low | Implemented | [GRLReq Link Decomposition Type](GRLReqLinkDecompositionType) | 13 Sep 2006 - 22:22 |
+| [GRLReq Link Dependency](GRLReqLinkDependency)| jUCMNav SHALL support dependency between intentional elements (this type of relation is between 3 intentional elements: depender, dependum and dependee)  | Functional | Mandatory | Urgent | Implemented | [GRLReq Link](GRLReqLink), [GRLReq Intentional Element](GRLReqIntentionalElement) | 13 Sep 2006 - 22:23 |
+| [GRLReq Link Ref](GRLReqLinkRef)| jUCMNav SHALL support multiple instances of the same links between intentional elements  | Functional | Mandatory | Medium | Implemented | [GRLReq Link](GRLReqLink) | 13 Sep 2006 - 22:23  |
+| [GRLReq Link Ref Visible](GRLReqLinkRefVisible)| jUCMNav SHOULD allow the user to set a link in a diagram visible or not. | GUI | Optional | Low | Implemented | [GRLReq Link Ref](GRLReqLinkRef) | 13 Sep 2006 - 22:25  |
+| [GRLReq URNDiagram](GRLReqURNDiagram)| jUCMNav SHALL support mulitple URN diagrams (UCM and GRL diagrams)  | Functional | Optional | Urgent | Implemented |  | 13 Sep 2006 - 22:25  |
+
+
 \-- Main.JeanFrancoisRoy - 26 Oct 2005
