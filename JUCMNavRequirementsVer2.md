@@ -19,4 +19,5 @@
 | [GRLReq Catalog Export](GRLReqCatalogExport)| jUCMNav SHOULD support exporting a URN model to a catalog | Functional | Mandatory | Medium | Implemented | [GRLReq Catalog](GRLReqCatalog) | 13 Sep 2006 - 22:03 |
 | [GRLReq Catalog Grl Info](GRLReqCatalogGrlInfo)| jUCMNav SHALL support cataloguing grl intentional elements decomposition and contribution(correlation).  | Functional | Mandatory | Medium | Implemented | [GRLReq Intentional Element](GRLReqIntentionalElement) | 13 Sep 2006 - 22:03 |
 | [GRLReq Catalog Import](GRLReqCatalogImport)| jUCMNav SHALL support importing catalog information into a URN model.  | Functional | Mandatory | Medium | Implemented | [GRLReq Intentional Element](GRLReqIntentionalElement) | 13 Sep 2006 - 22:03 |
+| [GRLReq Catalog Ucm Info](GRLReqCatalogUcmInfo)| jUCMNav SHALL support cataloguing associations between GRL elements and UCM elements. | Functional | OPtional | Low | Rejected | [GRLReq Intentional Element](GRLReqIntentionalElement), [GRLReq Catalog Grl Info](GRLReqCatalogGrlInfo) | 13 Sep 2006 - 22:03 |
 \-- Main.JeanFrancoisRoy - 26 Oct 2005
