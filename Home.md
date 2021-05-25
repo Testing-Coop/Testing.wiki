@@ -1,11 +1,8 @@
 # jUCMNav: Juice up your modelling!
+## [[img/downloadButton.png](DownloadingAndInstallation)][jUCMNav v7.0.0 Release Notes (Latest stable, September 9, 2016)](JUCMNavRelease700)
 
-<table cellspacing="3" cellpadding="0" border="0"> <tbody><tr> <td><a href="http://jucmnav.softwareengineering.ca/ucm/bin/view/ProjetSEG/DownloadingAndInstallation"><img width="62" alt="downloadButton.png" src="/ucm/pub/ProjetSEG/WebHome/downloadButton.png" height="63" /></a></td> <td>
-
-
-## [jUCMNav v7.0.0 Release Notes (Latest stable, September 9, 2016)](JUCMNavRelease700)
-
-
+<img align = "left" src="img/LogoFinal.gif">
+<img align = "left" src="img/widget.gif">
   - <span class="twiki-macro N"></span> Better support for the creation
     of feature models
   - <span class="twiki-macro N"></span> Aggregate contributions in goal
