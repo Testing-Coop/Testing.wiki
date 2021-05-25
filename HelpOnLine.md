@@ -864,9 +864,8 @@ generation tool as well as a few report samples.
     stereotypes and will be shown between \<\< and \>\> in the element's
     label. The label of the element will include a ¶ symbol to indicate
     the presence of non-stereotype metadata. Metadata values are shown
-    in the element's tool ship as illustrated below. \<img width="591"
-    alt="metadataIndicators.png"
-    src="%ATTACHURLPATH%/metadataIndicators.png" height="236" /\>
+    in the element's tool ship as illustrated below. 
+[[img/metadataIndicators.png]]
 
 ### URN Links
 
@@ -894,11 +893,10 @@ generation tool as well as a few report samples.
   - An example of a popup menu and the URN link creation dialog is
     shown.
 
-%ATTACHURL%/URNlinks-menu-expanded.png
+[[img/URNlinks-menu-expanded.png]]
 
-URN Link creation dialog: \<br /\> \<img width="556"
-alt="URNlink-creation-dialog.png"
-src="%ATTACHURL%/URNlink-creation-dialog.png" height="503" /\>
+URN Link creation dialog: 
+[[img/URNlink-creation-dialog.png]] 
 
 ### Bilingual models
 
@@ -941,7 +939,8 @@ src="%ATTACHURL%/URNlink-creation-dialog.png" height="503" /\>
     Scenarios and Strategies view).
   - Different evaluation algorithms can be used. Currently, jUCMNav
     supports six algorithms, and the selection is done through the
-    Preferences page: %ATTACHURL%/algorithm\_selection.png
+    Preferences page: 
+[[img/algorithm_selection.png]]
       - A fully quantitative evaluation (with numerical contributions
         and satisfaction levels)
       - A fully qualitative evaluation (with qualitative contributions
@@ -971,10 +970,10 @@ src="%ATTACHURL%/URNlink-creation-dialog.png" height="503" /\>
     unsolvable case. The basic mappings between GRL model and the
     constraint(s) are as follows:
       - Node B contribute to Node A by X: A = MAX (-100, MIN(100,(B \*
-        X)/100 ) ) \<br /\> %ATTACHURL%/c1.png
-      - Node B AND-compose Node A: A = B \<br /\> %ATTACHURL%/c2.png
-      - Node B OR-compose Node A: A = B \<br /\> %ATTACHURL%/c3.png
-      - Node B depends on Node A: B \<= A \<br /\> %ATTACHURL%/c4.png
+        X)/100 ) ) = [[img/c1.png]]
+      - Node B AND-compose Node A: A = B [[img/c2.png]]
+      - Node B OR-compose Node A: A = B [[img/c3.png]]
+      - Node B depends on Node A: B \<= A [[img/c4.png]]
   - Currently, if more than one solution can be found in the domain, the
     smallest value in domain will be used as the evaluation result.
   - Constraint solving is NP-hard in nature: the execution of the
@@ -1019,35 +1018,34 @@ src="%ATTACHURL%/URNlink-creation-dialog.png" height="503" /\>
             Decompositions are calculated as a standard AND/OR graph (as
             shown in the following figure).
 
-%ATTACHURL%/AndOrDecomposition.JPG
+[[img/AndOrDecomposition.JPG]]
 
   - Contributions  
     Contributions must have a label other than "Unknown" to be used in
     the algorithm. The following diagram shows example of typical
     contributions for elements.
 
-%ATTACHURL%/Contributions.JPG
+[[img/Contributions.JPG]]
 
   - Dependencies  
     An element that depends on others elements as an evaluation less or
     equal (\<=) to the minimal value of the elements it depends on. The
     following figure shows how dependencies are propagated.
 
-%ATTACHURL%/Dependencies.JPG
+[[img/Dependencies.JPG]]
 
   - The Hao2011 algorithm in jUCMNav calculates the evaluations with
     great flexibility:
-      - Standard bottom-up approach is supported: \<br /\>
-        %ATTACHURL%/bottom-up.png
-      - Top down approach is supported \<br /\> %ATTACHURL%/top-down.png
+      - Standard bottom-up approach is supported: [[img/bottom-up.png]]
+      - Top down approach is supported [[img/top-down.png]]
       - Generic case with constraints set on some nodes is supported
-        \<br /\> %ATTACHURL%/initialized.png
+        [[img/initialized.png]]
       - Unsolvable case is visualized with blue color code and special
-        value(-101) \<br /\> %ATTACHURL%/unsolvable.png
+        value(-101) [[img/unsolvable.png]]
       - Tasks as leaf nodes are limited to take either 0 or 100 as
-        values \<br /\> %ATTACHURL%/top-down-task.png
+        values [[img/top-down-task.png]]
       - Generic case with constaints and tasks as leaf nodes is
-        supported \<br /\> %ATTACHURL%/generic-task.png
+        supported [[img/generic-task.png]]
   - Actors and GRL strategies
       - The actor evaluation label is calculated based on the bound
         intentional element references. It is displayed in a label at
@@ -1197,7 +1195,7 @@ src="%ATTACHURL%/URNlink-creation-dialog.png" height="503" /\>
   - Modifications to the variables (names, descriptions, etc.) can be
     done through the Properties view.
 
-%ATTACHURL%/jucmnav\_newvariable.jpg
+[[img/jucmnav_newvariable.jpg]]
 
 #### BNF Grammar
 
@@ -1350,7 +1348,7 @@ src="%ATTACHURL%/URNlink-creation-dialog.png" height="503" /\>
 
 #### Scenario Traversal Preferences
 
-%ATTACHURL%/jucmnav\_traversalprefs.jpg
+[[img/jucmnav_traversalprefs.jpg]]
 
   - Maximum number of times an element can be hit before it is declared
     blocked: This integer helps trap infinite loop conditions. The lower
@@ -1380,8 +1378,7 @@ src="%ATTACHURL%/URNlink-creation-dialog.png" height="503" /\>
 
   - jUCMNav now integrates a Message Sequence Chart (MSC) Viewer. A
     [Flash MSC Viewer Demo](MscViewerDemo) is also available.
-
-%ATTACHURL%/MSC.png
+[[img/MSC.png]]
 
   - To generate an MSC from a UCM, do the following after executing a
     scenario, File -\> Export, Export UCM/GRL/URN, Export Whole URN
@@ -1415,7 +1412,7 @@ src="%ATTACHURL%/URNlink-creation-dialog.png" height="503" /\>
         located inside the Eclipse workspace, setting this flag will
         automatically open it after exporting.
 
-%ATTACHURL%/jucmnav\_exportprefs.jpg
+[[img/jucmnav_exportprefs.jpg]]
 
 ### Exporting MSC images
 
@@ -1522,7 +1519,7 @@ functionality is available on jUCMNav version 3.1 and above.
 
 ### Enabling/disabling rules
 
-%ATTACHURL%/staticVerif.png
+[[img/staticVerif.png]]
 
   - Enabling/disable one rule 1 Open the Preferences dialog of Eclipse
     and then choose the Static Semantics Checking Preferences page under
@@ -1568,7 +1565,7 @@ Indicators (KPI) to provide business process monitoring and performance
 management capabilities, as well as enabling the alignment of processes
 and goals.
 
-%ATTACHURL%/KPI.png
+[[img/KPI.png]]
 
   - The GRL palette was extended to support Indicators, Dimensions, and
     KPI Model Links (linking indicators to the dimensions of interest
