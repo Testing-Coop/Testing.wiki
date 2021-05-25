@@ -1,9 +1,7 @@
 # jUCMNav: Juice up your modelling!
+## [<img align = "left" src="img/downloadButton.png">](DownloadingAndInstallation)jUCMNav v7.0.0 Release Notes (Latest stable, September 9, 2016)](JUCMNavRelease700)
 
-<table cellspacing="3" cellpadding="0" border="0"> <tbody><tr> <td><a href="http://jucmnav.softwareengineering.ca/ucm/bin/view/ProjetSEG/DownloadingAndInstallation"><img width="62" alt="downloadButton.png" src="/ucm/pub/ProjetSEG/WebHome/downloadButton.png" height="63" /></a></td> <td>
-
-
-## [jUCMNav v7.0.0 Release Notes (Latest stable, September 9, 2016)](JUCMNavRelease700)
+<img align = "right" src="img/LogoFinal.gif">
 
 
   - <span class="twiki-macro N"></span> Better support for the creation
@@ -20,6 +18,8 @@
   - **NOTE**: Releases 7.0.0 requires\* Eclipse 4.x. For a version
     compatible with Eclipse 3.x, please use [jUCMNav
     v5.4.0](JUCMNavRelease540)
+
+[<img align = "right" src="img/widget.gif">](https://www.openhub.net/p/jucmnav?ref=Partner+Badge)
 
 ## jUCMNav - Eclipse plugin for the User Requirements Notation
 
