@@ -19,7 +19,7 @@
     [http://download.eclipse.org/webtools/repository/luna/](http://download.eclipse.org/webtools/repository/luna/)
 
 >  **IMPORTANT**: Alternatively, you can unzip the attached [bundle
-> zip file][[att/WPTbundle.zip]] to your eclipse/plugins
+> zip file](att/WPTbundle.zip) to your eclipse/plugins
 > folder. It does not contain what is required to run Web services for
 > dynamically feeding data to KPI values, but it allows to compile and
 > run the tool.
