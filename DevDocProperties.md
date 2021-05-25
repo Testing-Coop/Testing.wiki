@@ -52,7 +52,7 @@
 
 ## jUCMNav property class hierarchy
 
-%ATTACHURL%/properties.jpg
+[[img/properties.jpg]]
 
 \* EObjectPropertySource is the superclass for all our property sources.
 \* It is a general purpose property source for EMF objects. Using EMF
