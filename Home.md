@@ -7,7 +7,6 @@ width="62" alt="downloadButton.png"
 src="/ucm/pub/ProjetSEG/WebHome/downloadButton.png" height="63"
 /\>\</a\>\</td\> \<td\>
 
-[[img/ToolAnim.gif]]
 
 ## [jUCMNav v7.0.0 Release Notes (Latest stable, September 9, 2016)](JUCMNavRelease700)
 
@@ -36,7 +35,9 @@ requirements. URN combines two complementary views: one for goals
 provided by the Goal-oriented Requirement Language (GRL) and one for
 scenarios provided by the Use Case Map (UCM) notation. In addition,
 jUCMNav support Feature Models, as well as the visualization of
-scenarios with Message Sequence Charts \[ [More...](HelpOnLine) 
+scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
+
+<img align = "left" src = "img/ToolAnim.gif"> 
 
   - [Download v7.0.0](JUCMNavRelease700)
     <span class="twiki-macro N"></span>
