@@ -37,7 +37,7 @@ scenarios provided by the Use Case Map (UCM) notation. In addition,
 jUCMNav support Feature Models, as well as the visualization of
 scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
 
-<img align = "left" width="100" height="100" src = "img/ToolAnim.gif"> 
+<img align = "left" width="300" height="200" src = "img/ToolAnim.gif"> 
 
 
   - [Download v7.0.0](JUCMNavRelease700)
