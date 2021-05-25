@@ -114,7 +114,7 @@ development process.
 
 #### Creating and Opening Files
 
-%ATTACHURL%/newFile.png
+[[img/newFile.png]]
 
   - In Eclipse, one must understand that all files and folders must be
     in projects. You can create a new project by using a wizard: File
@@ -146,10 +146,9 @@ development process.
   - Later, you may return to another perspective by using the
     alternatives presented in the Windows menu bar or by clicking on the
     \>\> button at the top right of your screen.
+[[img/GRL.png]]
 
-%ATTACHURL%/GRL.png
-
-%ATTACHURL%/UCM.png
+[[img/UCM.png]]
 
 #### Views and Editor
 
@@ -200,7 +199,7 @@ development process.
         graphical view of what is contained within the editor, allowing
         you to easily navigate larger diagrams.
 
-%ATTACHURL%/Outlines.png
+[[img/Outlines.png]]
 
   - Scenarios / Strategies view
       - Bottom middle
@@ -242,7 +241,7 @@ development process.
         example UCM empty points), useful when including models in
         documents for publications
 
-%ATTACHURL%/toolbar.png
+[[img/toolbar.png]]
 
 #### Preferences
 
@@ -291,7 +290,7 @@ development process.
   - UCM Scenario Traversal Algorithm: Defines how scenarios are
     evaluated within UCM models.
 
-%ATTACHURL%/PreferencesTop.png
+[[img/PreferencesTop.png]]
 
 ## Part II - Basic Editing
 
@@ -591,7 +590,7 @@ JUCMNavTutorials).
 
 ### Using Stubs
 
-%ATTACHURL%/jucmnav-screenshot3.png
+[[img/jucmnav-screenshot3.png]]
 
   - Stub plugins
       - Open a stub's contextual menu and select the "Edit stub plugins"
@@ -636,7 +635,7 @@ JUCMNavTutorials).
 
 ### Import/Export
 
-%ATTACHURL%/Export.png
+[[img/Export.png]]
 
 #### Exporting Images
 
@@ -667,8 +666,8 @@ JUCMNavTutorials).
           - jUCMNav can export and synchronize URN models with
             [Telelogic
             DOORS](http://www.telelogic.com/corp/products/doors/index.cfm)
-            for requirements management and traceability.\<br /\>
-            %ATTACHURL%/DOORS.png
+            for requirements management and traceability.
+            [[img/DOORS.png]]
           - For more information and online demos, see DoorsExport
       - Export to CSM
           - Exports UCM models to the CoreScenarioModel representation,
@@ -677,8 +676,8 @@ JUCMNavTutorials).
             deployment information, as well as resource usage and
             workload information.
           - jUCMNav includes several wizards and windows enabling users
-            to input this information, for instance\<br /\>
-            %ATTACHURL%/resources.png
+            to input this information, for instance
+            [[img/resources.png]]
           - For more information, see CsmExport
 
 ### Report Generation
@@ -719,7 +718,7 @@ JUCMNavTutorials).
         If that last preference is checked, you will need to specify the
         number of evaluations to be used when a trend is calculated.
 
-%ATTACHURL%/ReportGen\_Prefs.png
+[[img/ReportGen_Prefs.png]]
 
   - Typical PDF and RTF reports contain the following sections (here
     listed in order of appearance):
@@ -774,7 +773,7 @@ JUCMNavTutorials).
   - To generate a report, select File -\> Export… -\> Generate a Report
     (or select that context menu on a .jucm file in the Navigator view).
 
-%ATTACHURL%/ReportGen\_Export\_Page1.png
+[[img/ReportGen_Export_Page1.png]]
 
   - Next, select the target directory, the report format (PDF, RTF or
     HTML Pages). If the type selected is either PDF or RTF, you will
@@ -788,9 +787,9 @@ JUCMNavTutorials).
     information” is checked.
   - When all parameters have been entered, click on Finish.
 
-%ATTACHURL%/ReportGen\_Export\_Page2pdf.png
+[[img/ReportGen_Export_Page2pdf.png]]
 
-%ATTACHURL%/ReportGen\_Export\_Page2html.png
+[[img/ReportGen_Export_Page2html.png]]
 
   - When the “Show GRL Strategy Evaluations trend” preference is
     checked, the strategy evaluation table in the report will contain an
@@ -808,7 +807,7 @@ JUCMNavTutorials).
     question mark will be displayed instead to indicate that no trend
     could be calculated.
 
-%ATTACHURL%/Report\_GRLStrategyTrend.png
+[[img/Report_GRLStrategyTrend.png]]
 
   - This export is work in progress. Among the current features present
     and missing in the report generator:
@@ -846,7 +845,7 @@ generation tool as well as a few report samples.
 
 ### Metadata
 
-%ATTACHURL%/Metadata.png
+[[img/Metadata.png]]
 
   - jUCMNav allows users to add metadata to any model element. Metadata
     information is a pair \<Name, Value\>, and many such pairs can be
