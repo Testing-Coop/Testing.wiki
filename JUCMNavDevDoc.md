@@ -6,17 +6,14 @@ opinion. The documentation is ordered in such a way that a neophyte
 should read the documentation sequentially. We have added a small UCM to
 show alternative reading tracks.
 
-\<a rel="license"
-href="<http://creativecommons.org/licenses/by/2.0/ca/>"\>\<img
-alt="Creative Commons License"
-src="<http://creativecommons.org/images/public/somerights20.png>"
-border="0" /\>\</a\>\<br /\>This work is licensed under a \<a
-rel="license"
-href="<http://creativecommons.org/licenses/by/2.0/ca/>"\>Creative
-Commons Attribution 2.0 Canada License\</a\>.
+[[img/somerights20.png]]
+
+This work is licensed Commons Attribution 2.0 Canada License.
 
 
 ## FAQS (predictive more than responsive)
+<img align = "right" src = "img/JUCMNavDevDoc-Map2-Map.jpg">
+[[img/JUCMNavDevDoc-Map2-Map.jpg]]
 
 ### Environment / New Developers
 
