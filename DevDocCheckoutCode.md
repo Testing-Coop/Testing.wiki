@@ -18,8 +18,8 @@
     update site (e.g.:
     [http://download.eclipse.org/webtools/repository/luna/](http://download.eclipse.org/webtools/repository/luna/)
 
-> \* **IMPORTANT**: Alternatively, you can unzip the attached [bundle
-> zip file](%ATTACHURLPATH%/WPTbundle.zip) to your eclipse/plugins
+>  **IMPORTANT**: Alternatively, you can unzip the attached [bundle
+> zip file][[img/WPTbundle.zip]] to your eclipse/plugins
 > folder. It does not contain what is required to run Web services for
 > dynamically feeding data to KPI values, but it allows to compile and
 > run the tool.
@@ -70,8 +70,7 @@ longer sufficient. Follow the following steps.
   - Put the **JDK compliance to 1.7** as in the following screenshot.
   - Accept this and give Eclipse a while to rebuild the solution.
 
-\<img src="%ATTACHURLPATH%/JDK.png" alt="JDK.png" width='801'
-height='676' /\>
+[[img/JDK.png]]
 
 ## Run/Debug/Test jUCMNav
 
