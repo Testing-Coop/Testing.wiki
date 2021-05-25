@@ -3,7 +3,7 @@
 
 
 <img align = "right" src="img/LogoFinal.gif">
-<img align = "right" src="img/widget.gif">
+
 
   - <span class="twiki-macro N"></span> Better support for the creation
     of feature models
@@ -19,6 +19,7 @@
   - **NOTE**: Releases 7.0.0 requires\* Eclipse 4.x. For a version
     compatible with Eclipse 3.x, please use [jUCMNav
     v5.4.0](JUCMNavRelease540)
+<img align = "right" src="img/widget.gif">
 
 ## jUCMNav - Eclipse plugin for the User Requirements Notation
 
