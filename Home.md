@@ -1,5 +1,5 @@
 # jUCMNav: Juice up your modelling!
-## [[<img align = "left" src="img/downloadButton.png">](DownloadingAndInstallation)]jUCMNav v7.0.0 Release Notes (Latest stable, September 9, 2016)](JUCMNavRelease700)
+## [<img align = "left" src="img/downloadButton.png">](DownloadingAndInstallation)jUCMNav v7.0.0 Release Notes (Latest stable, September 9, 2016)](JUCMNavRelease700)
 
 
 <img align = "right" src="img/LogoFinal.gif">
