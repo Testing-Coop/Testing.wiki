@@ -2,9 +2,8 @@
 ## [<img align = "left" src="img/downloadButton.png">](DownloadingAndInstallation)jUCMNav v7.0.0 Release Notes (Latest stable, September 9, 2016)](JUCMNavRelease700)
 
 
-<img align = "right" src="img/LogoFinal.gif">
-
-[<img align = "right" src="img/widget.gif">](https://www.openhub.net/p/jucmnav?ref=Partner+Badge)
+| <img align = "right" src="img/LogoFinal.gif"> |
+| [<img align = "right" src="img/widget.gif">](https://www.openhub.net/p/jucmnav?ref=Partner+Badge) |
 
   - <span class="twiki-macro N"></span> Better support for the creation
     of feature models
