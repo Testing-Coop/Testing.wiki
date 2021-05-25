@@ -970,10 +970,14 @@ URN Link creation dialog:
     unsolvable case. The basic mappings between GRL model and the
     constraint(s) are as follows:
       - Node B contribute to Node A by X: A = MAX (-100, MIN(100,(B \*
-        X)/100 ) ) = [[img/c1.png]]
-      - Node B AND-compose Node A: A = B [[img/c2.png]]
-      - Node B OR-compose Node A: A = B [[img/c3.png]]
-      - Node B depends on Node A: B \<= A [[img/c4.png]]
+        X)/100 ) ) = 
+[[img/c1.png]]
+      - Node B AND-compose Node A: A = B 
+[[img/c2.png]]
+      - Node B OR-compose Node A: A = B 
+[[img/c3.png]]
+      - Node B depends on Node A: B \<= A 
+[[img/c4.png]]
   - Currently, if more than one solution can be found in the domain, the
     smallest value in domain will be used as the evaluation result.
   - Constraint solving is NP-hard in nature: the execution of the
@@ -1036,16 +1040,21 @@ URN Link creation dialog:
 
   - The Hao2011 algorithm in jUCMNav calculates the evaluations with
     great flexibility:
-      - Standard bottom-up approach is supported: [[img/bottom-up.png]]
-      - Top down approach is supported [[img/top-down.png]]
+      - Standard bottom-up approach is supported: 
+      [[img/bottom-up.png]]
+      - Top down approach is supported 
+      [[img/top-down.png]]
       - Generic case with constraints set on some nodes is supported
         [[img/initialized.png]]
       - Unsolvable case is visualized with blue color code and special
-        value(-101) [[img/unsolvable.png]]
+        value(-101) 
+      [[img/unsolvable.png]]
       - Tasks as leaf nodes are limited to take either 0 or 100 as
-        values [[img/top-down-task.png]]
+        values 
+     [[img/top-down-task.png]]
       - Generic case with constaints and tasks as leaf nodes is
-        supported [[img/generic-task.png]]
+        supported 
+     [[img/generic-task.png]]
   - Actors and GRL strategies
       - The actor evaluation label is calculated based on the bound
         intentional element references. It is displayed in a label at
