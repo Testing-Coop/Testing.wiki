@@ -13,7 +13,6 @@ This work is licensed Commons Attribution 2.0 Canada License.
 
 ## FAQS (predictive more than responsive)
 <img align = "right" src = "img/JUCMNavDevDoc-Map2-Map.jpg">
-[[img/JUCMNavDevDoc-Map2-Map.jpg]]
 
 ### Environment / New Developers
 
