@@ -5,6 +5,6 @@
 
 <!-- end list -->
 
-  - architecture diagram: \<br /\> \<img
-    src="%ATTACHURLPATH%/jUCMNav-Architecture.png"
-    alt="jUCMNav-Architecture.png" width='1004' height='628' /\>
+  - architecture diagram: 
+
+[[img/jUCMNav-Architecture.png]]
