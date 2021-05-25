@@ -20,8 +20,8 @@
 | [GRLReq Catalog Grl Info](GRLReqCatalogGrlInfo)| jUCMNav SHALL support cataloguing grl intentional elements decomposition and contribution(correlation).  | Functional | Mandatory | Medium | Implemented | [GRLReq Intentional Element](GRLReqIntentionalElement) | 13 Sep 2006 - 22:03 |
 | [GRLReq Catalog Import](GRLReqCatalogImport)| jUCMNav SHALL support importing catalog information into a URN model.  | Functional | Mandatory | Medium | Implemented | [GRLReq Intentional Element](GRLReqIntentionalElement) | 13 Sep 2006 - 22:03 |
 | [GRLReq Catalog Ucm Info](GRLReqCatalogUcmInfo)| jUCMNav SHALL support cataloguing associations between GRL elements and UCM elements. | Functional | OPtional | Low | Rejected | [GRLReq Intentional Element](GRLReqIntentionalElement), [GRLReq Catalog Grl Info](GRLReqCatalogGrlInfo) | 13 Sep 2006 - 22:03 |
-
-
+| [GRLReq Catalog Update](GRLReqCatalogUpdate)| jUCMNav SHOULD support updating a catalog based on the URN model loaded. | Functional | OPtional | Medium | Proposed | [GRLReq Catalog](GRLReqCatalog) | 31 Oct 2005 - 19:19 |
+| [GRLReq DOORS](GRLReqDOORS)| jUCMNav SHOULD support exporting GRL diagram in Telelogic DOORS | Functional | OPtional | Low | Proposed |  | 13 Sep 2006 - 22:06 |
 | [GRLReq Link Decomposition](GRLReqLinkDecomposition)| jUCMNav SHALL support decomposition of intentional elements | Functional | Manadatory | Urgent | Implemented | [GRLReq Link](GRLReqLink) | 13 Sep 2006 - 22:21 |
 | [GRLReq Link Decomposition Type](GRLReqLinkDecompositionType)| jUCMNav SHALL support AND decomposition and OR decomposition of intentional elements | Functional | Manadatory | Meduim | Implemented | [GRLReq Link Decomposition](GRLReqLinkDecomposition), [GRLReq Intentional Element](GRLReqIntentionalElement) | 13 Sep 2006 - 22:21 |
 | [GRLReq Link Decomposition Type Mod](GRLReqLinkDecompositionTypeMod)| jUCMNav SHOULD allow the user to modify easily the decomposition type (AND or OR) of an intentional element | GUI | OPtional | Low | Implemented | [GRLReq Link Decomposition Type](GRLReqLinkDecompositionType) | 13 Sep 2006 - 22:22 |
