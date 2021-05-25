@@ -6,13 +6,13 @@ erroneous. This project aims to develop a set of rules for checking
 common consistency properties in URN models. These rules are implemented
 as user-selectable OCL constraints in the jUCMNav tool.
 
-These rules complement existing rules (PredefinedSemanticsRulesOverview)
-as part of jUCMNav's general support for SemanticVerification.
+These rules complement existing rules [(Predefined Semantics Rules Overview)](PredefinedSemanticsRulesOverview)
+as part of jUCMNav's general support for [Semantic Verification](SemanticVerification).
 
 Use the metadata *Traces=No* on model elements for which the rules
 should not apply.
 
 \-- Main.DanielAmyot - 29 Jul 2016
 
-  - [AlignmentRules.xml](%ATTACHURL%/AlignmentRules.xml): Goal-process
+  - [AlignmentRules.xml](att/AlignmentRules.xml): Goal-process
     alignment/consistency rules, importable in jUCMNav.

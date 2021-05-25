@@ -1,11 +1,4 @@
-\<LINK REL="STYLESHEET" HREF="%ATTACHURL%/book.css" CHARSET="ISO-8859-1"
-TYPE="text/css" /\>
-
 # jUCMNav Online Help
-
-*%DISPLAYTIME%*
-
-<span class="twiki-macro TOC"></span>
 
 ## Part I - Introduction
 
