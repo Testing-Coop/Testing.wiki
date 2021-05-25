@@ -1,7 +1,7 @@
 # Quick facts on Ant & Using it to Build Projects In Eclipse
 
 Short tutorial (from onjava.com, sample chapter):
-[attached](%ATTACHURL%/AntEclipse.pdf).
+[attached](att/AntEclipse.pdf).
 
 Sample project: in CVS under `projetseg/samples/building/DummyProject`
 
@@ -16,9 +16,9 @@ latest version of jUCMNav.
 
 \-- Main.JeanPhilippeDaigle - 18 Jan 2005
 
-  - Might have to change a few things when using CVSNT.: \<br /\> \<img
-    src="%ATTACHURLPATH%/cvsnt\_problem.jpg" alt="Might have to change a
-    few things when using CVSNT." width="443" height="196" /\>
+  - Might have to change a few things when using CVSNT.: 
+
+    [[img/cvsnt_problem.jpg]]
 
 <!-- end list -->
 
