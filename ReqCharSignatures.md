@@ -2,4 +2,4 @@ In the future, start and end points will likely support input/out parameters (or
 
 Moved to optional for uniformity -- Jason Kealey - 17 Feb 2005 
 
-[[img/Editing ReqCharSignatures.PNG]]
+[[img/ReqCharSignatures.PNG]]
