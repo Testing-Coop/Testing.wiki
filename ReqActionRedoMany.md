@@ -11,4 +11,4 @@ All except documented exceptions tested. Marking as completed.
 
 \-- Main.JasonKealey - 14 Jul 2005
 
-[[img/ReqActionRedoMany]]
+[[img/ReqActionRedoMany.png]]
