@@ -12,3 +12,6 @@
  - Completion:
    - Same behaviour as labels.
    - Available for: timer timeout paths, start points, waiting points, or fork. 
+
+
+[[img/ReqCharConditions.PNG]]
