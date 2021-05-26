@@ -15,3 +15,6 @@ The Zoom Manager? is the class that allows this: "A Zoom Manager? controls how z
 I haven't managed to find a concrete example of how the Scalable Figure? performs a zoom. Information on this subject seems quite limited...
 
 -- Jordan Mc Manus? - 18 Feb 2005 
+
+
+[[img/ReqAreaZoomScroll.PNG]]
