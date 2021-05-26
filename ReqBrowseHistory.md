@@ -24,3 +24,6 @@ Seems easy to do according to this website:
   - Completion:
       - When the navigation locations are remembered for all diagrams
         contained in one UCM file
+
+
+[[img/ReqBrowseHistory.PNG]]
