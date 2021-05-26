@@ -14,3 +14,5 @@ After further research, right-to-left language and complex script language (such
 -- Olivier Clift Noel? - 14 Feb 2005
 
 ISO Latin1 --- implicit. -- Jason Kealey - 10 Jun 2005 
+
+[[img/ReqCharMultiLingual.PNG]]
