@@ -36,10 +36,10 @@ and become quite valuable over the next few years.
   - [library.ocl](%ATTACHURL%/library.ocl): OCL Library, for jUCMNav
     release 5.0.0 (130+ predefined functions to simplify the creation of
     rules and metrics)
-  - PredefinedSemanticsRulesOverview: List of the predefined groups of
+  - [Predefined Semantics Rules Overview](PredefinedSemanticsRulesOverview): List of the predefined groups of
     semantic verification rules
-  - PredefinedMetricsOverview: List of the predefined groups of metrics
-  - GoalProcessConsistency: Additional rules for GRL/UCM consistency
+  - [Predefined Metrics Overview](PredefinedMetricsOverview): List of the predefined groups of metrics
+  - [Goal Process Consistency](GoalProcessConsistency): Additional rules for GRL/UCM consistency
     checks (under construction)
 
 ## Documentation
