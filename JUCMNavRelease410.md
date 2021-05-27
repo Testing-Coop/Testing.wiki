@@ -40,17 +40,17 @@ PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Ver
 
 **Menu-driven evaluation, and Problems view**
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
+<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
 WIDTH="656" HEIGHT="496"
 CODEBASE="<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>"\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/RulesMetricsEvaluation.swf"\>
-\<PARAM NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM
-NAME=wmode VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
+<PARAM NAME=movie VALUE="%ATTACHURL%/RulesMetricsEvaluation.swf"\>
+<PARAM NAME=play VALUE=true\> <PARAM NAME=loop VALUE=true\> <PARAM
+NAME=wmode VALUE=transparent\> <PARAM NAME=quality VALUE=high\> <EMBED
 src="%ATTACHURL%/RulesMetricsEvaluation.swf" WIDTH=688 HEIGHT=682
 quality=high loop=true wmode=transparent
 TYPE="application/x-shockwave-flash"
 PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>"\>
-\</EMBED\> \</OBJECT\>
+</EMBED\> </OBJECT\>
 
 ### Report Generation Preferences
 
