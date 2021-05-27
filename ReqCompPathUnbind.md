@@ -13,3 +13,5 @@ Right-click on a component, select "Unbind Enclosed Path Elements". You can then
 Completion: See [Test Bind Unbind](TestBindUnbind)
 
 Completed. -- Jason Kealey - 06 May 2005 
+
+[[img/ReqCompPathUnbind.PNG]]
