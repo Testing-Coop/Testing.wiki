@@ -32,7 +32,7 @@ WIDTH="656" HEIGHT="496"
 CODEBASE="<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>"\>
 <PARAM NAME=movie VALUE="%ATTACHURL%/PreferencesRules.swf"\> <PARAM
 NAME=play VALUE=true\> <PARAM NAME=loop VALUE=true\> <PARAM NAME=wmode
-VALUE=transparent\> <PARAM NAME=quality VALUE=high\> \<EMBED
+VALUE=transparent\> <PARAM NAME=quality VALUE=high\> <EMBED
 src="%ATTACHURL%/PreferencesRules.swf" WIDTH=852 HEIGHT=557 quality=high
 loop=true wmode=transparent TYPE="application/x-shockwave-flash"
 PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>"\>
@@ -90,8 +90,8 @@ Kealey and Gunter Mussbacher. Funding was provided by NSERC/CIHR
   - [Download v4.1.0
     here](http://jucmnav.softwareengineering.ca/jucmnav/artifacts/seg.jUCMNav/4.1.0/seg.jUCMNav_4.1.0.jar)
     (jar).
-      - \<font color=red\>Make sure your browser does not rename the
-        .jar file to .zip or anything else.\</font\>
+      - <font color=red\>Make sure your browser does not rename the
+        .jar file to .zip or anything else.</font\>
   - [Source
     files](http://jucmnav.softwareengineering.ca/jucmnav/artifacts/seg.jUCMNav/4.1.0/)
   - Download and install all prerequisites, then copy the jar file into
@@ -160,8 +160,8 @@ Kealey and Gunter Mussbacher. Funding was provided by NSERC/CIHR
 
 ### Reporting Bugs / Usability Requests
 
-  - Send your bug reports to \<a
-    href="[mailto:jucmnav-dev@softwareengineering.ca](mailto:jucmnav-dev@softwareengineering.ca)"\><jucmnav-dev@softwareengineering.ca>\</a\>.
+  - Send your bug reports to <a
+    href="[mailto:jucmnav-dev@softwareengineering.ca](mailto:jucmnav-dev@softwareengineering.ca)"\><jucmnav-dev@softwareengineering.ca></a\>.
   - Include reproduction steps, sample .jucm files and, if applicable,
     copy-paste the error log messages.
   - If you're zealous enough, we'll create a
@@ -217,17 +217,17 @@ Kealey and Gunter Mussbacher. Funding was provided by NSERC/CIHR
 
 |                                                                                        Bug |                                                                          Description |
 | -----------------------------------------------------------------------------------------: | -----------------------------------------------------------------------------------: |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=695>"\>695\</a\> | Undoing the deletion of a GRL diagram while evaluating strategies cause an exception |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=698>"\>698\</a\> |                                                         UCM variable enumeration bug |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=700>"\>700\</a\> |                                                 GRL evaluation label not long enough |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=708>"\>708\</a\> |                                                       Add more default rules/metrics |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=709>"\>709\</a\> |                                   Strategy/Scenario View not notified of file closed |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=710>"\>710\</a\> |          Cannot rename groups rules/metrics, and exporting does not ask confirmation |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=711>"\>711\</a\> |          Rules should be categorizable as errors or warnings, with appropriate icons |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=712>"\>712\</a\> |                Metrics editor should not have a context String or a warning checkbox |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=713>"\>713\</a\> |                                         Null Pointer Exceptions in tabbed properties |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=714>"\>714\</a\> |               Null Pointer Exceptions when using intentional element with blank name |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=715>"\>715\</a\> |                                           Event loop exception when adding a diagram |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=695>"\>695</a\> | Undoing the deletion of a GRL diagram while evaluating strategies cause an exception |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=698>"\>698</a\> |                                                         UCM variable enumeration bug |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=700>"\>700</a\> |                                                 GRL evaluation label not long enough |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=708>"\>708</a\> |                                                       Add more default rules/metrics |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=709>"\>709</a\> |                                   Strategy/Scenario View not notified of file closed |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=710>"\>710</a\> |          Cannot rename groups rules/metrics, and exporting does not ask confirmation |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=711>"\>711</a\> |          Rules should be categorizable as errors or warnings, with appropriate icons |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=712>"\>712</a\> |                Metrics editor should not have a context String or a warning checkbox |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=713>"\>713</a\> |                                         Null Pointer Exceptions in tabbed properties |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=714>"\>714</a\> |               Null Pointer Exceptions when using intentional element with blank name |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=715>"\>715</a\> |                                           Event loop exception when adding a diagram |
 
 ### Enhancements / Fixes since 3.2.1
 
@@ -273,18 +273,18 @@ Kealey and Gunter Mussbacher. Funding was provided by NSERC/CIHR
 
 |                                                                                        Bug |                                                                                                 Description |
 | -----------------------------------------------------------------------------------------: | ----------------------------------------------------------------------------------------------------------: |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=553>"\>553\</a\> | Deleting a map whose start point is referenced in a scenario definition causes saving the file to complain. |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=654>"\>654\</a\> |                                                                             Change enumeration type problem |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=665>"\>665\</a\> |                                     Clicking on a label should edit it even when a palette item is selected |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=348>"\>348\</a\> |                                                          Description property should be a multiline textbox |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=684>"\>684\</a\> |                                                                         Move map when dragging from outline |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=389>"\>389\</a\> |                                                                                   Undo-redo in element view |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=693>"\>693\</a\> |                                                               Could not add timeout-path to connected timer |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=694>"\>694\</a\> |                                              Bug with shared UCM/GRL variables when GRL was not initialized |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=583>"\>583\</a\> |                                                      Duplicate strategy now works for pre-3.1.0 .jucm files |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=687>"\>687\</a\> |                                                                         Improved feedback in GRL strategies |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=664>"\>664\</a\> |                                                                   Default contribution value should be Help |
-| \<a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=636>"\>636\</a\> |                                               Now able to drag-and-drop a direction arrow on an empty point |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=553>"\>553</a\> | Deleting a map whose start point is referenced in a scenario definition causes saving the file to complain. |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=654>"\>654</a\> |                                                                             Change enumeration type problem |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=665>"\>665</a\> |                                     Clicking on a label should edit it even when a palette item is selected |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=348>"\>348</a\> |                                                          Description property should be a multiline textbox |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=684>"\>684</a\> |                                                                         Move map when dragging from outline |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=389>"\>389</a\> |                                                                                   Undo-redo in element view |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=693>"\>693</a\> |                                                               Could not add timeout-path to connected timer |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=694>"\>694</a\> |                                              Bug with shared UCM/GRL variables when GRL was not initialized |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=583>"\>583</a\> |                                                      Duplicate strategy now works for pre-3.1.0 .jucm files |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=687>"\>687</a\> |                                                                         Improved feedback in GRL strategies |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=664>"\>664</a\> |                                                                   Default contribution value should be Help |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=636>"\>636</a\> |                                               Now able to drag-and-drop a direction arrow on an empty point |
 |                                                                                    various |                                                                   Bugs with deletion, unit test fixes, etc. |
 
 ### Known Issues in 4.1.0
