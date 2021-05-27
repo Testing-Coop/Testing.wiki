@@ -33,7 +33,7 @@ and become quite valuable over the next few years.
 
 ## Resources
 
-  - [library.ocl](%ATTACHURL%/library.ocl): OCL Library, for jUCMNav
+  - [library.ocl](att/library.ocl): OCL Library, for jUCMNav
     release 5.0.0 (130+ predefined functions to simplify the creation of
     rules and metrics)
   - [Predefined Semantics Rules Overview](PredefinedSemanticsRulesOverview): List of the predefined groups of
