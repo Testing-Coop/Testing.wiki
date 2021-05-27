@@ -16,7 +16,7 @@ An example in GEF of how this could be implemented:
    1. The model then notify the edit part that it was changed.
    1. The editpart refresh the visual representation of the model in the editor with the changes.
 
-[[img/ReqCompCompBind.PNG]]
+
    1. Next time the user try to move a container, the !SetConstraint commands will KNOW that this container has child and will move those childs accordingly.
 
 -- Main.EtienneTremblay - 03 Feb 2005
@@ -51,3 +51,4 @@ Difference with UCMNav:
 
 -- Main.JasonKealey - 29 Mar 2005   
 
+[[img/ReqCompCompBind.PNG]]
