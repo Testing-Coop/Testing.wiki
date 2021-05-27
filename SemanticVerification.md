@@ -44,7 +44,7 @@ and become quite valuable over the next few years.
 
 ## Documentation
 
-  - DevDocRulesAndMetrics: What do I need to do to add new default rules
+  - [Dev Doc Rules And Metrics](DevDocRulesAndMetrics): What do I need to do to add new default rules
     and/or metrics to the tool?
   - The main functionalities are described in the [Online
     Help](HelpOnLine#Part_VII_Static_Semantics_Checki)
