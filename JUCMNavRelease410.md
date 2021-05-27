@@ -1,6 +1,6 @@
 # jUCMNav v4.1.0
 
-[[img/ReportGenerationPreferences.png]]
+
 
 ## Enhancements Highlights\!
 
@@ -54,12 +54,10 @@ PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Ver
 
 ### Report Generation Preferences
 
-\<img src="%ATTACHURLPATH%/ReportGenerationPreferences.png"
-alt="ReportGenerationPreferences.png" width='598' height='495' /\>
+[[img/ReportGenerationPreferences.png]]
 
-\----
 
-## Thanks\!
+## Thanks!
 
 [Contributors](http://www.ohloh.net/p/11712/contributors) to this
 release included Andrew Miga, Daniel Amyot, Alireza Pourshahid, Jason
