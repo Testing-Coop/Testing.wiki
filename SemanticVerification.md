@@ -61,16 +61,17 @@ user-defined rules/metrics.
 
 ### Version 4.1, November 2009
 
-1 See JUCMNavRelease410\#Video\_Overviews
+1 See [JUCMNav Release 410#Video Overviews](JUCMNavRelease410#VideoOverviews)
 
 ### Version 3.1, May 2008
 
-1 [Creating a rule](StaticSemanticDemo1) 1 [Creating a
-group](StaticSemanticDemo2) 1 [Enabling/disabling one
-rule](StaticSemanticDemo3) 1 [Enabling/disabling all rules in a
-group](StaticSemanticDemo4) 1 [Running a check](StaticSemanticDemo5) 1
-[Exporting a rule](StaticSemanticDemo6) 1 [Importing a
-rule](StaticSemanticDemo7)
+1. [Creating a rule](StaticSemanticDemo1) 
+1. [Creating a group](StaticSemanticDemo2)
+1. [Enabling/disabling one rule](StaticSemanticDemo3) 
+1. [Enabling/disabling all rules in a group](StaticSemanticDemo4)
+1. [Running a check](StaticSemanticDemo5) 
+1. [Exporting a rule](StaticSemanticDemo6) 
+1. [Importing a rule](StaticSemanticDemo7)
 
 ## Resources
 
