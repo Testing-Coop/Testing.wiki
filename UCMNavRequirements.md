@@ -17,7 +17,6 @@
 | [Req Char Stub In Out](ReqCharStubInOut)| jUCMNav SHALL display the stub entry/exit segment labels (e.g., IN1, IN2, OUT1, OUT2) in gray, uppercase, and with a smaller font size. | GUI | Mandatory | Low | Completed |  | 14 Jul 2005 - 13:24 |
 | [Req Comments](ReqComments)| jUCMNav SHOULD allow the creation, resising, deletion, and display of user-defined comments anywhere on a diagram. | Functional | Optional | Low | Approved |  | 16 Feb 2005 - 17:32 |
 | [Req Comp](ReqComp)| jUCMNav SHALL support the creation, deletion, naming, editing, resizing, and moving of UCM components. | Functional | Mandatory | Urgent | Completed |  | 06 May 2005 - 13:58 |
-| [Req Comp](ReqComp)| jUCMNav SHALL support the creation, deletion, naming, editing, resizing, and moving of UCM components. | Functional | Mandatory | Urgent | Completed |  | 06 May 2005 - 13:58 |
 | [Req Comp Color](ReqCompColor)| jUCMNav SHOULD support line and fill colors for components. | GUI | Optional | Low | Completed | [Req Comp](ReqComp) | 14 Jul 2005 - 13:24 |
 | [Req Comp Comp Bind](ReqCompCompBind)| jUCMNav SHALL support the (containment) binding of a component to another component. | Functional | Mandatory | Urgent | Completed | [Req Comp](ReqComp) | 06 May 2005 - 13:59 |
 | [Req Comp Comp Unbind](ReqCompCompUnbind)| jUCMNav SHALL support the unbinding of a component contained in (bound to) another component. | Functional | Mandatory | Urgent | Completed | [Req Comp](ReqComp) | 06 May 2005 - 13:59 |
