@@ -217,11 +217,11 @@ Kealey and Gunter Mussbacher. Funding was provided by NSERC/CIHR
 
 |                                                                                        Bug |                                                                          Description |
 | -----------------------------------------------------------------------------------------: | -----------------------------------------------------------------------------------: |
-| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=695>"\>695</a\> | Undoing the deletion of a GRL diagram while evaluating strategies cause an exception |
-| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=698>"\>698</a\> |                                                         UCM variable enumeration bug |
-| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=700>"\>700</a\> |                                                 GRL evaluation label not long enough |
-| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=708>"\>708</a\> |                                                       Add more default rules/metrics |
-| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=709>"\>709</a\> |                                   Strategy/Scenario View not notified of file closed |
+| [695](http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=695) | Undoing the deletion of a GRL diagram while evaluating strategies cause an exception |
+| [698](http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=698) |   UCM variable enumeration bug |
+| [700](http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=700) |  GRL evaluation label not long enough |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=708>"\>708</a\> |  Add more default rules/metrics |
+| <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=709>"\>709</a\> |   Strategy/Scenario View not notified of file closed |
 | <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=710>"\>710</a\> |          Cannot rename groups rules/metrics, and exporting does not ask confirmation |
 | <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=711>"\>711</a\> |          Rules should be categorizable as errors or warnings, with appropriate icons |
 | <a href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=712>"\>712</a\> |                Metrics editor should not have a context String or a warning checkbox |
