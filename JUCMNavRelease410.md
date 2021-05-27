@@ -1,12 +1,6 @@
 # jUCMNav v4.1.0
 
-\<img
-src="<http://jucmnav.softwareengineering.ca/twiki/pub/ProjetSEG/WebHome/LogoFinal.gif>"
-style="float:right"\>
-
-<span class="twiki-macro TOC"></span>
-
-\----
+[[img/ReportGenerationPreferences.png]]
 
 ## Enhancements Highlights\!
 
