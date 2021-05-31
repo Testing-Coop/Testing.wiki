@@ -13,3 +13,5 @@ This video demonstrates how to create GRL models and link elements to UCMs in jU
 **Software:** jUCMNav_2.0.1 / Windows XP / Eclipse 3.1
 
 -- JeanFrancoisRoy - 06 Aug 2006 
+
+[[att/grldemo1.swf]]
