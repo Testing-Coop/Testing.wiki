@@ -5,7 +5,7 @@
 ## Important Note
 
 This version requires Eclipse 4.x. For a version of jUCMNav that
-supports Eclipse 3.x, please use JUCMNavRelease540
+supports Eclipse 3.x, please use [JUCMNavRelease540](JUCMNavRelease540)
 
 ## Enhancements Highlights\!
 
