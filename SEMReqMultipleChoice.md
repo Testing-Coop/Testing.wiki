@@ -3,3 +3,5 @@ This pattern is supported by adding conditions to the branches of an AND-fork an
 Considering this, it may actually be better to not allow conditions on AND-forks at all because it would be intuitive to model AND-forks with multiple choice followed by an AND-join. However, this would not work with the traversal mechanism as it **always** expects all branches to arrive at the AND-join. Same reasoning applies for OR-forks with multiple choice. Therefore, implement Multiple Choice with a dynamic stub that allows one or more plug-ins to be activated (i.e. one or more conditions for plug-ins evaluate to true - see discussion in [synchronizing stub](SEMReqSynchronizingStub)). By default, plug-ins of a stub do not synchronize.
 
 -- Main.GunterMussbacher - 22 Mar 2007
+
+[[img/SEMReqMultipleChoice.PNG]]
