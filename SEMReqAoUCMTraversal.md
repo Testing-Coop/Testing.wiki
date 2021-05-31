@@ -3,3 +3,5 @@ At this point, AoUCM support may be restricted to the composed system. This requ
 In the future, the traversal of AoUCM should take the information in joinpoints into account (effectively weaving the aspects into the system during traversal). This, however, is orthogonal to clarifying the semantics of UCMs.
 
 -- Gunter Mussbacher - 22 Mar 2007 
+
+[[img/SEMReqAoUCMTraversal.PNG]]
