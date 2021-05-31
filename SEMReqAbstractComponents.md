@@ -6,3 +6,5 @@ Components of a plug-in map may be defined as abstract. In this case, they are m
    1. If there are more than one abstract component on the plug-in map, the plug-in binding for components is necessary to define which component is merged with an abstract component on the plug-in map.
 
 -- Main.GunterMussbacher - 22 Mar 2007
+
+[[img/SEMReqAbstractComponents.PNG]]
