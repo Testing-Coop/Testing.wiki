@@ -1,6 +1,6 @@
 # jUCMNav v5.4.0 (including v5.3.0)
 
-<img align="right" src="img/LogoFinal.gif>">
+<img align="right" src="img/LogoFinal.gif">
 
 
 -----
