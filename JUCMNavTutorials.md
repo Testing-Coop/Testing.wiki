@@ -20,22 +20,22 @@ Tremblay from [LavaBlast](http://www.lavablast.com/) introducing UCM
 modeling and analysis for beginners (2010)
 
   - [Software engineers as
-    salespeople](http://blog.lavablast.com/post/2010/02/15/Software-engineers-as-salespeople.aspx)
+    salespeople](https://www.youtube.com/watch?v=EtGf7khxSH8&list=PLd18Pr2-TgV_GYtQeKqvJ1tm4weFJHkYU&index=2)
     (introduction)
   - [jUCMNav
-    Tutorial 1](http://blog.lavablast.com/post/2010/02/16/jUCMNav-Tutorial-1-Creating-a-simple-path.aspx):
+    Tutorial 1](https://www.youtube.com/watch?v=kuXvxmcfzh8&list=PLd18Pr2-TgV_GYtQeKqvJ1tm4weFJHkYU&index=2):
     Creating a simple path, components, stubs and plug-in maps
   - [jUCMNav
-    Tutorial 2](http://blog.lavablast.com/post/2010/02/17/jUCMNav-Tutorial-2-Adding-forks-joins.aspx):
+    Tutorial 2](https://www.youtube.com/watch?v=LeDUx4TWyss&list=PLd18Pr2-TgV_GYtQeKqvJ1tm4weFJHkYU&index=3):
     Adding forks & joins
   - [jUCMNav
-    Tutorial 3](http://blog.lavablast.com/post/2010/02/18/jUCMNav-Tutorial-3-Loop-and-scenario-enhancements.aspx):
+    Tutorial 3](https://www.youtube.com/watch?v=hvNbLK_a7I4&list=PLd18Pr2-TgV_GYtQeKqvJ1tm4weFJHkYU&index=4):
     Loop and scenario enhancements
   - [jUCMNav
-    Tutorial 4](http://blog.lavablast.com/post/2010/02/19/jUCMNav-Tutorial-4-Waiting-places-and-timers.aspx):
+    Tutorial 4](https://www.youtube.com/watch?v=9sUiym0SMT0&list=PLd18Pr2-TgV_GYtQeKqvJ1tm4weFJHkYU&index=5):
     Waiting places and timers
   - [jUCMNav
-    Tutorial 5](http://blog.lavablast.com/post/2010/02/21/jUCMNav-Tutorial-5-Dynamic-Stubs.aspx):
+    Tutorial 5](https://www.youtube.com/watch?v=KA9eSqDj4Xc&list=PLd18Pr2-TgV_GYtQeKqvJ1tm4weFJHkYU&index=6):
     Dynamic Stubs
   - [Zip file](http://blog.lavablast.com/uploads/jUCMNav_tutorial.zip)
     containing the URN models used in these videos
