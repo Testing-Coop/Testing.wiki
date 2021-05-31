@@ -37,19 +37,23 @@ modeling and analysis for beginners (2010)
   - [jUCMNav
     Tutorial 5](https://www.youtube.com/watch?v=KA9eSqDj4Xc&list=PLd18Pr2-TgV_GYtQeKqvJ1tm4weFJHkYU&index=6):
     Dynamic Stubs
-  - [Zip file](http://blog.lavablast.com/uploads/jUCMNav_tutorial.zip)
+  - [Zip file](att/jUCMNav_tutorial.zip)
     containing the URN models used in these videos
 
-Older videos from Jean-Philippe Daigle (2005) 1 [Creating a simple
-UCM](MilestoneSixDemo1). 1 [Advanced UCM modelling](MilestoneSixDemo2).
-1 [UCM path operations](MilestoneSixDemo3).
+Older videos from Jean-Philippe Daigle (2005)
+ 1. [Creating a simple
+UCM](MilestoneSixDemo1).
+ 1. [Advanced UCM modelling](MilestoneSixDemo2).
+ 1. [UCM path operations](MilestoneSixDemo3).
 
 ### UCM Analysis with Scenarios
 
 This series of Flash videos created by Daniel Amyot focuses on the use
 of variables, UCM scenario analysis, and the generation of Message
-Sequence Charts (2007) 1 [Using UCM variables](UcmVariableDemo). 1
-[Using UCM scenarios](UcmScenarioDemo) 1 [Visualizing scenarios with
+Sequence Charts (2007) 
+1. [Using UCM variables](UcmVariableDemo). 
+1. [Using UCM scenarios](UcmScenarioDemo) 
+1. [Visualizing scenarios with
 jUCMNav's MSC Viewer](MscViewerDemo)
 
 ### GRL Modeling and Analysis
