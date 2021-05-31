@@ -3,3 +3,5 @@ This pattern is supported by allowing no conditions to be specified on all branc
 By supporting Deferred Choice, the pattern Milestone can also be supported.
 
 -- Gunter Mussbacher - 22 Mar 2007 
+
+[[img/SEMReqDeferredChoice.PNG]]
