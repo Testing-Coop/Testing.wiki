@@ -12,6 +12,6 @@ This video demonstrates how to export UCM scenarios to a format that can be visu
 
 **Difficulty:** easy
 
-** Software:** jUCMNav_2.3.0 / Windows XP / Eclipse 3.2
+**Software:** jUCMNav_2.3.0 / Windows XP / Eclipse 3.2
 
 -- DanielAmyot - 08 Feb 2007
