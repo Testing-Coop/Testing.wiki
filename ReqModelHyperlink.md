@@ -9,3 +9,5 @@ Don't see a problem with this. This is done with edit policies using the SELECTI
 "This role is a feedback only. The Selection Tool? will send two types of requests to parts as the mouse enters and pauses over objects. Edit Policies? implementing this role may alter the Edit Part?'s view in some way, or popup hints and labels and the like."
 
 -- Jordan Mc Manus? - 13 Feb 2005 
+
+[[img/ReqModelHyperlink.PNG]]
