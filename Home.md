@@ -93,7 +93,7 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
   - [jUCMNav statistics](http://www.eecs.uottawa.ca/~damyot/stats/) on
     [StatSVN](http://www.statsvn.org):
   - [jUCMNav statistics on
-    Ohloh](http://www.ohloh.net/projects/11712?p=jUCMNav)
+    OpenHub](http://www.ohloh.net/projects/11712?p=jUCMNav)
   - [User Requirements Notation](http://www.usecasemaps.org)
   - [URN Virtual Library](http://www.usecasemaps.org/pub)
   - Shameless plug: [JUCM Inc.: software development for
