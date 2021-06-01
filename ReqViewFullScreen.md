@@ -21,3 +21,5 @@ That's the right way to do it. True full-screen (by hiding common Eclipse Worksp
 Ok.
 
 -- Daniel Amyot - 15 Feb 2005 
+
+[[img/ReqViewFullScreen.PNG]]
