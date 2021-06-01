@@ -16,3 +16,6 @@ should not apply.
 
   - [AlignmentRules.xml](att/AlignmentRules.xml): Goal-process
     alignment/consistency rules, importable in jUCMNav.
+
+
+[[img/Capture.PNG]]
