@@ -5,3 +5,5 @@ Lengthy discussion on Prep Meeting Jan 31 and Meeting Jan 31. Breakthrough: Oliv
 We know it's feasible, but we may be unable to. I made this requirement Low priority (if there is time...) -- Daniel Amyot - 13 Feb 2005
 
 Implemented as a strategy of multi page editor and window, new window menu item. -- Jason Kealey - 19 May 2005 
+
+[[img/ReqMultiWindows.PNG]]
