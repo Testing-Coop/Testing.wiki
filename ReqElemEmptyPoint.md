@@ -13,3 +13,5 @@ For completion, no longer have to allow intended interactions. That is the respo
 Therefore is implemented.
 
 -- Main.JasonKealey - 19 May 2005
+
+[[img/ReqElemEmptyPoint.PNG]]
