@@ -19,3 +19,5 @@ This should be done for some elements of the metamodel only, not everything (som
 -- Daniel Amyot - 15 Feb 2005
 
 Type: Goals -- Jason Kealey - 17 Feb 2005 
+
+[[img/ReqModelCompare.PNG]]
