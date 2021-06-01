@@ -20,3 +20,6 @@ This requires stubs to be identified as synchronizing. Also for dynamic stubs, t
 Furthermore, the notation for a dynamic stub needs to at least indicate that the stub is synchronized (e.g. with the letter "S" inside the stub). Ideally, the number of plug-ins that must finish should also be shown inside the stub ("1/n" for Discriminator, "n/m" for N-out-of-M join, and nothing else for the default Synchronizing Merge). In terms of synchronizing static stubs, the same "S" inside a stub could be used with a number that indicates the number of parallel invocations (or "n" in case of variable invocations) followed by "x".
 
 -- Main.GunterMussbacher - 22 Mar 2007
+
+
+[[img/SEMReqSynchronizingStubs.PNG]]
