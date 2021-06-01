@@ -16,3 +16,5 @@ This might be problematic for partial maps. Could perhaps be extended to copy/pa
 This may need to be refined into separate requirements.
 
 -- Main.DanielAmyot - 20 May 2005
+
+[[img/ReqCutCopyPasteSupport.PNG]]
