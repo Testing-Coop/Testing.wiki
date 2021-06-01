@@ -12,3 +12,6 @@ Completion:
     - nice to have: edit in place policy. 
 
 Labels for the following should be automatically created. Component Ref? Resp Ref? Start End Stub Waiting Place? Timer 
+
+
+[[img/ReqLabels.PNG]]
