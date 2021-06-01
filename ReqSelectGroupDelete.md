@@ -9,3 +9,6 @@ I don't think it could really cause problems, but should be tested a lot since E
 -- Etienne Tremblay - 04 Feb 2005
 
 As discussed, our support of deletion will be fairly limited because the order of deletion has to be known and it is hard to do without proper graph navigation, attained when scenarios are implemented. 
+
+
+[[img/ReqSelectGroupDelete.PNG]]
