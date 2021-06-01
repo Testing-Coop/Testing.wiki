@@ -31,9 +31,9 @@
   - Help -\> Install New Software...
   - Add Remote Site
       - Name: subclipse
-      - URL: https://dl.bintray.com/subclipse/releases/subclipse/latest/
+      - URL: https://subclipse.github.io/updates/
   - Select all subclipse update site (others have been added) (Next)
-  - Select all features (Next)
+  - Select all features, or minimally Core SVNKit Library, Optional JNA library, and Subclipse (Next)
   - Accept the terms (Next)
   - Finish
 
@@ -49,7 +49,7 @@ machine.
     (right click) -\> Checkout as project
 
 Checking out the code does not require a username/password. However,
-commiting core requires it. If you need authentication user/password,
+committing code requires it. If you need authentication user/password,
 contact <damyot@uottawa.ca>
 
 **NOTE**: If you get an error about JavaHL, please see this [relevant
