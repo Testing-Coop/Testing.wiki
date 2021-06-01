@@ -12,3 +12,6 @@ I would just want to make sure that eventually it will be easy for other people 
 Let's make good use of reflection or EMF's built-in mechanism. -- Jason Kealey - 14 Feb 2005
 
 Automatique properties work for all basic types and enumerations. -- Jason Kealey - 10 Jun 2005 
+
+
+[[img/ReqGoalAttributes.PNG]]
