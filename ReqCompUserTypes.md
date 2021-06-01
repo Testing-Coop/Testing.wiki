@@ -11,3 +11,5 @@ Ick. This means the user has to design components along with how they connect to
 Actually, components react alike in terms of how they connect to each other (and to how path elements connect to them). I'm just thinking of a bitmap (in a rectangle) instead of just a plain rectangle. -- Daniel Amyot - 17 Feb 2005
 
 Reclassified as optional instead of future for uniformity. -- Jason Kealey - 17 Feb 2005 
+
+[[img/ReqCompUserTypes.PNG]]
