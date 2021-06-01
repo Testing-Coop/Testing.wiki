@@ -21,8 +21,7 @@ ordered in a step wise manner and should be followed sequentially.
 
 #### Step 1: Sign Up for Github
 
-That’s the easiest part, just go to \<a href='<https://github.com/>'
-target='\_blank'\><https://github.com/>\</a\> and register\!
+That’s the easiest part, just go to [https://github.com](https://github.com) and register!
 
 #### Step 2: Installing EGit
 
