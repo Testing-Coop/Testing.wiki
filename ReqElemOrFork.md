@@ -5,3 +5,6 @@ Completed when:
       * creates tiny path
    * contextual menu on empty node and start point: add or fork
    * or fork in palette
+
+
+[[img/ReqElemOrFork.PNG]]
