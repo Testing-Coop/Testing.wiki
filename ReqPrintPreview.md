@@ -11,3 +11,5 @@ We will have to implement our own print preview.
 -- Jordan Mc Manus? - 13 Feb 2005
 
 OK as optional (ie: not in this project) -- Jean Philippe Daigle? - 16 Feb 2005 
+
+[[img/ReqPrintPreview.PNG]]
