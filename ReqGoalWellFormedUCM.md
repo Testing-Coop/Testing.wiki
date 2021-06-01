@@ -5,3 +5,5 @@ Does "in the future" mean when we will be importing UCM from the old navigator? 
 We will always be dealing with valid UCMs, regardless if from old DTD or new one. -- Jason Kealey
 
 Moving to future for uniformity. -- Jason Kealey - 17 Feb 2005 
+
+[[img/ReqGoalWellFormedUCM.PNG]]
