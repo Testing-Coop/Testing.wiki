@@ -5,3 +5,5 @@ Would having a scripting language take care of this? -- Jordan Mc Manus?
 No. -- Jason Kealey
 
 Started as coop job. -- Jason Kealey - 19 May 2005 
+
+[[img/ReqGoalAutoLayout.PNG]]
