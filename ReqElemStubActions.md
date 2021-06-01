@@ -3,3 +3,6 @@
 Completion: see [UCMElements Behaviour](UCMElementsBehaviour)
 
 Some behaviour still remaining. 
+
+
+[[img/ReqElemStubActions.PNG]]
