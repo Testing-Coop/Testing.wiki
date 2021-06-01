@@ -51,6 +51,7 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
 
 ## Developer Information
 
+  - [jUCMNav Github Source Code Instructions](jUCMNavGithubSourceCodeInstructions)
   - [jUCMNav Developer Documentation](JUCMNavDevDoc)
   - [jUCMNav Metamodel](URNMetaModel)
   - [Key differences between the Z.151 (URN) standard and
