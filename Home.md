@@ -89,6 +89,7 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
   - Update Site:
     <http://jucmnav.softwareengineering.ca/jucmnav/updatesite/>
   - [jUCMNav BugZilla](http://jucmnav.softwareengineering.ca/bugzilla/)
+  - [jUCMNav GitHub](https://github.com/JUCMNAV)
   - [jUCMNav statistics](http://www.eecs.uottawa.ca/~damyot/stats/) on
     [StatSVN](http://www.statsvn.org):
   - [jUCMNav statistics on
