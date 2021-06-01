@@ -7,3 +7,6 @@ Required for completion of this requirement:
 
 should be able to connect multiple paths to a stub. 
 -- Main.JasonKealey - 19 May 2005
+
+
+[[img/ReqElemDynamicStub.PNG]]
