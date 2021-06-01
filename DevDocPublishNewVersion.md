@@ -30,22 +30,8 @@ in the file to find the lines that need to be changed.
     MANIFEST.FM file is not valid that causes the build to fail, simply
     replace this files with the same file from your current projet and
     commit again after.
-  - If cruise control does not update this folder:
-    <http://jucmnav.softwareengineering.ca/ccbuilds/public_html/artifacts/seg.jUCMNav/>
-    you can copy manually the lastest built folder (e.g. 20140501155157)
-    and the "latest" folder from
-    C:\\cruisecontrol-bin-2.8.4\\artifacts\\seg.jUCMNav to this
-    directory. Then copy the "latest" folder in the link above to a new
-    folder and name it after the new version. The format for the name of
-    the new folder is N.N.N (e.g. 3.1.0). The above link points to the
-    folder on cserg0 used by CruiseControl - connect to it by executing
-    CruiseControl's \_map*ccbuilds.vbs* (in directory
-    C:\\work\\cruisecontrol on the server running CruiseControl). If you
-    cannot execute the vbs file, then you may need to remote desktop to
-    rda03:3389 (IP address 137.122.88.32:3389 to be used if done through
-    the VPN) and then map the cruisecontrol folder. When providing the
-    username, you might need to prefix it with "SITE\\" (as in
-    SITEdamyot).
+  - Login to CruiseControl 137.122.88.32:3389. When providing the username, you might need to prefix it with "SITE\" (as in SITEdamyot). 
+  - If cruise control does not update this folder: http://jucmnav.softwareengineering.ca/ccbuilds/public_html/artifacts/seg.jUCMNav/ you can copy manually the lastest built folder (e.g. 20140501155157) and the "latest" folder from C:\cruisecontrol-bin-2.8.4\artifacts\seg.jUCMNav to this directory. Then copy the "latest" folder in the link above to a new folder and name it after the new version. The format for the name of the new folder is N.N.N (e.g. 3.1.0). The above link points to the folder on cserg0 used by CruiseControl - connect to it by executing CruiseControl's map_ccbuilds.vbs (in directory C:\work\cruisecontrol on the server running CruiseControl). If you cannot execute the vbs file, then you may need to remote desktop to rda01 (IP address to be used if done through the VPN) and then map the cruisecontrol folder.
   - ccbuild.xml
       - Add ${buildtime} back to the value of **condition
         property="jucmnav.version"**. Make sure the format of the
@@ -120,7 +106,7 @@ features folder of the *seg.jUCMNav.updatesite* project.
 > cd c:\\eclipse\\plugins\<br /\> jucmnavCreateRepo.bat\<br /\>\<br /\>
 > 
 > (this script contains: C:\\eclipse\\plugins\>java -jar
-> org.eclipse.equinox.launcher\_1.3.0.v20130327-1440.jar \<br /\>
+> org.eclipse.equinox.launcher_1.3.0.v20140415-2008.jar
 > -application org.eclipse.equinox.p2.publisher.UpdateSitePublisher \<br
 > /\> -metadataRepository <file:/R:/public_html/repository> \<br /\>
 > -artifactRepository <file:/R:/public_html/repository> \<br /\> -source
