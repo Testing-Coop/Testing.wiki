@@ -16,3 +16,5 @@
 low priority.
  
 -- Main.JasonKealey - 19 May 2005
+
+[[img/ReqElemEmptyResponsibility.PNG]]
