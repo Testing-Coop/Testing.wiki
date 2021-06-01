@@ -37,3 +37,5 @@ We might end up doing it anyways smile
 This file association seems to be from the Eclipse Workbench, not the OS... But i'll take whatever is offered smile
 
 -- Daniel Amyot - 12 Apr 2005 
+
+[[img/ReqFileAssociation.PNG]]
