@@ -9,3 +9,5 @@ I would like to put this requirement outside of the scope of our project.
 Ok.
 
 -- Daniel Amyot - 15 Feb 2005 
+
+[[img/ReqPrintDiagram.PNG]]
