@@ -23,3 +23,6 @@ Right now in UCMNav (not necessarily how we should do it for jUCMNav):
    * Responsibilities, goal tags, timestamps, waiting places (unconnected): can be removed anytime.
 
 -- Main.DanielAmyot - 17 Feb 2005
+
+
+[[img/ReqElemDelete.PNG]]
