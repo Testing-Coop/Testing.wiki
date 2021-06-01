@@ -5,3 +5,5 @@ Split from ReqConnections. Such interactions are called "in-passing" or "asynchr
 Completion:
    * Select blank point and start/wait/timer, right-click, connect
    * Drop a blank point on start/wait/timer
+
+[[img/ReqConnectionsAsync.PNG]]
