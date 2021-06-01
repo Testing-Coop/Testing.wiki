@@ -26,3 +26,5 @@ Option b)
 Note: a stub has to have at least one in, one out. Can't delete the last in/out branch without deleting the stub.
 
 -- Main.JasonKealey - 29 May 2005
+
+[[img/ReqElemStaticStub.PNG]]
