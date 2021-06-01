@@ -16,13 +16,13 @@ University.
 ### XML Schema
 
  - *Latest version:* 
-   - [csm-v103.xsd](%ATTACHURL%/csm-v103.xsd): CSM schema, version 1.0.3, April 2006 
-   - [Class diagram representation](%ATTACHURL%/csm-v103.png) (large bitmap) 
-   - [Class diagram representation with inheritance flattened](%ATTACHURL%/csm-v103-flat.png) 
+   - [csm-v103.xsd](att/csm-v103.xsd): CSM schema, version 1.0.3, April 2006 
+   - [Class diagram representation](att/csm-v103.png) (large bitmap) 
+   - [Class diagram representation with inheritance flattened](att/csm-v103-flat.png) 
  - *Older versions:* 
-   - [csm-v100.xsd](%ATTACHURL%/csm-v100.xsd): CSM schema, version 1.0.0 
-   - [csm-25.xsd](%ATTACHURL%/csm-25.xsd): CSM schema, version 0.25 
-   - [CsmSchemaV23.xsd](%ATTACHURL%/CsmSchemaV23.xsd): CSM schema, version 0.23
+   - [csm-v100.xsd](att/csm-v100.xsd): CSM schema, version 1.0.0 
+   - [csm-25.xsd](att/csm-25.xsd): CSM schema, version 0.25 
+   - [CsmSchemaV23.xsd](att/CsmSchemaV23.xsd): CSM schema, version 0.23
 
 ### CSM metamodel
 
@@ -30,3 +30,5 @@ University.
     CSM metamodel (Rational Rose)
 
 \-- Main.DanielAmyot - 12 Feb 2006
+
+[[img/
