@@ -7,3 +7,6 @@ Currently: properties of a blank point. Should probably be a property of a path 
 Completed when:
    * Can be inserted on a path
    * Direction is determined by the direction of the path.
+
+
+[[img/ReqElemDirectionArrow.PNG]]
