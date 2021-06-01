@@ -7,3 +7,5 @@ Jason is right.
 -- Jean Philippe Daigle? - 31 Jan 2005
 
 The autosave should target a different file name. Right now, UCMNav uses .uas (so a UCM document file.ucm is autosaved as file.uas). -- Daniel Amyot - 13 Feb 2005 
+
+[[img/ReqSaveAuto.PNG]]
