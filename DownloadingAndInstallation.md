@@ -11,7 +11,7 @@
             <http://jucmnav.softwareengineering.ca/jucmnav/updatesite/>
       - See this [installation
         video](https://www.youtube.com/watch?v=9gqzsVT5B4Q) (for Eclipse
-        Luna) the animated InstallationDemo (for Eclipse 3.5)
+        Luna and above) 
 
 <!-- end list -->
 
@@ -29,11 +29,11 @@
         Build](http://jucmnav.softwareengineering.ca/ccbuilds/artifacts/seg.jUCMNav/latest/),
         if you feel adventurous\!
           - Save the .jar file to replace your
-            eclipse/plugins/seg.jUCMNav\_6.0.0.jar plug-in (or whatever
+            eclipse/plugins/seg.jUCMNav_7.0.0.jar plug-in (or whatever
             last version you have installed)
       - Eclipse does not allow automatic upgrades between major
-        revisions. jUCMNav v5.\* will need to be uninstalled before
-        proceeding with the installation of jUCMNav v6.\*
+        revisions. jUCMNav v6.\* will need to be uninstalled before
+        proceeding with the installation of jUCMNav v7.\*
 
 -----
 
