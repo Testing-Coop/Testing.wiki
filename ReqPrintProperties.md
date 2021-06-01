@@ -6,4 +6,6 @@ Select the printer, pages/sheet, ... is what I have in mind. -- Daniel Amyot - 1
 
 Eclipse handles this for us. -- Jason Kealey - 14 Feb 2005
 
-Printing will require the graphics export functions, so of course this too is classified 'opt'. -- Jean Philippe Daigle? - 16 Feb 2005 
+Printing will require the graphics export functions, so of course this too is classified 'opt'. -- Jean Philippe Daigle? - 16 Feb 2005
+
+[[img/ ReqPrintProperties.PNG]]
