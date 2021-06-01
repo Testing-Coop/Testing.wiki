@@ -7,3 +7,5 @@ From what I understand, the printing mechanism provided in GEF only prints what 
 -- Jordan Mc Manus? - 13 Feb 2005
 
 Raw HTML or XML+XSLT could be used. -- Jason Kealey - 14 Feb 2005 
+
+[[img/ReqPrintReport.PNG]]
