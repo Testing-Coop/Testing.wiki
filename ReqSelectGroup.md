@@ -7,3 +7,5 @@ Just a little question... Right now when you select multiple object in network e
 -- Etienne Tremblay - 04 Feb 2005
 
 I like it this way. Daniel? -- Jason Kealey - 04 Feb 2005 
+
+[[img/ReqSelectGroup.PNG]]
