@@ -37,7 +37,7 @@ modeling and analysis for beginners (2010)
   - [jUCMNav
     Tutorial 5](https://www.youtube.com/watch?v=KA9eSqDj4Xc&list=PLd18Pr2-TgV_GYtQeKqvJ1tm4weFJHkYU&index=6):
     Dynamic Stubs
-  - [Zip file](att/jUCMNav_tutorial.zip)
+  - [jUCMNav_tutorial.zip file](att/jUCMNav_tutorial.zip)
     containing the URN models used in these videos
 
 Older videos from Jean-Philippe Daigle (2005)
