@@ -5,3 +5,5 @@ Since 1996, the core Use Case Map (UCM) notation has remained remarkably stable.
    * Paper [available online](http://www.inf.puc-rio.br/~wer/WERpapers/artigos/artigos_WER07/Hwer07-mussbacher.pdf) [WER publications](http://www.inf.puc-rio.br/~wer/WERpapers/index.php)
    * Please feel free to discuss this article directly on this page. Constructive comments are welcomed! Please sign your TWiki name.
 
+[[img/UCM.VirLibWer2007Semantics.PNG]]
+
