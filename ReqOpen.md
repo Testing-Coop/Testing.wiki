@@ -7,3 +7,5 @@ Renamed because using XMI. -- Jason Kealey - 16 Feb 2005
 Our command tests also test open/save. Therefore, completed.
 
 -- Jason Kealey - 19 May 2005 
+
+[[img/ReqOpen.PNG]]
