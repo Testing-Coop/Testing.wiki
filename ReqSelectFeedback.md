@@ -3,3 +3,5 @@ This could be done in several ways I guess. UCMNav shows 4 square handles for a 
 -- Daniel Amyot - 29 Jan 2005
 
 The network editor already does this. -- Jason Kealey - 03 Feb 2005 
+
+[[img/ReqSelectFeedback.PNG]]
