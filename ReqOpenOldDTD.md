@@ -3,3 +3,5 @@
 We discussed making this optional.
 
 -- Jason Kealey - 03 Feb 2005 
+
+[[img/ReqOpenOldDTD.PNG]]
