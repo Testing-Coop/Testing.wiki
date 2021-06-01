@@ -115,6 +115,4 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
     Guidelines](http://www.eclipse.org/articles/Article-UI-Guidelines/Contents.html)
 
 
-## Site Tools of the <span class="twiki-macro WEB"></span> Web
 
-<span class="twiki-macro INCLUDE">%TWIKIWEB%.WebSiteTools</span>
