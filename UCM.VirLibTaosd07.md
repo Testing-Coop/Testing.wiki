@@ -6,3 +6,5 @@ Once aspects have been identified during requirements engineering activities, th
 # Discussion
    * Please feel free to discuss this article directly on this page. Constructive comments are welcomed! Please sign your TWiki name.
 
+[[img/UCM.VirLibTaosd07.PNG]]
+
