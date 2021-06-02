@@ -2,6 +2,8 @@
 
 -----
 
+<img alighn-"right" src="img/LogoFinal.gif">
+
 ## Important Note
 
 This version requires Eclipse 4.x. For a version of jUCMNav that
