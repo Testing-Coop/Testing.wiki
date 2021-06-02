@@ -443,7 +443,7 @@ the whole meta-model himself, based on previous drafts). In the mean
 time, we have drafted a class diagram describing a simplified
 meta-model:
 
-[[img/model.png"]]
+[[img/model.png]]
 Figure 2: Model Diagram
 
 ### Discussion on the meta-model
