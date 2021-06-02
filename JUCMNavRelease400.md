@@ -2,7 +2,6 @@
 
 <img align = "right" src="att/LogoFinal.gif">
 
-<span class="twiki-macro TOC"></span>
 
 ## Enhancements\!
 
