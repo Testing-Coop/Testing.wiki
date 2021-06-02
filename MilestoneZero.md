@@ -300,14 +300,14 @@ notre livrable, le 15 juillet 2005.
 Nous voulons ajouter une responsabilité au diagramme, à l’endroit où se
 situe le point vide.
 
-[[img/image005.gif]
+[[img/image005.gif]]
 
 Nous ouvrons le menu contextuel sur le point vide de la courbe où nous
 voulons insérer la responsabilité.
-[[img/image007.gif]
+[[img/image007.gif]]
 
 Nous avons sélectionné l'option responsabilité dans le menu contextuel.
 Celle-ci apparaît et deux nouveaux points vides sont insérés sur la
 courbe.
 
-[[img/image009.gif]
+[[img/image009.gif]]
