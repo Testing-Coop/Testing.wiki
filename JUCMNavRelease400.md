@@ -1,6 +1,6 @@
 # jUCMNav v4.0.0
 
-<img align = "right" src="att/LogoFinal.gif">
+<img align = "right" src="img/LogoFinal.gif">
 
 
 ## Enhancements\!
