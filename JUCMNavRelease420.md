@@ -141,7 +141,7 @@ symbol used on elements and links to indicate the presence of metadata.
     UCM constructs, UCM failures, responsibility bindings, Z.151
     concerns, and UCM time units
 
-\----
+----
 
 ## Thanks\!
 
@@ -154,7 +154,7 @@ part of this new release. Additional funding was provided by NSERC
 (Discovery and Postgraduate Scholarship grants) and by NSERC/CIHR
 (Collaborative Health Research Project).
 
-\----
+----
 
 ## Requirements and Installation
 
@@ -162,7 +162,7 @@ Please visit DownloadingAndInstallation and the animated
 InstallationDemo. Note that this version now requires Eclipse 3.5 and
 above.
 
-\----
+----
 
 ## Release Notes
 
