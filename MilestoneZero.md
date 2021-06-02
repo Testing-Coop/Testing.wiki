@@ -9,19 +9,21 @@
 
 ## UCMNav – Plug-in pour Eclipse
 
-par\<BR\>\<BR\> [Olivier Clift-Noël](Main.OlivierCliftNoel)\<BR\>
-[Jean-Philippe Daigle](Main.JeanPhilippeDaigle)\<BR\> [Jason
-Kealey](Main.JasonKealey)\<BR\> [Jordan
-McManus](Main.JordanMcManus)\<BR\> [Etienne
-Tremblay](Main.EtienneTremblay)\<BR\> --\<BR\> L’équipe
-SoftwareEngineering.Ca \<BR\>\<BR\>\<BR\>
+par [Olivier Clift-Noël](Main.OlivierCliftNoel)
+[Jean-Philippe Daigle](Main.JeanPhilippeDaigle)
+[Jason Kealey](Main.JasonKealey)[Jordan
+McManus](Main.JordanMcManus)
+[Etienne Tremblay](Main.EtienneTremblay)
 
-Travail présenté à\<BR\> Dr. Liam Peyton\<BR\> dans le cadre du \<BR\>
-Projet final du baccalauréat en génie logiciel\<BR\>
+L’équipe SoftwareEngineering.Ca
 
-\<BR\>\<BR\>\<BR\>
+Travail présenté à Dr. Liam Peyton dans le cadre du 
+Projet final du baccalauréat en génie logiciel
 
-Université d’Ottawa 5 Janvier 2005 \</div\> \<BR\>\<BR\>\<BR\>
+
+Université d’Ottawa 5 Janvier 2005 
+
+
 
 ## L’équipe de développement
 
@@ -74,7 +76,7 @@ Université d’Ottawa 5 Janvier 2005 \</div\> \<BR\>\<BR\>\<BR\>
 </tbody>
 </table>
 
-## Présentation du client\<BR\>
+## Présentation du client
 
 Dr Daniel Amyot\<BR\> Université d'Ottawa – ÉITI\<BR\> 800 rue King
 Edward, Ottawa, Ontario, Canada, K1N 6N5\<BR\> Téléphone: +1 (613)
