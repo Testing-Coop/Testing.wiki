@@ -61,7 +61,9 @@ Subitems' context menu: Show, Delete
 #### 1.3 Responsibilities
 
 [[img/view__responsibilites_mockup1.png ]] 
+
 [[img/view_responsibilities\_demo.png ]] 
+
 Concept (**left**) and *Hello World* implementation (**right**).
 
 **Description**  
