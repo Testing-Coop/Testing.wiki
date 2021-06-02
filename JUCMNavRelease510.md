@@ -64,16 +64,6 @@ remains \[-100..100\]). Note that this should be done before creating
 strategies (as initial values in strategies remain unaffected by this
 change, i.e., one could have -100 on a \[0..100\] scale).
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="1173" HEIGHT="872"
-CODEBASE=<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/range0to100.swf"\> \<PARAM
-NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/range0to100.swf" WIDTH=1173 HEIGHT=872 quality=high
-loop=true wmode=transparent TYPE="application/x-shockwave-flash"
-PLUGINSPAGE=<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>\>
-\</EMBED\> \</OBJECT\>
 
 #### Strategy Inclusion
 
@@ -91,17 +81,7 @@ indicators are being used (as their target/threshold/worst values can be
 set once and then inherited by other strategies, whose current indicator
 values are different).
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="1173" HEIGHT="872"
-CODEBASE=<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/strategyInclusion.swf"\> \<PARAM
-NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/strategyInclusion.swf" WIDTH=1173 HEIGHT=872
-quality=high loop=true wmode=transparent
-TYPE="application/x-shockwave-flash"
-PLUGINSPAGE=<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>\>
-\</EMBED\> \</OBJECT\>
+
 
 #### Contribution Overrides
 
@@ -113,17 +93,6 @@ of variations of contribution weights for different evaluation
 strategies. A contribution context is hence akin to a mini-aspect
 modifying the links in a GRL model.
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="1173" HEIGHT="872"
-CODEBASE=<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/contributionOverrides.swf"\>
-\<PARAM NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM
-NAME=wmode VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/contributionOverrides.swf" WIDTH=1173 HEIGHT=872
-quality=high loop=true wmode=transparent
-TYPE="application/x-shockwave-flash"
-PLUGINSPAGE=<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>\>
-\</EMBED\> \</OBJECT\>
 
 #### Strategy Difference
 
@@ -143,16 +112,6 @@ highlight differences within the graphical model itself in order to
 provide more immediate feedback and support discussions between
 stakeholders around the model, its strategies, and the supporting tool.
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="1173" HEIGHT="872"
-CODEBASE=<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/strategyDiff.swf"\> \<PARAM
-NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/strategyDiff.swf" WIDTH=1173 HEIGHT=872 quality=high
-loop=true wmode=transparent TYPE="application/x-shockwave-flash"
-PLUGINSPAGE=<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>\>
-\</EMBED\> \</OBJECT\>
 
 #### Model Difference
 
@@ -161,16 +120,6 @@ comparing two versions of a URN model (or two URN models). This feature
 also allows one to copy changes (or merge) from one version to the
 other.
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="1173" HEIGHT="872"
-CODEBASE=<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/modelDiff.swf"\> \<PARAM NAME=play
-VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/modelDiff.swf" WIDTH=1173 HEIGHT=872 quality=high
-loop=true wmode=transparent TYPE="application/x-shockwave-flash"
-PLUGINSPAGE=<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>\>
-\</EMBED\> \</OBJECT\>
 
 #### Sensitivity Analysis
 
@@ -189,17 +138,6 @@ satisfaction value really matters or not. Sensitivity analysis in
 jUCMNav is currently limited to one dimension only, i.e., to a range for
 one evaluation or for one contribution.
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="1173" HEIGHT="872"
-CODEBASE=<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/sensitivityAnalysis.swf"\> \<PARAM
-NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/sensitivityAnalysis.swf" WIDTH=1173 HEIGHT=872
-quality=high loop=true wmode=transparent
-TYPE="application/x-shockwave-flash"
-PLUGINSPAGE=<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>\>
-\</EMBED\> \</OBJECT\>
 
 #### Bilingual Models
 
@@ -212,17 +150,6 @@ switching languages, the name and description of each element are
 swapped with alternative values attached to the element as metadata.
 This feature is limited to two languages for the moment.
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="1173" HEIGHT="872"
-CODEBASE=<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/bilingual.swf"\> \<PARAM NAME=play
-VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/bilingual.swf" WIDTH=1173 HEIGHT=872 quality=high
-loop=true wmode=transparent TYPE="application/x-shockwave-flash"
-PLUGINSPAGE=<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>\>
-\</EMBED\> \</OBJECT\>
-
 #### Link Management
 
 URN links can now much more easily be created, deleted, and traversed
@@ -231,16 +158,6 @@ started/ended from/to element definitions and references (e.g., for UCM
 components, UCM responsibilities, GRL actors, GRL intentional elements,
 GRL links, and GRL indicators).
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="1173" HEIGHT="872"
-CODEBASE=<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/links.swf"\> \<PARAM NAME=play
-VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/links.swf" WIDTH=1173 HEIGHT=872 quality=high loop=true
-wmode=transparent TYPE="application/x-shockwave-flash"
-PLUGINSPAGE=<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>\>
-\</EMBED\> \</OBJECT\>
 
 ## Requirements and Installation
 
