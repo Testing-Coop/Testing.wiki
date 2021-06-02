@@ -131,7 +131,7 @@ Amyot.
 
 ### Reporting Bugs / Usability Requests
 
-  - Send your bug reports to jucmnav-dev@softwareengineering.ca>.
+  - Send your bug reports to jucmnav-dev@softwareengineering.ca.
   - Include reproduction steps, sample .jucm files and, if applicable,
     copy-paste the error log messages.
   - If you're zealous enough, we'll create a
