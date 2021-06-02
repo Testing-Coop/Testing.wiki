@@ -2,7 +2,7 @@
 
 -----
 
-<img alighn-"right" src="img/LogoFinal.gif">
+<img align="right" src="img/LogoFinal.gif">
 
 ## Important Note
 
