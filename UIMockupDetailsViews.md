@@ -34,7 +34,9 @@ extensions): Open, Delete, Import, Export
 #### 1.2 Outline
 
 [[img/view_outline_mockup.png]] 
+
 [[img/view_jucmnav_outlineview_demo.png ]]
+
 Above: Concept with example data (**Left**) and *Hello World*
 implementation (**Right**).
 
@@ -87,7 +89,9 @@ Subitems' context menu: None targeted for this release.
 #### 1.4 Properties
 
 [[img/view_properties_mockup.png]]  
+
 [[img/view_properties_demo.png ]] 
+
 Concept (**left**) and *Hello World* implementation (**right**).
 
 **Description**  
@@ -117,6 +121,7 @@ Subitems' context menu: None targeted for this release.
 
 [[img/view_description_mockup.png]] 
 [[img/view_description\_demo.png ]] 
+
 Concept (**left**) and *Hello World* implementation (**right**).
 
 **Description**  
@@ -141,6 +146,7 @@ Paste, Delete, Select All).
 
 [[img/view_palette_mockup.png]] 
 [[img/view_palette_demo.png]]  
+
 Concept (**left**) and *Hello World* implementation (**right**).
 
 **Description**  
