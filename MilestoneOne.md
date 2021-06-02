@@ -410,7 +410,7 @@ se situe le point vide sous NoteRej.
 2. Nous ouvrons le menu contextuel sur le point vide de la courbe où
 nous voulons insérer la responsabilité.
 
-[[img//mockupUI2v2.png]]
+[[img/mockupUI2v2.png]]
 
 3. Nous avons sélectionné l'option responsabilité dans le menu
 contextuel. Celle-ci apparaît et un nouveau point vide est inséré sur la
@@ -420,4 +420,4 @@ courbe.
 
 ### Fichier exemple .UCM (XML)
 
-[Voir](att/pizza-seg3700-sol.ucm)en attachement
+[Voir ](att/pizza-seg3700-sol.ucm)en attachement
