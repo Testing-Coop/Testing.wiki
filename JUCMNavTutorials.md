@@ -93,15 +93,15 @@ HTML reports (2012).
 
   - Architectural alternatives for the location of service logic and
     data in a simple wireless system:
-      - [PDF report](%ATTACHURL%/WirelessIN-Integrated.pdf).
-      - [RTF report](%ATTACHURL%/WirelessIN-Integrated.rtf).
-      - [HTML report](%ATTACHURL%/WirelessIN.zip).
-      - [URN model](%ATTACHURL%/WirelessIN-Integrated.jucm).
+      - [PDF report](att/WirelessIN-Integrated.pdf).
+      - [RTF report](att/WirelessIN-Integrated.rtf).
+      - [HTML report](att/WirelessIN.zip).
+      - [URN model](att/WirelessIN-Integrated.jucm).
   - A simple phone system:
-      - [PDF report](%ATTACHURL%/SimplePhoneSystem-WithFI.pdf).
-      - [RTF report](%ATTACHURL%/SimplePhoneSystem-WithFI.rtf).
-      - [HTML report](%ATTACHURL%/SimplePhoneSystem-WithFI.zip).
-      - [URN model](%ATTACHURL%/SimplePhoneSystem-WithFI.jucm).
+      - [PDF report](att/SimplePhoneSystem-WithFI.pdf).
+      - [RTF report](att/SimplePhoneSystem-WithFI.rtf).
+      - [HTML report](att/SimplePhoneSystem-WithFI.zip).
+      - [URN model](att/SimplePhoneSystem-WithFI.jucm).
 
 ### OCL-based Rule verification and Metrics Computation
 
@@ -124,7 +124,7 @@ traceability links as models and requirements evolve (2007)
 
 ## jUCMNav PowerPoint Tutorials
 
-  - [jUCMNavDemo.zip](%ATTACHURL%/jUCMNavDemo.zip) (Updated Oct. 2013)
+  - [jUCMNavDemo.zip](att/jUCMNavDemo.zip) (Updated Oct. 2013)
     <span class="twiki-macro N"></span>
       - This zip file contains a PowerPoint presentation as well as 5
         versions of a business process example (GRL and UCM views ) used
@@ -139,11 +139,11 @@ traceability links as models and requirements evolve (2007)
 
 ## Exercises
 
-  - UCM: Pizzeria system ([Handout](%ATTACHURL%/ExerciseUCM-Pizza.pdf),
-    [UCM model](%ATTACHURL%/Pizza.jucm),
-    [solution](%ATTACHURL%/PizzaSolution.jucm))
+  - UCM: Pizzeria system ([Handout](att/ExerciseUCM-Pizza.pdf),
+    [UCM model](att/Pizza.jucm),
+    [solution](att/PizzaSolution.jucm))
   - UCM: Undesirable interactions in telephony features ([Handouts with
-    models and solutions](%ATTACHURL%/FI-UCM.zip))
+    models and solutions](att/FI-UCM.zip))
     <span class="twiki-macro N"></span>
 
 -----
