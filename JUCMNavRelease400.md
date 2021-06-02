@@ -1,8 +1,6 @@
 # jUCMNav v4.0.0
 
-\<img
-src="<http://jucmnav.softwareengineering.ca/twiki/pub/ProjetSEG/WebHome/LogoFinal.gif>"
-style="float:right"\>
+<img align = "right" src="att/LogoFinal.gif">
 
 <span class="twiki-macro TOC"></span>
 
@@ -27,67 +25,26 @@ style="float:right"\>
 
 #### Copy Paste
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="656" HEIGHT="496"
-CODEBASE="<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>"\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/copy\_paste.swf"\> \<PARAM
-NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/copy\_paste.swf" WIDTH=656 HEIGHT=496 quality=high
-loop=true wmode=transparent TYPE="application/x-shockwave-flash"
-PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>"\>
-\</EMBED\> \</OBJECT\>
+
 
 #### Comment Boxes
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="412" HEIGHT="264"
-CODEBASE="<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>"\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/commentBox.swf"\> \<PARAM
-NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/commentBox.swf" WIDTH=412 HEIGHT=264 quality=high
-loop=true wmode=transparent TYPE="application/x-shockwave-flash"
-PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>"\>
-\</EMBED\> \</OBJECT\>
 
 #### Tabbed Properties
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="664" HEIGHT="300"
-CODEBASE="<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>"\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/tabbedProperties.swf"\> \<PARAM
-NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/tabbedProperties.swf" WIDTH=664 HEIGHT=300 quality=high
-loop=true wmode=transparent TYPE="application/x-shockwave-flash"
-PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>"\>
-\</EMBED\> \</OBJECT\>
 
 #### Model Search
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="640" HEIGHT="480"
-CODEBASE="<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>"\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/search.swf"\> \<PARAM NAME=play
-VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/search.swf" WIDTH=640 HEIGHT=480 quality=high loop=true
-wmode=transparent TYPE="application/x-shockwave-flash"
-PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>"\>
-\</EMBED\> \</OBJECT\>
-
 #### New Outline View for Definitions (D)
 
-\<img src="%ATTACHURLPATH%/OutlineNew.jpg" alt="OutlineNew.jpg"
-width='539' height='384' /\>
+[[img/OutlineNew.jpg]]
+
 
 #### Outline Filtering/Sorting Peferences
 
-\<img src="%ATTACHURLPATH%/Outline-Prefs.jpg" alt="Outline-Prefs.jpg"
-width='626' height='414' /\>
+[[img/Outline-Prefs.jpg]]
 
-## Thanks\!
+## Thanks!
 
 [Contributors](http://www.ohloh.net/p/11712/contributors) to this
 release included Jason Kealey, Jean-François Roy, Etienne Tremblay,
