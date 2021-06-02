@@ -1,7 +1,3 @@
-\<style\> div.modification { background:\#F3F3F3; border-style:solid;
-border-width:2px; display:block; padding:2px 2px 2px 2px;
-font-size:9.0pt; font-family:"Courier New"; } \</style\>
-
 # Deliverable 2 - Analysis report
 
 ## jUCMNav – Eclipse Plugin
