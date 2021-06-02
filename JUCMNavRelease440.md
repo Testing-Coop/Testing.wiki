@@ -1,8 +1,6 @@
 # jUCMNav v4.4.0
 
-\<img alt=""
-src="<http://jucmnav.softwareengineering.ca/twiki/pub/ProjetSEG/WebHome/LogoFinal.gif>"
-style="float: right" /\>
+<img align="" src="img/LogoFinal.gif">
 
 <span class="twiki-macro TOC"></span>
 
@@ -35,16 +33,6 @@ previous versions 4..x, please visit these video overviews of [version
 
 ### URN Link Management
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="836" HEIGHT="834"
-CODEBASE="<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>"\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/NewUrnLinks.swf"\> \<PARAM
-NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=false\> \<PARAM
-NAME=quality VALUE=low\> \<EMBED SRC="%ATTACHURL%/NewUrnLinks.swf"
-WIDTH=836 HEIGHT=834 quality=low loop=false
-TYPE="application/x-shockwave-flash"
-PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>"\>
-\</EMBED\> \</OBJECT\>
 
 ## Requirements and Installation
 
@@ -52,7 +40,7 @@ Please visit DownloadingAndInstallation and the animated
 InstallationDemo. Note that this version requires Eclipse 3.5 and above
 (and preferably Eclipse Modeling Tools 3.7.x)
 
-## Thanks\!
+## Thanks!
 
 [Contributors](http://www.ohloh.net/p/11712/contributors) to this
 release included Andrew Miga, Gunter Mussbacher, Daniel Amyot, Hao Luo,
@@ -65,12 +53,11 @@ Azalia Shamsaei, Dominique Blouin, Etienne Tremblay and Jason Kealey.
   - End-user documentation is integrated with the Eclipse help system.
     `Access Help > Help Contents` from the Eclipse workbench, then
     select topic `jUCMNav Online Help`.
-  - The latest user documentation can also be accessed via HelpOnLine
+  - The latest user documentation can also be accessed via [Help On Line](HelpOnLine)
 
 ### Reporting Bugs / Usability Requests
 
-  - Send your bug reports to \<a
-    href="[mailto:jucmnav-dev@softwareengineering.ca](mailto:jucmnav-dev@softwareengineering.ca)"\><jucmnav-dev@softwareengineering.ca>\</a\>.
+  - Send your bug reports to jucmnav-dev@softwareengineering.ca.
   - Include reproduction steps, sample .jucm files and, if applicable,
     copy-paste the error log messages.
   - If you're zealous enough, we'll create a
@@ -231,7 +218,7 @@ Azalia Shamsaei, Dominique Blouin, Etienne Tremblay and Jason Kealey.
 </table>
 
 For enhancements and fixes since previous releases, please refer to the
-release notes of the PreviousReleases.
+release notes of the [Previous Releases](PreviousReleases).
 
 ### Known Issues in 4.4.0
 
