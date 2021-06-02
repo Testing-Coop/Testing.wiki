@@ -42,17 +42,6 @@ bad, bad, good, very good) to GRL satisfaction values (on \[0..100\] or
 \[-100..100\] scales). A model can include many such mapping tables, and
 each qualitative indicator can be associated to one table.
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="1173" HEIGHT="872"
-CODEBASE="<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>"\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/qualitativeKPI.swf"\> \<PARAM
-NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/qualitativeKPI.swf" WIDTH=1173 HEIGHT=872 quality=high
-loop=true wmode=transparent TYPE="application/x-shockwave-flash"
-PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>"\>
-\</EMBED\> \</OBJECT\>
-
 #### Dynamic Exploration of GRL Models
 
 jUCMNav now allows users of GRL models to expand (i.e., visualize
@@ -63,36 +52,12 @@ its included intentional elements, and the containing actor of an
 intentional element can also be added to the diagram. This is very
 useful for creating new GRL diagrams/views of a model dynamically.
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="1173" HEIGHT="872"
-CODEBASE="<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>"\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/dynamicGRLexploration.swf"\>
-\<PARAM NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM
-NAME=wmode VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/dynamicGRLexploration.swf" WIDTH=1173 HEIGHT=872
-quality=high loop=true wmode=transparent
-TYPE="application/x-shockwave-flash"
-PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>"\>
-\</EMBED\> \</OBJECT\>
-
 #### Conditional Algorithm (Conditions)
 
 In this GRL evaluation algorithm, conditions (tagged resources) can be
 added as a means to filter out elements of a goal model not applicable
 if some condition is not satisfied.
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="1173" HEIGHT="872"
-CODEBASE="<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>"\>
-\<PARAM NAME=movie
-VALUE="%ATTACHURL%/conditionalAlgorithmConditions.swf"\> \<PARAM
-NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/conditionalAlgorithmConditions.swf" WIDTH=1173
-HEIGHT=872 quality=high loop=true wmode=transparent
-TYPE="application/x-shockwave-flash"
-PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>"\>
-\</EMBED\> \</OBJECT\>
 
 #### Conditional Algorithm (Types)
 
@@ -102,17 +67,6 @@ categories of target types). During the evaluation, a strategy can
 target one or many types specifically (and the others will be ignired
 from the model).
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="1173" HEIGHT="872"
-CODEBASE="<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>"\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/conditionalAlgorithmTypes.swf"\>
-\<PARAM NAME=play VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM
-NAME=wmode VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/conditionalAlgorithmTypes.swf" WIDTH=1173 HEIGHT=872
-quality=high loop=true wmode=transparent
-TYPE="application/x-shockwave-flash"
-PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>"\>
-\</EMBED\> \</OBJECT\>
 
 #### Trend
 
@@ -122,16 +76,6 @@ improving or deteriorating from one strategy to the next. Trends by
 default look at the last 3 strategies, but this can be changed through
 preferences.
 
-\<OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
-WIDTH="1173" HEIGHT="872"
-CODEBASE="<http://active.macromedia.com/flash5/cabs/swflash.cab#version=7,0,0,0>"\>
-\<PARAM NAME=movie VALUE="%ATTACHURL%/trend.swf"\> \<PARAM NAME=play
-VALUE=true\> \<PARAM NAME=loop VALUE=true\> \<PARAM NAME=wmode
-VALUE=transparent\> \<PARAM NAME=quality VALUE=high\> \<EMBED
-src="%ATTACHURL%/trend.swf" WIDTH=1173 HEIGHT=872 quality=high loop=true
-wmode=transparent TYPE="application/x-shockwave-flash"
-PLUGINSPAGE="<http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash>"\>
-\</EMBED\> \</OBJECT\>
 
 ## Thanks\!
 
@@ -196,7 +140,7 @@ Tremblay.
 | [905](http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=905) | bug with problems view clicking (v5.4)                                                    |
 
 For enhancements and fixes since previous releases, please refer to the
-release notes of the PreviousReleases.
+release notes of the [Previous Releases](PreviousReleases).
 
 ### Known Issues in 5.4.0
 
