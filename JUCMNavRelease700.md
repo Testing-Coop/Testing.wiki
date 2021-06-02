@@ -131,8 +131,7 @@ Amyot.
 
 ### Reporting Bugs / Usability Requests
 
-  - Send your bug reports to \<a
-    href="[mailto:jucmnav-dev@softwareengineering.ca](mailto:jucmnav-dev@softwareengineering.ca)"\><jucmnav-dev@softwareengineering.ca>\</a\>.
+  - Send your bug reports to jucmnav-dev@softwareengineering.ca>.
   - Include reproduction steps, sample .jucm files and, if applicable,
     copy-paste the error log messages.
   - If you're zealous enough, we'll create a
@@ -177,7 +176,7 @@ Amyot.
 </table>
 
 For enhancements and fixes since previous releases, please refer to the
-release notes of the PreviousReleases.
+release notes of the [Previous Releases](PreviousReleases).
 
 ### Known Issues in 7.0.0
 
