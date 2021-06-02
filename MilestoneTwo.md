@@ -83,9 +83,8 @@ Specifically, the contents of the pizza UCM will be used to explain the
 different views offered by our application, illustrate the use of an
 editor window, and explain file formats.
 
-The Pizza UCM:\<br/\> \<img
-src="/twiki/pub/ProjetSEG/MilestoneOne/pizza-seg3700-sol.jpg" alt="The
-Pizza UCM" /\>
+The Pizza UCM:
+<img src="img/pizza-seg3700-sol.jpg">
 
 ## Use Case Model or Functional Features of System
 
@@ -148,7 +147,6 @@ Notes:
 
   - Keyboard accelerators for this action are provided. (CTRL+S)
 
-\<hr width="100%"/\>
 
 ### Export as graphics
 
@@ -176,7 +174,6 @@ Notes:
   - **Export** action also available from the Workbench's **File** menu,
     and then applies to currently active UCM.
 
-\<hr width="100%"/\>
 
 ### Create UCM File
 
@@ -201,7 +198,6 @@ Notes:
 
   - Action also available from the Workbench's **File** menu.
 
-\<hr width="100%"/\>
 
 ### Modify UCM File
 
@@ -217,9 +213,9 @@ Common preconditions:
 
 Applies to all UCM elements, defined here to prevent duplication.
 
-Addressing: ReqSelectAll, ReqSelectGroup, ReqSelectGroupDelete,
-ReqSelectGroupMove, ReqSelectSingle, ReqSelectUnselectAll,
-ReqSelectUnselectOne
+Addressing: [ReqSelectAll](ReqSelectAll), [ReqSelectGroup](ReqSelectGroup), [ReqSelectGroupDelete](ReqSelectGroupDelete),
+[ReqSelectGroupMove](ReqSelectGroupMove), [ReqSelectSingle](ReqSelectSingle), [ReqSelectUnselectAll](ReqSelectUnselectAll),
+[ReqSelectUnselectOne](ReqSelectUnselectOne)
 
 Selection steps:
 
@@ -281,7 +277,6 @@ Edition steps:
   - The user clicks on node, holds the mouse button down and moves it
     elsewhere on the map.
 
-\<hr width="50%"/\>
 
 ##### Create and Edit Path Elements
 
@@ -325,7 +320,7 @@ Editing Steps (moving an element):
   - jUCMNav updates the display to show the element at the drop
     position.
 
-\<hr width="50%"/\>
+
 
 ##### Create and Edit Components
 
@@ -353,11 +348,9 @@ Editing Steps (moving an element):
   - jUCMNav updates the display to show the element at the drop
     position.
 
-\<hr width="50%"/\>
-
 #### Delete Element
 
-Addressing: ReqSelectGroupDelete, ReqElem(.\*)
+Addressing:[Req Select Group Delete](ReqSelectGroupDelete), [Req Elem](ReqElem)(.\*)
 
 Steps:
 
@@ -426,7 +419,7 @@ tasks such as adding new path elements.
 
 ## High Level Architecture The choice of Eclipse as our development platform will play a big role in laying out the architecture. The main architectural decision is to use the Graphical Editing Framework (GEF) and the Eclipse Modeling Framework (EMF). Here we can see a deployment diagram of all the components that will guide our architectural choices:
 
-%ATTACHURL%/modelDiagram.png  
+[[img/modelDiagram.png ]] 
 Figure 1: Deployment diagram
 
 This view of our application is a very high level one but it gives a
@@ -450,8 +443,8 @@ the whole meta-model himself, based on previous drafts). In the mean
 time, we have drafted a class diagram describing a simplified
 meta-model:
 
-\<img src="/twiki/pub/ProjetSEG/HelloWorld/model.png" /\> Figure 2:
-Model Diagram
+[[img/model.png"]]
+Figure 2: Model Diagram
 
 ### Discussion on the meta-model
 
@@ -521,10 +514,7 @@ interacts with the jUCMNav. For the purpose of an example, we will
 observe what is happening with GEF when the user wants to move a UCM
 responsibility element in the editor (the view).
 
-\<a
-href="http://jucmnav.softwareengineering.ca/twiki/pub/ProjetSEG/MilestoneTwo/interaction.jpeg"\>\<img
-src="http://jucmnav.softwareengineering.ca/twiki/pub/ProjetSEG/MilestoneTwo/interaction.jpeg"
-width="800"\>\</a\>
+[[img/interaction.jpeg]]
 
 This is a really high level description of what is really happening
 internally when the user drags a figure around in the editor.
@@ -652,7 +642,6 @@ This is what our pizza mockup current looks like in XMI: \<font size=1\>
       <Links source="//@Nodes.25" target="//@Nodes.7"/>
     </network:Network>
 
-\</font\>
 
 ## Algorithms
 
@@ -669,7 +658,7 @@ methods for each of these commands. These methods are essentially
 implementations of algorithms, but the descriptions of these algorithms
 follow naturally from the description of their requirements.
 
-ReqGoalWellFormedUCM : jUCMNav is INTENDED to ensure that only
+[Req Goal Well Formed UCM](ReqGoalWellFormedUCM) : jUCMNav is INTENDED to ensure that only
 well-formed UCMs will be constructed.
 
 This does not need an implementation of an algorithm because of the way
