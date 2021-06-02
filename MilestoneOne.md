@@ -2,21 +2,31 @@
 
 ## UCMNav – Plug-in pour Eclipse
 
-par\<BR\>\<BR\> [Olivier Clift-Noël](Main.OlivierCliftNoel)\<BR\>
-[Jean-Philippe Daigle](Main.JeanPhilippeDaigle)\<BR\> [Jason
-Kealey](Main.JasonKealey)\<BR\> [Jordan
-McManus](Main.JordanMcManus)\<BR\> [Etienne
-Tremblay](Main.EtienneTremblay)\<BR\> --\<BR\> L’équipe
-SoftwareEngineering.Ca \<BR\>\<BR\>\<BR\>
+par
 
-Travail présenté à\<BR\> Dr. Liam Peyton\<BR\> dans le cadre du \<BR\>
-projet final du baccalauréat en génie logiciel\<BR\>
+[Olivier Clift-Noël](Main.OlivierCliftNoel)
+[Jean-Philippe Daigle](Main.JeanPhilippeDaigle)
+[Jason Kealey](Main.JasonKealey)
+[Jordan McManus](Main.JordanMcManus)
+[Etienne Tremblay](Main.EtienneTremblay)
 
-\<BR\>\<BR\>\<BR\>
+ L’équipe SoftwareEngineering.Ca 
 
-Université d’Ottawa\<br\> 24 Janvier 2005
+Travail présenté à
 
-\<BR\>\<BR\>\<BR\>
+ Dr. Liam Peyton   dans le cadre du 
+
+projet final du baccalauréat en génie logiciel
+
+
+
+
+
+Université d’Ottawa
+ 24 Janvier 2005
+
+
+
 
 ## L’équipe de développement
 
@@ -69,13 +79,13 @@ Université d’Ottawa\<br\> 24 Janvier 2005
 </tbody>
 </table>
 
-## Présentation du client et de UCMNav\<BR\>
+## Présentation du client et de UCMNav  
 
-Dr Daniel Amyot\<BR\> Université d'Ottawa – ÉITI\<BR\> 800 rue King
-Edward, Ottawa, Ontario, Canada, K1N 6N5\<BR\> Téléphone: +1 (613)
-562-5800 poste 6947 \<BR\> Télécopieur: +1 (613) 562-5664 \<BR\> Bureau:
-Édifice ÉITI, salle 5-021 \<BR\> Courriel: <damyot@site.uottawa.ca>
-\<BR\> Web: <http://www.site.uottawa.ca/~damyot/> \<BR\>\<BR\>
+Dr Daniel Amyot   Université d'Ottawa – ÉITI   800 rue King
+Edward, Ottawa, Ontario, Canada, K1N 6N5   Téléphone: +1 (613)
+562-5800 poste 6947    Télécopieur: +1 (613) 562-5664    Bureau:
+Édifice ÉITI, salle 5-021    Courriel: <damyot@site.uottawa.ca>
+   Web: <http://www.site.uottawa.ca/~damyot/>     
 
 En février 2002, Daniel Amyot s’est joint à l'ÉITI à titre de Professeur
 adjoint, après un séjour en milieu industriel (Mitel Networks) et la fin
@@ -100,9 +110,9 @@ du système peut être comprise, autant au niveau structurel que
 comportemental. Par conséquent, il est logique d'utiliser les UCM
 pendant la phase d'élaboration d'un système, conjointement avec d'autres
 notations de design, dans un processus itératif de développement.
-\<br\>\<br\> Voici un exemple d'un UCM typique. La lecture débute avec
+ Voici un exemple d'un UCM typique. La lecture débute avec
 le point noir de début et se termine à une ou plusieurs barres de fin.
-\<br\>\<br\> %ATTACHURL%/pizza-seg3700-sol.jpg \<br\>\<br\> L'exemple
+     %ATTACHURL%/pizza-seg3700-sol.jpg      L'exemple
 intègre trois scénarios de commande de pizza, le tout débutant avec le
 cercle noir:
 
@@ -122,7 +132,7 @@ maintenir. De plus, l’interface n’est pas conviviale et puisque c’est le
 seul outil sur le marché pour naviguer à travers les Use Case Maps, cela
 ralentit l’adoption répandue de la notation.
 
-### Notre projet vise à atteindre les buts suivants :\<BR\>
+### Notre projet vise à atteindre les buts suivants :  
 
 1.  Se défaire des dépendances à l’environnement X Window et à la
     librairie XForms
@@ -268,7 +278,7 @@ nouvel outil devra pouvoir lire les fichiers produits par la version
 actuelle d’UCMNav (version 0.23 de la définition du type de document) en
 plus de lire et écrire la nouvelle version du DTD. Le DTD de la dernière
 version officielle (0.23) se retrouve actuellement sur le Web
-(<http://www.usecasemaps.org/xml/ucm23xml.dtd>) et la définition de la
+(http://www.usecasemaps.org/xml/ucm23xml.dtd) et la définition de la
 prochaine version nous sera fournie en début de projet. Celle-ci ne sera
 pas nommée 0.24 et le nom officiel n'est pas encore déterminé. Nous
 nommerons provisoirement cette version URN 1.0.
