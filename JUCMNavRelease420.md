@@ -1,6 +1,6 @@
 # jUCMNav v4.2.0
 
-<img align ="right" src="att/LogoFinal.gif">
+<img align ="right" src="img/LogoFinal.gif">
 
 <span class="twiki-macro TOC"></span>
 
