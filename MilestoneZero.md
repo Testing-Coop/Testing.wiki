@@ -3,7 +3,7 @@
   - Main.JeanPhilippeDaigle Submitted 2005-01-05
   - Main.EtienneTremblay Formatted 2005-01-13
 
-\<div align="center"\>
+
 
 # Livrable 0 - Proposition de projet
 
@@ -78,11 +78,11 @@ Université d’Ottawa 5 Janvier 2005
 
 ## Présentation du client
 
-Dr Daniel Amyot\<BR\> Université d'Ottawa – ÉITI\<BR\> 800 rue King
-Edward, Ottawa, Ontario, Canada, K1N 6N5\<BR\> Téléphone: +1 (613)
-562-5800 poste 6947 \<BR\> Télécopieur: +1 (613) 562-5664 \<BR\> Bureau:
-Édifice ÉITI, salle 5-021 \<BR\> Courriel: <damyot@site.uottawa.ca>
-\<BR\>\<BR\>
+Dr Daniel Amyot  Université d'Ottawa – ÉITI  800 rue King
+Edward, Ottawa, Ontario, Canada, K1N 6N5  Téléphone: +1 (613)
+562-5800 poste 6947   Télécopieur: +1 (613) 562-5664   Bureau:
+Édifice ÉITI, salle 5-021   Courriel: <damyot@site.uottawa.ca>
+  
 
 En février 2002, Daniel Amyot s’est joint à l'ÉITI à titre de Professeur
 adjoint, après un séjour en milieu industriel (Mitel Networks) et la fin
@@ -104,7 +104,7 @@ conviviale et puisque c’est le seul outil sur le marché pour naviguer à
 travers les Use Case Maps, cela ralentit l’adoption répandue de la
 notation.
 
-### Notre projet vise à remplir les buts suivants :\<BR\>
+### Notre projet vise à remplir les buts suivants : 
 
 1.  Se défaire des dépendances à l’environnement X Window et à la
     librairie XForms
