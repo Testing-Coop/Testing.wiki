@@ -89,3 +89,6 @@ Scope: On aimerait un UI, mais l'analyse et le parcours de scénarios ne
 se fera pas dans cette première étape.
 
 \-- Main.JeanPhilippeDaigle - 16 Jan 2005
+
+
+[SEG3700-URN.ppt](att/SEG3700-URN.ppt)
