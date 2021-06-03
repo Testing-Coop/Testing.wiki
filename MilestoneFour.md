@@ -153,7 +153,7 @@ is responsible for the deletion of path nodes.
     org.eclipse.gef.editpolicies.ComponentEditPolicy (Don't confuse the
     Component Role for edit policies and UCM/URN Components)
 
-\</td\> \</tr\> \</table\>
+</td\> </tr\> </table\>
 
 #### seg.jUCMNav.editpolicies.layout
 
@@ -346,8 +346,8 @@ for the editpart to change its behaviour at runtime. For example, if we
 have an editpolicy that manages the feedback produced to the user when
 he tries to do a given operation, the editpart could change this default
 behaviour at runtime to install a totally new editpolicy with new
-behaviour, etc. \</td\> \</tr\> \<tr\> \<td align="center"\>
-[[img/figurePackage.png]]     \</td\> \<td bgcolor="\#F9F9F9"\>
+behaviour, etc. </td\> </tr\> <tr\> <td align="center"\>
+[[img/figurePackage.png]]     </td\> <td bgcolor="\#F9F9F9"\>
 Here we have our figure package diagram. This package represents our
 view in the MVC pattern. The interesting fact here is that the figure
 package references the model package (the package "map") but in fact
@@ -357,10 +357,10 @@ of the figure package, but right now for semantic reasons the package
 will probably stay this way. Since the router routes figures, we thought
 it would be a good idea to put it in the same package as figures, but
 not including the router package, the figure package doesn't know about
-the model at all. Only editparts packages use this package. \</td\>
-\</tr\> \<tr\> \<td align="center"\> 
+the model at all. Only editparts packages use this package. </td\>
+</tr\> <tr\> <td align="center"\> 
 [[img/modelPackage2.png]]
-[[img/modelPackage.png]]      \</td\> \<td
+[[img/modelPackage.png]]      </td\> <td
 bgcolor="\#F9F9F9"\> Here we can see our model package. The model
 package doesn't really represent a model in an MVC pattern; rather it's
 the package containing our classes using most of the metamodel given by
@@ -385,8 +385,8 @@ Next, we can see that the entire commands package uses the model package
 since most of them create objects. The resourceManagement package uses
 it too because it's the class responsible for loading files. When you
 load a file, you have to create objects, which is why there's this
-dependency. \</td\> \</tr\> \<tr\> \<td align="center"\>
-[[img//jUCMNavPackage.png]]      \</td\> \<td bgcolor="\#F9F9F9"\>
+dependency. </td\> \</tr\> <tr\> <td align="center"\>
+[[img/jUCMNavPackage.png]]      </td\> <td bgcolor="\#F9F9F9"\>
 Here we have the main jUCMNav package. This package is the central point
 of our plugin. The only class in this package is JUCMNavPlugin, which
 represents our plugin in eclipse. This diagram only shows the
@@ -396,7 +396,7 @@ fact, those two packages use the JUCMNavPlugin class only to know the
 path of our plugin in eclipse. No function actually calls a function
 within JUCMNavPlugin. In fact, JUCMNavPlugin does no processing; it's
 just a class containing an id of our plugin. All the information about
-our plugin is contained in our plugin.xml. \</td\> \</tr\> \</table\>
+our plugin is contained in our plugin.xml. </td\> </tr\> </table\>
 
 ##### Summary of structural analysis
 
@@ -543,7 +543,7 @@ FAQ](http://www.alphaworks.ibm.com/tech/sa4j/faq).
 <td>7%</td>
 </tr>
 <tr class="odd">
-<td><strong>Global Breakable</strong> &lt;br&gt; [[img//globalbreakable.png]] &lt;br&gt; <em>Global breakables are the objects with large number of global dependencies. Global breakables often break when anything in the system is changed. Typically, these would be implementations of the highest-level concepts in your system. Having many global breakables in your system is rather undesirable, because it implies high instability.</em></td>
+<td><strong>Global Breakable</strong> &lt;br&gt; [[ img/globalbreakable.png]] &lt;br&gt; <em>Global breakables are the objects with large number of global dependencies. Global breakables often break when anything in the system is changed. Typically, these would be implementations of the highest-level concepts in your system. Having many global breakables in your system is rather undesirable, because it implies high instability.</em></td>
 <td>136</td>
 <td>47%</td>
 <td>17</td>
@@ -719,7 +719,7 @@ list here the elements that compose a UCM diagram.
   - Then the path can be extended with some empty points. EmptyPoints
     are there only to give shape to the path. They can be used to show a
     condition on a fork too.
-      - [[img//emptyPoint.png]]
+      - [[ img/emptyPoint.png]]
   - Extremely important are the responsibilities along the path. These
     represent things that a component is responsible for. These are
     either written by our development team or a framework
