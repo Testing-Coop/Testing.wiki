@@ -9,7 +9,7 @@
 Available under the heading: [Milestone Six Impact Assessment](MilestoneSixImpactAssessment).
 
 ## Quality Assurance Report
-Report available under the heading: [Milestone Six QAReport](MilestoneSixQAReport)
+Report available under the heading: [Milestone Six QAReport](MilestoneSixQAReport.pdf)
 
 ## Project Summary
 Available under the heading: [Milestone Six Project Summary](MilestoneSixProjectSummary)
