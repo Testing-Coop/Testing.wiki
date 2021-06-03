@@ -22,4 +22,4 @@ Demonstrations are available as annotated Flash videos. Requires the Macromedia 
   -  Demonstration 3: [Path Operations](PathOperations). 
 
 ## Member Contributions
-Available under the heading: [Milestone Six Member Contributions](att/MilestoneSixMemberContributions.pdf)
+Available under the heading: [Milestone Six Member Contributions](MilestoneSixMemberContributions)
