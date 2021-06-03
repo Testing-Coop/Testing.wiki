@@ -7,8 +7,8 @@
       - Main.EtienneTremblay: Architect
       - Main.JordanMcManus: Lead Developper
       - Main.OlivierCliftNoel: Quality Control
-  - MilestoneZero feedback, if any.
-  - MilestoneOne
+  - [Milestone Zero](MilestoneZero) feedback, if any.
+  - [Milestone One](MilestoneOne)
       - Jan28
       - Same document as MilestoneZero but revised for his changes.
       - Concurrently want us to define the driving requirements, setup
@@ -17,7 +17,7 @@
         examples if possible.
       - If familiar with UCMNav code, high level architecture
         explanations.
-  - MilestoneTwo
+  - [Milestone Two](MilestoneTwo)
       - Feb18
       - Requirements document
       - Static simplified version of system
