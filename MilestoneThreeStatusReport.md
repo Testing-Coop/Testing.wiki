@@ -18,7 +18,7 @@ appearance using what was available in the GEF framework. Furthermore,
 we migrated this prototype away from our prototype model to the model
 supplied by our customer.
 
-[[img/Prototype1.PNG]]
+[[img/prototype1.PNG]]
 
 **Screenshot**
 
