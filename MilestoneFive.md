@@ -26,4 +26,4 @@ Test Plan
 
 Highlight the parts of your project plann related to testing indicating who has responsibility for testing tasks and deliverables associated with milestones. 
 
-[[img/att1.PNG]](att/jUCMNav_Milestone_Five.ppt)
+[<img src="img/att1.PNG">](att/jUCMNav_Milestone_Five.ppt)
