@@ -25,8 +25,8 @@ University of Ottawa     May 13th, 2005
 ## Architecture
 
 ### Package description
+<img alighn = "left" src="img/packageHiearchy.png">
 
-[[img/packageHiearchy.png]]
 What follows is a description of the packages in our
 project, for future development reference. We will take care to explain
 the subset of most important packages with appropriate detail.
