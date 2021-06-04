@@ -17,10 +17,10 @@ In this project (part of the larger [PUMA](http://www.sce.carleton.ca/rads/puma/
 
 ## Resources
 
-    Specification of the [Core Scenario Model]
-    Performance from Unified Model Analysis (PUMA) project at Carleton University
-    Original transformation from UCM to CSM (v0.25) in UCMNav documented in Yong Xiang Zeng's thesis, 2005
-    General background on scenario-based performance engineering with UCMNav
-    Layered Queueing Networks Web site 
+ -   Specification of the [Core Scenario Model]
+ -   Performance from Unified Model Analysis (PUMA) project at Carleton University
+ -   Original transformation from UCM to CSM (v0.25) in UCMNav documented in Yong Xiang Zeng's thesis, 2005
+ -   General background on [scenario-based performance engineering with UCMNav](img/VirLibSDL03Lqn ( UCM ( Foswiki.html)
+ -   Layered Queueing Networks Web site 
 
 -- Daniel Amyot - 30 Mar 2007 
