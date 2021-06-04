@@ -1,72 +1,26 @@
-# Integrating jUCMNav with DOORS
+# Generation of CSM models from UCM models with jUCMNav
 
-Description: Telelogic DOORS is a requirements management system (RMS)
-which is used to collect, organize and link requirements in a database
-to improve collaboration and communication between various stakeholders.
-Telelogic DOORS uses links to represent relationships between
-requirements. These links help to analyze the impact of change and
-monitor the level of conformance to the stakeholders’ needs.
+## Overview
+In this project (part of the larger [PUMA](http://www.sce.carleton.ca/rads/puma/)) effort), we are adding a plug-in to jUCMNav that generates Core Scenario Model (CSM) specifications from URN/UCM models where the performance annotations are used. UCMs support performance annotations that enable the generation of performance models in early development phases. CSM is used as an intermediate representation for the generation of performance models in Queueing Networks, LQN, Stochastic Petri Nets, etc. CSM has a syntax defined as a XML schema.
 
-jUCMNav uses DXL (DOORS Extension Laguage) scripts and custom libraries
-to support exporting DOORS modules including UCM diagrams, GRL diagrams,
-requirements objects (e.g., actors, intentional elements,
-responsibilities, components, stubs) along with their attributes, and
-even the links describing internal or user-defined relationships between
-URN elements. Multiple views in DOORS are created to support the
-visualization of changes as linked URN models and external requirements
-evolve.
+## Download
 
-### User Documentation
+ -   The source code of the plug-in is now integrated with the main jUCMNav trunk and can be obtained from our SVN server: svn://cserg0.site.uottawa.ca/projetseg/trunk/seg.jUCMNav
+ -   In Eclipse, you will need the [Subclipse]() plug-in to access the code.
+ -   To obtain write access to the code, please contact damyot@site.uottawa.ca 
 
-  - [Installing the DXL Library](Installing%20the%20DXL%20Library)
-  - [Export URN diagrams to DOORS](Export%20URN%20diagrams%20to%20DOORS)
-    (for single models)
-  - [Compliance Links in DOORS](Compliance%20Links%20in%20DOORS)
-    (advanced topic for compliance verification)
+## Documentation
 
-### Developer Documentation
+  - [Csm User Guide](CsmUserGuide) (export plug-in) old, needs major update
+  - [Csm Developer Guide](CsmDeveloperGuide) (export plug-in) old, needs major update
+  - [Csm Rules For Lqn Generator](CsmRulesForLqnGenerator) (CSM rules for input to the CSM2 LQN? generator) NEW 
 
-*Note*: This info is quite old and will be updated soon.
+## Resources
 
-  - [Export URN diagrams to DOORS- For
-    Developers](Export%20URN%20diagrams%20to%20DOORS-%20For%20Developers)
-  - [Compliance Links in DOORS- For
-    Developers](Compliance%20Links%20in%20DOORS-%20For%20Developers)
+    Specification of the [Core Scenario Model]
+    Performance from Unified Model Analysis (PUMA) project at Carleton University
+    Original transformation from UCM to CSM (v0.25) in UCMNav documented in Yong Xiang Zeng's thesis, 2005
+    General background on scenario-based performance engineering with UCMNav
+    Layered Queueing Networks Web site 
 
-### Demos
-
-#### Export URN diagrams to DOORS Demos
-
-\* [Exporting a URN Model from
-jUCMNav](Exporting%20a%20URN%20Model%20from%20jUCMNav) \* [Running a DXL
-Script in DOORS](Running%20a%20DXL%20Script%20in%20DOORS) (Importing a
-URN Model in DOORS) \* [Updating a DXL script in
-DOORS](Updating%20a%20DXL%20script%20in%20DOORS) (Re-Importing a URN
-Model in DOORS)
-
-#### Compliance Links in DOORS Demos
-
-##### Setup Compliance Modules
-
-  - [Compliance Modules](Compliance%20Modules)
-
-##### Creating Manual Links
-
-  - [Creating Source Links](Creating%20Source%20Links)
-  - [Creating Traceability Links](Creating%20Traceability%20Links)
-
-##### Creating Automated Links
-
-  - [Creating Automated Links](Creating%20Automated%20Links)
-
-### Contributors
-
-  - Main.SepidehGhanavati (2007)
-  - Main.GunterMussbacher (2005-2006)
-  - Main.DanielAmyot (2005-2006)
-  - Main.JeanFrancoisRoy (2006)
-  - Main.JasonKealey (2005)
-  - Yondae Kim (2005)
-  - Bo Jiang (2005)
-
-\-- Main.SepidehGhanavati- 06 Jul 2007
+-- Daniel Amyot - 30 Mar 2007 
