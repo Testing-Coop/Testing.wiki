@@ -5,6 +5,7 @@ When checking in a project, do not check in your compiled classes
 Google search: cvsignore
 
 jpdaigle@Tempranillo ~/docs/2005_Hiver/projetseg/samples/seg.gefForDummies
+
 $ find -name *.class
 ./bin/seg/gefForDummies/editParts/DiagramEditPart$ShapesXYLayoutEditPolicy.class
 ./bin/seg/gefForDummies/editParts/DiagramEditPart.class
