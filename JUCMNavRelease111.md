@@ -8,8 +8,7 @@ Get the user v1.1.1 release
 [here](http://www.softwareengineering.ca/jucmnav/seg.jUCMNav_1.1.1.jar)
 (jar).
 
-  - <font color=red\>Make sure your browser doesn't rename the .jar
-    file to .zip or anything else.</font\>
+  - <font color=red\>Make sure your browser doesn't rename the .jar file to .zip or anything else.</font\>
 
 ## Requirements
 
