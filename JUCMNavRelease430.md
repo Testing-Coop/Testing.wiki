@@ -54,18 +54,15 @@ release included Gunter Mussbacher, Daniel Amyot, and Azalia Shamsaei.
 
 ### Other Enhancements / Fixes since 4.2.1
 
-| **Bug**| \*Description \*| | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=773>"\>773\</a\>
-| Fixed 'concern' in French translation | | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=758>"\>758\</a\>
-| GRL catalogues now support actors and containment of intentional
-elements | | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=757>"\>757\</a\>
-| Fixed escape characters in HTML, CSM, and GRL catalogue export
-mechanisms | | - | Improved GRL formula-based evaluation and
-visualization | | - | Changed the color of URN links to black | | - |
-Fixed the display of diagram names in the export wizard | | - | Fixed
-two semantic checking rules for GRL consistency |
+| **Bug** | **Description** |
+| --- | --- |
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=773">773</a> | Fixed 'concern' in French translation |
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=758">758</a> | GRL catalogues now support actors and containment of intentional elements |
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=757">757</a> | Fixed escape characters in HTML, CSM, and GRL catalogue export mechanisms |
+| - | Improved GRL formula-based evaluation and visualization |
+| - | Changed the color of URN links to black |
+| - | Fixed the display of diagram names in the export wizard | 
+| - | Fixed two semantic checking rules for GRL consistency  | 
 
 For enhancements and fixes since previous releases, please refer to the
 release notes of the PreviousReleases.
