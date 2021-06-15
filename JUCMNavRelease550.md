@@ -1,8 +1,6 @@
 # jUCMNav v5.5.0
 
-\<img alt=""
-src="<http://jucmnav.softwareengineering.ca/twiki/pub/ProjetSEG/WebHome/LogoFinal.gif>"
-style="float: right" /\>
+<img align="right" src="img/LogoFinal.gif">
 
 <span class="twiki-macro TOC"></span>
 
