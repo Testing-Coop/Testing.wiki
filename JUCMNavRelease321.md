@@ -9,7 +9,7 @@
 
 New visualisation of metadata, stereotypes, and links:
 
-<http://jucmnav.softwareengineering.ca/twiki/pub/ProjetSEG/HelpOnLine/metadataIndicators.png>
+[[img/metadataIndicators.png]]
 
 ## Download
 
@@ -185,35 +185,20 @@ New visualisation of metadata, stereotypes, and links:
   - Upgraded the French version of jUCMNav.
   - Various bugs and UI-related issues:
 
-| **Bug**| \*Description \*| | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=550>"\>550\</a\>
-| Error when undoing the deletion of a GRL element | | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=554>"\>554\</a\>
-| Strategies export to .csv files do not handle commas in descriptions |
-| \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=556>"\>556\</a\>
-| In the Stub Bindings window, plug-in condition expressions' && are
-replaced with & | | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=555>"\>555\</a\>
-| Belief descriptions not duplicated properly when duplicating a GRL
-diagram | | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=551>"\>551\</a\>
-| Report when transforming a non-well-nested UCM | | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=552>"\>552\</a\>
-| TOC links in the on-line help refer to the TWiki site | | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=535>"\>535\</a\>
-| And/Or decomposition context menu item | | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=559>"\>559\</a\>
-| Invalid thread access when exporting a URN model without scenario
-definitions | | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=561>"\>561\</a\>
-| Invalid default value for Preferences under Linux | | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=409>"\>409\</a\>
-| Export wizard + multi-map select | | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=332>"\>332\</a\>
-| Image export: should try to trim exported images | | \<a
-href="<http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=329>"\>329\</a\>
-| Progress meters for wizards |
+| **Bug** | **Description** |
+| --- | --- |
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=550">550</a> | Error when undoing the deletion of a GRL element |
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=554">554</a> | Strategies export to .csv files do not handle commas in descriptions | 
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=556">556</a> | In the Stub Bindings window, plug-in condition expressions' &amp;&amp; are replaced with &amp; | 
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=555">555</a> | Belief descriptions not duplicated properly when duplicating a GRL diagram | 
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=551">551</a> | Report when transforming a non-well-nested UCM | 
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=552">552</a> | TOC links in the on-line help refer to the TWiki site | 
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=535">535</a> | And/Or decomposition context menu item | 
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=559">559</a> | Invalid thread access when exporting a URN model without scenario definitions |
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=561">561</a> | Invalid default value for Preferences under Linux | 
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=409">409</a> | Export wizard + multi-map select | 
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=332">332</a> | Image export: should try to trim exported images | 
+| <a href="http://jucmnav.softwareengineering.ca/bugzilla/show_bug.cgi?id=329">329</a> | Progress meters for wizards | 
 
 ### Known Issues in 3.2.1
 
