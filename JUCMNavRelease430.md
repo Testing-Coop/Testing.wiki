@@ -4,7 +4,7 @@
 
 <span class="twiki-macro TOC"></span>
 
-\----
+
 
 ## Enhancements Highlights\!
 
