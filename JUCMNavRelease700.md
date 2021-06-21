@@ -202,8 +202,8 @@ release notes of the [Previous Releases](PreviousReleases).
 
 ### Downloading and Installation
 
-Start your journey with the [ Downloading and
-Installation](http://jucmnav.softwareengineering.ca/ucm/bin/view/ProjetSEG/DownloadingAndInstallation)
+Start your journey with the [Downloading and
+Installation](DownloadingAndInstallation)
 instructions.
 
 \-- Main.DanielAmyot - 06 Sep 2016
