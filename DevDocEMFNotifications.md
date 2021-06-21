@@ -68,40 +68,40 @@ must implement the Adapter interface.
 
 ## jUCMNav Specifics
 
-    -  Typically, an editpart is responsible for refreshing itself when its
+    - Typically, an editpart is responsible for refreshing itself when its
 underlying model element changes. 
-    -  For example, a ComponentRef for
+    - For example, a ComponentRef for
 which the ComponentKind changes should invoke its refreshVisuals()
 method. 
-    -  Either because of inexperience or because the framework was
+    - Either because of inexperience or because the framework was
 not built with this kind of scenario in mind, some of our editparts
 forward the notification to their parent. 
-       -  The scenario which first
+       - The scenario which first
 introduced this problem is resizing components. Imagine two components,
 the first, smaller, inside the other. Move and resize the larger
 component so that it now becomes contained in the initially smaller one.
-       -  Because the ComponentRefEditParts are children of the
+       - Because the ComponentRefEditParts are children of the
 MapGraphEditPart, the children were ordered (and thus rendered) from
 largest to smallest. This ensures that smaller components stay visible.
-       -  Therefore, when ComponentRefs are resized, their notifyChanged()
+       - Therefore, when ComponentRefs are resized, their notifyChanged()
 methods delegate the refreshing to the MapAndPathGraphEditPart which
 refreshes all the components. 
-       -  Later, other features were introduced.
+       - Later, other features were introduced.
 Labels were made children of the MapGraphEditPart instead of the
 PathNodeEditPart or ComponentRefEditPart for a reason that is unknown to
 me. This might have something to do with children figures must be inside
 the bounds of their parents or else they are cropped off and hidden. 
-          -  Labels have to be children of MapGraphEditart since they have to be
+          - Labels have to be children of MapGraphEditart since they have to be
 drawn on the diagram and they can be moved anywhere. Their position is
 relative to the PathNode, but they are not children of PathNode. In GEF,
 if they would have been children of PathNode, their EditPart would have
 been drawn INSIDE the PathNode figure and could not go out of thoses
 bounds. So we could not move the EditPart outside of the PathNode
 without it beeing cropped. 
-       -  We now have many editparts redirecting the
+       - We now have many editparts redirecting the
 notification and I am not sure all of them need to be there, performance
 enhancements are possible. 
-   -  Our connection router also listens to the
+   - Our connection router also listens to the
 model elements to detect when the splines must be redrawn.
 
 \-- Main.JasonKealey - 05 Jul 2005
