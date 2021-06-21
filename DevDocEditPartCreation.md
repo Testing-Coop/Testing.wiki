@@ -103,11 +103,9 @@ images will appear.
 
 \-- Main.JasonKealey - 24 Jun 2005
 
-  - [DevDocEditPartCreation.jucm](%ATTACHURL%/DevDocEditPartCreation.jucm):
+  - [DevDocEditPartCreation.jucm](att/DevDocEditPartCreation.jucm):
 
 <!-- end list -->
 
-  - DevDocEditPartCreation-Map2-EditPartCreation.jpg: \<br /\> \<img
-    src="%ATTACHURLPATH%/DevDocEditPartCreation-Map2-EditPartCreation.jpg"
-    alt="DevDocEditPartCreation-Map2-EditPartCreation.jpg" width="1242"
-    height="761" /\>
+  - DevDocEditPartCreation-Map2-EditPartCreation.jpg: 
+<img src="img/DevDocEditPartCreation-Map2-EditPartCreation.jpg">
