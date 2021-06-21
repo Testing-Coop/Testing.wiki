@@ -130,32 +130,26 @@ the registry and verifies. \* IContentOutlinePage is the outline view.
 
 ## UCM Description
 
-  - [DevDocMultiPageEditor.jucm](%ATTACHURL%/DevDocMultiPageEditor.jucm):
+  - [DevDocMultiPageEditor.jucm](att/DevDocMultiPageEditor.jucm.xml):
 
 <!-- end list -->
 
-  - DevDocMultiPageEditor-Map2-Openingafile.jpg: \<br /\> \<img
-    src="%ATTACHURLPATH%/DevDocMultiPageEditor-Map2-Openingafile.jpg"
-    alt="DevDocMultiPageEditor-Map2-Openingafile.jpg" width="800"
-    height="777" /\>
+  - DevDocMultiPageEditor-Map2-Openingafile.jpg: 
+[[img/DevDocMultiPageEditor-Map2-Openingafile.jpg]]
 
 <!-- end list -->
 
-  - DevDocMultiPageEditor-Map156-init.jpg: \<br /\> \<img
-    src="%ATTACHURLPATH%/DevDocMultiPageEditor-Map156-init.jpg"
-    alt="DevDocMultiPageEditor-Map156-init.jpg" width="800" height="777"
-    /\>
+  - DevDocMultiPageEditor-Map156-init.jpg: 
+[[img/DevDocMultiPageEditor-Map156-init.jpg]]
+
 
 <!-- end list -->
 
-  - DevDocMultiPageEditor-Map157-createPages.jpg: \<br /\> \<img
-    src="%ATTACHURLPATH%/DevDocMultiPageEditor-Map157-createPages.jpg"
-    alt="DevDocMultiPageEditor-Map157-createPages.jpg" width="812"
-    height="777" /\>
+  - DevDocMultiPageEditor-Map157-createPages.jpg: 
+[[img/DevDocMultiPageEditor-Map157-createPages.jpg]]
 
 <!-- end list -->
 
-  - DevDocMultiPageEditor-Map158-getAdapter.jpg: \<br /\> \<img
-    src="%ATTACHURLPATH%/DevDocMultiPageEditor-Map158-getAdapter.jpg"
-    alt="DevDocMultiPageEditor-Map158-getAdapter.jpg" width="801"
-    height="777" /\>
+  - DevDocMultiPageEditor-Map158-getAdapter.jpg: 
+[[img/DevDocMultiPageEditor-Map158-getAdapter.jpg]] 
+
