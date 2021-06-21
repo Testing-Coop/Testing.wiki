@@ -109,21 +109,26 @@ class. Its main responsibilities are:
    public Object getAdapter(Class adapter);
 ```
 
-\* Our UCMNavMultiPageEditor gets queries (among others) for
+ -  Our [UCM Nav Multi Page Editor](UCMNavMultiPageEditor) gets queries (among others) for
 org.eclipse.gef.commands.CommandStack,
 org.eclipse.gef.ui.actions.ActionRegistry,
 org.eclipse.ui.views.contentoutline.IContentOutlinePage,
 org.eclipse.ui.part.IContributedContentsView,
 org.eclipse.ui.views.properties.IPropertySheetPage, and
-org.eclipse.gef.editparts.ZoomManager. \* The important thing to
+org.eclipse.gef.editparts.ZoomManager. 
+ -  The important thing to
 remember here is that we return items that we have created in init() for
-the most part. \* CommandStack: Where our commands will be pushed for
+the most part. 
+   -  [Command Stack](CommandStack): Where our commands will be pushed for
 the undo/redo framework. Our command stack is usually contained in an
-EditDomain. \* ActionRegistry: Where all our actions are registered.
+EditDomain. 
+   -  [Action Registry](ActionRegistry): Where all our actions are registered.
 They are only created once and registered there. When a context menu,
 for example, needs to know if an action is enabled, it obtains it from
-the registry and verifies. \* IContentOutlinePage is the outline view.
-\* IPropertySheetPage is for the properties view. \* ZoomManager is for
+the registry and verifies. 
+   -  [I Content Outline Page](IContentOutlinePage) is the outline view.
+   -  [I Property Sheet Page](IPropertySheetPage) is for the properties view. 
+   -  [Zoom Manager](ZoomManager) is for
 (obviously) zooming.
 
 \-- Main.JasonKealey - 23 Jun 2005
