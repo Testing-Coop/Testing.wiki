@@ -12,7 +12,7 @@ classes in core.ecore point to the correct file in the library.
 
 ## If the URN metamodel has changed:
 
-1 update mdl file in Rational Rose 1 generate ecore files from mdl file
+1. update mdl file in Rational Rose 1 generate ecore files from mdl file
 
   - reload the URN.genmodel file (with Rose class model; select all
     packages including core; this generates the new ecore files)
@@ -58,9 +58,10 @@ classes in core.ecore point to the correct file in the library.
 
 ## If the CORE project has changed:
 
-1 download the latest CORE projects 1 you may have to install the "OCL
-Examples and Editors" plugin from the Modeling group of the Eclipse
-repository 1 generate a new core.jar file:
+1. download the latest CORE projects 
+1. you may have to install the "OCL Examples and Editors" plugin from the Modeling group of the Eclipse
+repository 
+1. generate a new core.jar file:
 
   - select ca.mcgill.sel.commons and ca.mcgill.sel.core
   - Export - jar file (do not include the .settings folders; include
@@ -72,4 +73,4 @@ repository 1 generate a new core.jar file:
 
 ## If the CORE project has not changed:
 
-1 keep using seg.jUCMNav\\lib\\core.jar
+1. keep using seg.jUCMNav\\lib\\core.jar
