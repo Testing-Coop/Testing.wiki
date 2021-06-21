@@ -103,7 +103,7 @@ images will appear.
 
 \-- Main.JasonKealey - 24 Jun 2005
 
-  - [DevDocEditPartCreation.jucm](att/DevDocEditPartCreation.jucm):
+  - [DevDocEditPartCreation.jucm](att/DevDocEditPartCreation.jucm.xml):
 
 <!-- end list -->
 
