@@ -45,7 +45,8 @@ classes in core.ecore point to the correct file in the library.
      - load the fm.ecore file
      - select everything except for core in root packages
      - add CORE.genmodel from CORE project (if it is not already listed)
-     - select CORE in referenced generator models 1 generate code
+     - select CORE in referenced generator models 
+1. generate code
      - select root fm in fm.genmodel
      - change Java compliance level from 6.0 to 1.4
      - save
