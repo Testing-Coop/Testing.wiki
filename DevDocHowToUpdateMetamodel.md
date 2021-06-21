@@ -62,13 +62,13 @@ classes in core.ecore point to the correct file in the library.
 1. you may have to install the "OCL Examples and Editors" plugin from the Modeling group of the Eclipse
 repository 
 1. generate a new core.jar file:
-
   - select ca.mcgill.sel.commons and ca.mcgill.sel.core
   - Export - jar file (do not include the .settings folders; include
     only the META-INF, src, and model folders; check only "Export
     generated class files and resources")
   - ignore the warnings about duplicate files and the newly generated
-    MANIFEST.FM 1 replace seg.jUCMNav\\lib\\core.jar with the new
+    MANIFEST.FM 
+1. replace seg.jUCMNav\\lib\\core.jar with the new
     core.jar file
 
 ## If the CORE project has not changed:
