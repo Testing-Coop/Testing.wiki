@@ -46,7 +46,7 @@
 
 ## Alternatives
 
-\* As far as I know, once you have one extension registered (like the
+   -  As far as I know, once you have one extension registered (like the
 editor), you can bypass the plugin.xml and register yourself
 programatically for anything.
 
