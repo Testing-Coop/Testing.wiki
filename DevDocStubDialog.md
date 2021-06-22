@@ -2,7 +2,7 @@
 
 ## Overview
 
-%ATTACHURL%/stubBinding.jpg
+[[img/stubBinding.jpg]]
 
   - The view is composed of three largepanels. First of all at the left
     of the dialog, there's a list with all the maps of the UCM. Checking
