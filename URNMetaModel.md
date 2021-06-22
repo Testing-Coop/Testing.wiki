@@ -227,12 +227,11 @@ based on the UCM scenario definitions and traversal mechanism.
 Version 2 now has Metadata that can optionally be included in
 ModelElement objects.
 
-\<img src="%ATTACHURLPATH%/ScenariosMetamodel-2.png"
-alt="ScenariosMetamodel-2.png" width='502' height='548' /\> \<img
-src="%ATTACHURLPATH%/ScenariosMetamodel-1.png"
-alt="ScenariosMetamodel-1.png" width='618' height='292' /\>
+[[img/ScenariosMetamodel-2.png]]
 
-  - [Scenarios2.mdl](%ATTACHURL%/Scenarios2.mdl): UCM Scenarios
+[[img/ScenariosMetamodel-1.png]]
+
+  - [Scenarios2.mdl](att/Scenarios2.mdl): UCM Scenarios
     Metamodel
   - [Documentation](http://www.site.uottawa.ca/~damyot/urn/ScenariosMetamodelHTML/index.html)
     in HTML (for all browsers)
