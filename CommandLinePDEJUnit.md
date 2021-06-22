@@ -130,7 +130,12 @@ server.
         defines the java classes to be executed as a ui test. the
         framework runs it in the context of a new Eclipse Instance.
 
-## CruiseControl 1. Install CruiseControl (I got version 2.8.4 which doesn't work properly with Java 1.7) into c:\\work\\CruiseControl. 1. Checkout <svn://cserg0.site.uottawa.ca/projetseg/trunk/cruisecontrol> into some folder, as it gives you the scripts we've modified. 1. Copy c:\\work\\eclipse-testing\\ (all of it) into c:\\work\\cruisecontrol\\testing\\. Read all of the above about testing before doing so. 1. Checkout jUCMNav into c:\\work\\cruisecontrol\\checkout\\get\\seg.jUCMNav
+## CruiseControl 
+
+1. Install CruiseControl (I got version 2.8.4 which doesn't work properly with Java 1.7) into c:\\work\\CruiseControl. 
+1. Checkout <svn://cserg0.site.uottawa.ca/projetseg/trunk/cruisecontrol> into some folder, as it gives you the scripts we've modified. 
+1. Copy c:\\work\\eclipse-testing\\ (all of it) into c:\\work\\cruisecontrol\\testing\\. Read all of the above about testing before doing so. 
+1. Checkout jUCMNav into c:\\work\\cruisecontrol\\checkout\\get\\seg.jUCMNav
 
 1.  Create c:\\work\\cruisecontrol\\logs\\seg.jUCMNav
 2.  In our example, we're publishing our builds on the r:\\ drive -
