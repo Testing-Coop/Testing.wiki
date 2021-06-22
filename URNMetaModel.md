@@ -28,7 +28,7 @@ of ways. See:
 
 ## Download the Latest jUCMNav Metamodel, Version (0.29)
 
-  - In [Rational Rose (.mdl)](%ATTACHURL%/URN_29.mdl) format
+  - In [Rational Rose (.mdl)](att/URN_29.mdl) format
   - [Documentation](http://www.site.uottawa.ca/~damyot/urn/URNMetamodelHTML/index.html)
     in HTML (for all browsers)
   - [Documentation](http://www.site.uottawa.ca/~damyot/urn/URNMetamodelHTML/oldindex.html)
