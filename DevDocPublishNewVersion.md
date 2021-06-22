@@ -103,14 +103,22 @@ features folder of the *seg.jUCMNav.updatesite* project.
 >     generated manually from the command shell directly on the cruise
 >     control server using this command:
 > 
-> cd c:\\eclipse\\plugins\<br /\> jucmnavCreateRepo.bat\<br /\>\<br /\>
+> cd c:\\eclipse\\plugins
+> jucmnavCreateRepo.bat
+>
 > 
 > (this script contains: C:\\eclipse\\plugins\>java -jar
 > org.eclipse.equinox.launcher_1.3.0.v20140415-2008.jar
-> -application org.eclipse.equinox.p2.publisher.UpdateSitePublisher \<br
-> /\> -metadataRepository <file:/R:/public_html/repository> \<br /\>
-> -artifactRepository <file:/R:/public_html/repository> \<br /\> -source
-> R:/public\_html/updatesite \<br /\> -compress \<br /\>
+> -application org.eclipse.equinox.p2.publisher.UpdateSitePublisher 
+>
+> -metadataRepository <file:/R:/public_html/repository> 
+>
+> -artifactRepository <file:/R:/public_html/repository> 
+>
+> -source
+> R:/public\_html/updatesite 
+> -compress 
+>
 > -publishArtifacts )
 > 
 > Make sure that
