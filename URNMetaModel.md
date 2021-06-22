@@ -258,19 +258,14 @@ uOttawa:
 
 1\) Go to your Configure Java application:
 
-\<img src="%ATTACHURLPATH%/Java-sec-menu.png" alt="Java-sec-menu.png"
-width='243' height='122' /\>
+[[img/Java-sec-menu.png]]
 
 2\) Add <http://www.site.uottawa.ca> (or whatever site where the
 documentation is located):
-
-\<img src="%ATTACHURLPATH%/java-security.png" alt="Java-sec-dialog.png"
-width='528' height='568' /\>
+[[img/java-security.png]]
 
 3\) When accessing the documentation, you will also need to let the
 application run:
-
-\<img src="%ATTACHURLPATH%/Java-sec-dialog.png"
-alt="Java-sec-dialog.png" width='901' height='406' /\>
+[[img/Java-sec-dialog.png]]
 
 \-- Main.DanielAmyot - 02 Aug 2014
