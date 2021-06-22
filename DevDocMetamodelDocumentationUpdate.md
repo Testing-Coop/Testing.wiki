@@ -13,8 +13,7 @@ From Rose, open the metamodel (`.mdl` file) and select Tools --\> Web
 Publisher... The following interface will be shown. Use this
 configuration and press Publish.
 
-\<img src="%ATTACHURLPATH%/RoseWebpublisher.png"
-alt="RoseWebpublisher.png" width='496' height='376' /\>
+[[img/RoseWebpublisher.png]]
 
 This will generate a folder with the HTML documentation (and many
 subfolders). However, most browsers will not be able to show this
@@ -33,7 +32,7 @@ clicking on the diagrams (packages, classes and associations) and the
 links on the various other details brought up on the web pages.
 
 First, download and unzip
-[GenerateIndexForRose.zip](%ATTACHURL%/GenerateIndexForRose.zip). This
+[GenerateIndexForRose.zip](att/GenerateIndexForRose.zip). This
 file contains two Java classes with their source code, and one HTML
 file.
 
