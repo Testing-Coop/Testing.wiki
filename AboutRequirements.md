@@ -4,8 +4,8 @@ Using the Y.X.Zeng’s thesis and Professor Amyot’s suggestions, we gathered t
 
 1. The following two implicit CSM elements have to be considered:
 
-    Resource Acquire - CSM element which is inserted at the intersection of an incoming path with the parent component of a Step or series of Steps [1].
-    Resource Release - CSM element which is inserted at the intersection of an outgoing path with the parent component of a Step or series of Steps [1]. 
+    Resource Acquire - CSM element which is inserted at the intersection of an **incoming** path with the parent component of a Step or series of Steps [1].
+    Resource Release - CSM element which is inserted at the intersection of an **outgoing** path with the parent component of a Step or series of Steps [1]. 
 
 2. Each of the above elements must be inserted according to a specific insertion algorithm:
 
