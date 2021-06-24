@@ -68,7 +68,7 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
 
 ## Subprojects
 
-  - [GoalProcessConsistency](GoalProcessConsistency) Project <span class="twiki-macro N"></span>
+  - [GoalProcessConsistency](GoalProcessConsistency) Project 
   - [UcmScenariosToTdl](UcmScenariosToTdl) Project
   - [Aspect-oriented User Requirements Notation](AoURN) Project
   - [AoUrnToRam Transformation](AoUrnToRamWebsite) Project
@@ -96,8 +96,6 @@ scenarios with Message Sequence Charts \[ [More...](HelpOnLine)
     OpenHub](http://www.ohloh.net/projects/11712?p=jUCMNav)
   - [User Requirements Notation](http://www.usecasemaps.org)
   - [URN Virtual Library](http://www.usecasemaps.org/pub)
-  - Shameless plug: [JUCM Inc.: software development for
-    jUCMNav](http://jucm.ca/)
   - [Original Software Engineering Capstone Project](SEG4910) (2005)
 
 
