@@ -89,3 +89,5 @@ BTW, if component A contains only components then empty points still should not 
 regarding the plug-in problem: I think this will severely restrict the auto-layout capabilities to generate something useful and readable.
 
 -- Main.DanielAmyot - 17 May 2005
+
+[[img/ALReqPreserveBindingRelationship.PNG]]
