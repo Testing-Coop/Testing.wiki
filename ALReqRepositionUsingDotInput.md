@@ -9,3 +9,5 @@ Naming convention: to be defined.
 
 
 -- Main.JasonKealey - 06 May 2005
+
+[[img/ALReqRepositionUsingDotInput.PNG]]
