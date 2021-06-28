@@ -23,12 +23,11 @@ Open either the **Legislation** or **Organization** folder and click on
 one of the formal module in that folder. A new window will pop-up as
 follows.
 
-\<img src="%ATTACHURLPATH%/setup\_compliance.PNG" width="671"
-height="544" /\>
+<img src="img/setup_compliance.PNG">
 
 Click on URN --\> Setup Compliance Modules
 
-\<img src="%ATTACHURLPATH%/setupdone.PNG" width="612" height="520" /\>
+[[img/setupdone.PNG]]
 
 Now you have to see the new, and necessary formal and link modules in
 both folders as follows:
@@ -56,23 +55,21 @@ the legislation folder.
 
 1\) Click on File --\> Module Properties...
 
-\<img src="%ATTACHURLPATH%/moduleproperties.PNG" width="739"
-height="588" /\>
+[[img/moduleproperties.PNG]]
 
 2\) Click on the tab **linkset**. Select "Add...".
 
 3)Click on the **Browse** , select the Target module and then Links
 module (source link) from the correct path.
 
-\<img src="%ATTACHURLPATH%/compliance.PNG" width="534" height="588" /\>
+[[img/compliance.PNG]]
 
 4\) Choose the right intentional element and drag and drop towards the
 corresponding law.
 
 5\) Click on "Make Link From Start"
 
-\<img src="%ATTACHURLPATH%/source\_link2.PNG" width="993" height="379"
-/\>
+[[img/source_link2.PNG]]
 
 Repeat steps 4 and 5 until all of the links are created.
 
@@ -109,7 +106,7 @@ exception of:
 In step 3, choose the **traces** link module in "Add Linkset" ---\>
 "Link Module"
 
-\<img src="%ATTACHURLPATH%/traces.PNG" width="701" height="586" /\>
+[[img/traces.PNG]]
 
 In step 4, drag and drop from **intentional elements** of the
 organization towards corresponding **intentional elements** of the
@@ -141,25 +138,21 @@ Open **intentional elements** formal module of the organization folder.
 
 In the menu, click on the **Compliance** --\> Auto Complete Links.
 
-\<img src="%ATTACHURLPATH%/autocomplete.PNG" width="660" height="477"
-/\>
+[[img/autocomplete.PNG]]
 
 Click on **Complete** button.
 
-\<img src="%ATTACHURLPATH%/autocomplete2.PNG" width="657" height="474"
-/\>
+[[img/autocomplete2.PNG]]
 
 After completing the links, DOORS will open the DXL Interaction window.
 
 Click on **OK** button.
 
-\<img src="%ATTACHURLPATH%/autocomplete4.PNG" width="516" height="427"
-/\>
+[[img/autocomplete4.PNG]]
 
 Both *compliance* and *responsibility* links have been created in their
 corresponding link modules.
 
-\<img src="%ATTACHURLPATH%/autocomplete3.PNG" width="608" height="168"
-/\>
+[[img/autocomplete3.PNG]]
 
 \-- Main.SepidehGhanavati - 04 Jul 2007
