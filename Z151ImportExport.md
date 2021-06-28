@@ -77,8 +77,8 @@ in jUCMNav.
 
   - [ITU-T, Recommendation Z.151
     (11/08)](http://www.itu.int/rec/T-REC-Z.151/en): User Requirements
-    Notation (URN) - Language Definition \<small\>([Draft
-    version](UCM.DraftZ151Standard))\</small\>
+    Notation (URN) - Language Definition ([Draft
+    version](UCM.DraftZ151Standard))
   - UCM.DraftZ151Metamodel (standard)
   - URNMetaModel for jUCMNav
   - JAXB Reference Implementation. <https://jaxb.dev.java.net/>
