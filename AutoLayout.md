@@ -11,6 +11,6 @@ tools such as GraphViz could be integrated to this tool, or else
 specific layout algorithms could be created. This project requires
 knowledge of XML and of parsing technologies/tools in general.
 
-  - AutoLayoutRequirements
+  - [Auto Layout Requirements](AutoLayoutRequirements)
 
 \-- Main.JasonKealey - 06 May 2005
